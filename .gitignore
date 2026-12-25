@@ -283,3 +283,6 @@ external_validation/imdb/*.tsv.gz
 results_corrected/
 *.npz
 *.csv
+
+# Local README/config backups (never commit)
+_backups/

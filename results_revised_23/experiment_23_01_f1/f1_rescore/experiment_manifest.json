@@ -1,0 +1,93 @@
+{
+  "experiment": "23.01_F1_read_only_rescoring_of_frozen_22_35_slates",
+  "created_utc": "2026-12-25T13:18:43.283310+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "a63d76a7d6e5210c5dfef6e77be475089d34f5a4",
+    "branch": "dev/revised-intrinsic-estimand",
+    "status_porcelain": "M .gitignore\n M README.md\n?? 23_01_catalog_scheme_inspection.py\n?? 23_01_f1_rescore_frozen_slates.py\n?? README_CRSLAB_ORIGINAL.md\n?? requirements-env.txt\n?? results_revised_23/"
+  },
+  "script": "23_01_f1_rescore_frozen_slates.py",
+  "script_sha256": "d6e8c2040895c77925731e5b10838e38cecab924c1015247bb4e51e4ab081296",
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit/experiment_21_22A/catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_final_test_m2/experiment_22_35J/independent_test_event_results.csv": "73c70da22e5bae571d101d8e9b7b55df9fb51819ec19405dc8dac0cc651e9a7c",
+    "results_final_test_m2/experiment_22_35J/independent_test_exposure_ledger.csv": "fdb7cf7c641ab5a2d9b072695daa6750cb940a7d4d08e5168ea7557fd9be3a49",
+    "results_final_test_m2/experiment_22_35J/independent_test_system_comparison.csv": "50dbc41dc00e0ef77f030c2a4c45710a102ebbb3176497f8f5d559f0faec7725",
+    "results_final_test_m2/experiment_22_27A/kgsf_independent_test_event_manifest.csv": "6aa17e77f1a9f6e48e763c657f45242075ce6236fcbde7d8a6cb989c4078e1ea",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/event_level_system_comparisons.csv": "fade67487c76220dda2c8fd7fc6da9463dfa44c5fbb9712fced16a938174f08c",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/cumulative_fairness_cells.csv": "1b5cd3ca99c26105bbe6342e7dbb1ffe88149d7d273b732380a4e26134ba056a",
+    "results_corrected/experiment_22_35/kgsf_validation/kgsf_validation_event_manifest.csv": "585e0a375fe0827867278831df9cbebd10a99c02e1d856bb762c4359e351dd18"
+  },
+  "schemes": {
+    "S5": [
+      "0",
+      "1",
+      "2-3",
+      "4-9",
+      ">=10"
+    ],
+    "S3": [
+      "0-1",
+      "2-5",
+      ">=6"
+    ]
+  },
+  "n_min": [
+    3,
+    5
+  ],
+  "systems": {
+    "A0": "A0_KGSF/R0_filtered",
+    "A1": "A1_22_16/R0_filtered",
+    "A2": "A2_22_18/R0_filtered",
+    "A3-R0": "A3_KG_FairCRS/R0_filtered",
+    "A3-R1": "A3_KG_FairCRS/R1_raw"
+  },
+  "turn_key": "(conv_id, source_record_index); one display unit per turn; ascending source_record_index",
+  "dedup_rules": {
+    "first": "list of the smallest event_id in the turn",
+    "last": "largest event_id",
+    "event_level": "old 22.35 duplication (one list per (turn, target)), reference only"
+  },
+  "exposure_weight": "w(k) = 1/log2(1+k), k = 1..10; test-only, no validation history",
+  "F_definition": "F(L) = mean over C_L+ of D_c = sum_{p in P_c} (e_cp - m_cp)^2 / m_cp; m_cp = M_cp / M_c",
+  "theta_definition": "theta_c^min = min_{p in P_c} e_cp / m_cp",
+  "gini_definition": "Gini of x_i over G_cp items (zeros included); undefined (NaN) when E_cp = 0",
+  "utility_definition": "per (turn, target) pair against the turn's deduplicated list; Recall@10 = HR@10 (one target per pair)",
+  "supplementary_split": "22.35F held-out validation (624 events), same metric",
+  "validation_checks": {
+    "catalog_items_6924": true,
+    "labelled_items_568": true,
+    "d1_identity_max_abs_residual_test": 9.777956222478679e-12,
+    "d1_identity_max_rel_residual_test": 1.825483620983952e-11,
+    "d1_recorded_vs_recomputed_max_abs_test": 2.6645352591003757e-15,
+    "d1_identity_max_abs_residual_validation": 2.2732038473805005e-11,
+    "d1_recomputed_L_fair_matches_22_35J": true,
+    "shapley_terms_sum_to_delta": true,
+    "event_level_A0_utility_reproduces_22_35J": true,
+    "training_performed": false,
+    "retrieval_performed": false,
+    "reranking_performed": false,
+    "parameter_search_performed": false,
+    "validation_history_added_to_test_exposure": false
+  },
+  "outputs": [
+    "A_d1_category_change_vs_A0_test.csv",
+    "A_d1_identity_by_category_test.csv",
+    "A_d1_identity_by_category_validation_22_35F.csv",
+    "A_d1_system_summary_test.csv",
+    "A_d1_system_summary_validation_22_35F.csv",
+    "B_F_summary.csv",
+    "B_category_level.csv",
+    "B_cell_level.csv",
+    "B_dedup_sensitivity_F.csv",
+    "B_dedup_sensitivity_utility.csv",
+    "B_turn_dedup_audit.csv",
+    "B_utility.csv",
+    "experiment_manifest.json"
+  ]
+}

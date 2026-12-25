@@ -1,0 +1,119 @@
+{
+  "experiment": "23.07_tune_extended_joint_guard",
+  "created_utc": "2026-12-25T14:57:20.693396+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "a63d76a7d6e5210c5dfef6e77be475089d34f5a4",
+    "branch": "dev/revised-intrinsic-estimand",
+    "status_porcelain": "M .gitignore\n M README.md\n?? 23_01_catalog_scheme_inspection.py\n?? 23_01_f1_rescore_frozen_slates.py\n?? 23_02_f2_validation_tuning.py\n?? 23_03_f3_validation_ablations.py\n?? 23_04_f4_external_baselines_val.py\n?? 23_05_tune_pareto_and_kg_diagnostic.py\n?? 23_06_tune_k2_and_xquad.py\n?? 23_07_tune_extended_joint_guard.py\n?? README_CRSLAB_ORIGINAL.md\n?? requirements-env.txt\n?? results_revised_23/\n?? revised_faircrs/\n?? tests/test_23_revised_properties.py"
+  },
+  "script": "23_07_tune_extended_joint_guard.py",
+  "script_sha256": "23884ddb36b969bac2e3671ed76a128e3bc5189f750c5a8acc09c20b17e1e97d",
+  "library_sha256": {
+    "__init__.py": "c745de4412b6ea0638889534544fde6f3f0f993a32b89050f1b7fb2c59e0f8fa",
+    "bootstrap.py": "a1c802a7ab8a9886d5a42fe2f4344510656e7c31717fd68ca16433e52aa1d2f4",
+    "data.py": "e4f8fd81a7f0e7351cb83fdcf9eb62d93e8040ed7324ea3e76d4f29d27ec73cf",
+    "diagnostics.py": "593c2c9311ddb824ef0e4cab30f7ef06c9c65df55c53c18dabb53729efb03333",
+    "diagnostics_2306.py": "53eee4ce9bad57055ac08d243ecffe8f23fcc8eb7cf884a964c5fbfb3438f69b",
+    "experiment.py": "c06f41b613294f80666776343188c5580c538675adc75cb69399bb521ec4f1c2",
+    "groups.py": "f61b5c4670e7068c2ed4fc37af1efee417f5e2aef7d8e8012259694193fb653e",
+    "metrics.py": "5b102dfe277776c46f03afdddfead83e84ef82934eeba9d1b802d846d4663d99",
+    "rerank.py": "5df338478c98d612203833efb6e079121a684e6cf96a7b925fc32a802097fefa"
+  },
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit/experiment_21_22A/catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_corrected/experiment_22_35/relevance_validation/event_candidate_q_ei_R0_filtered.csv": "538a5bd4091ee0ba4ac32654c9ec8c30fb77cc3a58d581856015be8de1cbfbde",
+    "results_corrected/experiment_22_35/kgsf_validation/kgsf_validation_event_manifest.csv": "585e0a375fe0827867278831df9cbebd10a99c02e1d856bb762c4359e351dd18",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/event_level_system_comparisons.csv": "fade67487c76220dda2c8fd7fc6da9463dfa44c5fbb9712fced16a938174f08c"
+  },
+  "test_split_accessed": false,
+  "training_performed": false,
+  "retrieval_performed": false,
+  "split_scored": "tune only",
+  "heldout_loaded": false,
+  "test_loaded": false,
+  "tune_turns": 437,
+  "tune_conversations": 177,
+  "ledger_init": "zero",
+  "tau_q": 0.0,
+  "A0_tune": {
+    "Recall@10": 0.2038664323374341,
+    "NDCG@10": 0.10818697786487315,
+    "MRR@10": 0.07927511367757417,
+    "F_n5": 6.807142330452926,
+    "F_n3": 6.147023414506361,
+    "coverage_n5": 0.8571428571428571
+  },
+  "coverage_floor": 0.8571428571428571,
+  "lambda_grid": [
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    24.0,
+    32.0,
+    48.0,
+    64.0,
+    96.0,
+    128.0
+  ],
+  "lambda_grid_global": [
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    24.0,
+    32.0,
+    48.0,
+    64.0
+  ],
+  "w0_grid": [
+    0.0,
+    0.15,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "gamma_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "targets": [
+    0.99,
+    0.98,
+    0.97,
+    0.95
+  ],
+  "form_alpha": 0.0,
+  "recommendation_rule": "feasible at joint r (0.98, else 0.97), lambda/gamma strictly interior to the grid; minimise worst F_n5 over the point and its grid neighbours (adjacent lambda at same w0, adjacent w0 at same lambda), all feasible at joint r - 0.01; ties -> higher NDCG@10",
+  "recommendations_are_not_frozen": true,
+  "runtime_s": 23.9,
+  "outputs": [
+    "points.csv",
+    "recommended_operating_points.csv",
+    "stability_grid.csv",
+    "tableA_joint_guard_frontier.csv",
+    "tableB_ndcg_matched_frontier.csv",
+    "experiment_manifest.json"
+  ]
+}

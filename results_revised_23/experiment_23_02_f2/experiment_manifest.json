@@ -1,0 +1,105 @@
+{
+  "experiment": "23.02_F2_revised_A3_validation_tuning",
+  "created_utc": "2026-12-25T14:05:09.726071+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "a63d76a7d6e5210c5dfef6e77be475089d34f5a4",
+    "branch": "dev/revised-intrinsic-estimand",
+    "status_porcelain": "M .gitignore\n M README.md\n?? 23_01_catalog_scheme_inspection.py\n?? 23_01_f1_rescore_frozen_slates.py\n?? 23_02_f2_validation_tuning.py\n?? README_CRSLAB_ORIGINAL.md\n?? requirements-env.txt\n?? results_revised_23/\n?? revised_faircrs/\n?? tests/test_23_revised_properties.py"
+  },
+  "script": "23_02_f2_validation_tuning.py",
+  "script_sha256": "0226fe0f2b8191e89307313411fc512d04fabcb3a978de2784896d5709cdded3",
+  "library_sha256": {
+    "__init__.py": "c745de4412b6ea0638889534544fde6f3f0f993a32b89050f1b7fb2c59e0f8fa",
+    "bootstrap.py": "a1c802a7ab8a9886d5a42fe2f4344510656e7c31717fd68ca16433e52aa1d2f4",
+    "data.py": "e4f8fd81a7f0e7351cb83fdcf9eb62d93e8040ed7324ea3e76d4f29d27ec73cf",
+    "experiment.py": "22b9e409ca0ab860319edb59d8b933962f88fac3ecc5598f7578de3530f65ca7",
+    "groups.py": "f61b5c4670e7068c2ed4fc37af1efee417f5e2aef7d8e8012259694193fb653e",
+    "metrics.py": "5b102dfe277776c46f03afdddfead83e84ef82934eeba9d1b802d846d4663d99",
+    "rerank.py": "5df338478c98d612203833efb6e079121a684e6cf96a7b925fc32a802097fefa"
+  },
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit/experiment_21_22A/catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_corrected/experiment_22_35/relevance_validation/event_candidate_q_ei_R0_filtered.csv": "538a5bd4091ee0ba4ac32654c9ec8c30fb77cc3a58d581856015be8de1cbfbde",
+    "results_corrected/experiment_22_35/kgsf_validation/kgsf_validation_event_manifest.csv": "585e0a375fe0827867278831df9cbebd10a99c02e1d856bb762c4359e351dd18",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/event_level_system_comparisons.csv": "fade67487c76220dda2c8fd7fc6da9463dfa44c5fbb9712fced16a938174f08c"
+  },
+  "test_split_accessed": false,
+  "training_performed": false,
+  "retrieval_performed": false,
+  "grid": {
+    "forms": [
+      [
+        "form1",
+        0.0
+      ],
+      [
+        "form1",
+        1.0
+      ],
+      [
+        "form1",
+        5.0
+      ],
+      [
+        "form2",
+        0.0
+      ],
+      [
+        "form2",
+        1.0
+      ],
+      [
+        "form2",
+        5.0
+      ]
+    ],
+    "lambda": [
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      15.0
+    ],
+    "tau_q": [
+      0.0002,
+      0.0005,
+      0.001,
+      0.002,
+      0.003,
+      0.005,
+      0.01,
+      0.0001,
+      5e-05
+    ],
+    "init": [
+      "zero",
+      "warm"
+    ]
+  },
+  "configs_evaluated_on_tune": 688,
+  "heldout_evaluations": 1,
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 2302,
+    "unit": "conversation"
+  },
+  "runtime_s": 106.5,
+  "outputs": [
+    "c2_binding_profile.csv",
+    "heldout_bootstrap_ci.csv",
+    "kgsf_score_scale_validation.csv",
+    "selected_config.json",
+    "selected_tune_and_heldout.csv",
+    "tune_best_per_form_alpha_init.csv",
+    "tune_best_per_init.csv",
+    "tune_grid.csv",
+    "experiment_manifest.json"
+  ]
+}

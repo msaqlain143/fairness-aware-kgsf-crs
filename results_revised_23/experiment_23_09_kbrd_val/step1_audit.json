@@ -1,0 +1,53 @@
+{
+  "paths": {
+    "kbrd_top500": "results_corrected/experiment_22_04B/kbrd_validation_top500.csv",
+    "kbrd_manifest": "results_corrected/experiment_22_04B/kbrd_validation_event_manifest.csv",
+    "kbrd_export_summary": "results_corrected/experiment_22_04B/kbrd_validation_export_summary.json",
+    "kg_ranks_R0": "results_corrected/experiment_22_35/kg_validation/kgsf_validation_kg_ranks.csv"
+  },
+  "sha256": {
+    "kbrd_top500": "73a96c09e183bbfa7716a586fe6fe30107da0f7214155247eb66b55fb2618147",
+    "kbrd_manifest": "e0a1f45cdd23f2c7c11ca8774b96815edb0ea25129fbe913aac7ae5544dc7df5",
+    "kbrd_export_summary": "5ea84defe6c5d365eebf9486b055a08a00204662bc414a199f992643819fc55c",
+    "kg_ranks_R0": "f6632a539e425f2ff6f8cc28917f7e44c669e09d6fd9b5d7f21be5eb2251f2f1"
+  },
+  "events": 3010,
+  "manifests_aligned_with_kgsf": true,
+  "split_identical_to_kgsf": true,
+  "kg_lookup_mismatches_vs_22_35B": 0,
+  "within_turn_pool_mismatch_events": 0,
+  "turns": 2286,
+  "conversations": 883,
+  "split_turns_convs_events": {
+    "warm": [
+      1357,
+      530,
+      1817
+    ],
+    "tune": [
+      437,
+      177,
+      569
+    ],
+    "heldout": [
+      492,
+      176,
+      624
+    ]
+  },
+  "kbrd_tune_top500_score_std": {
+    "median": 0.9432056792014057,
+    "mean": 0.849068102705796,
+    "p05": 0.013721013144114046,
+    "p95": 1.3340757677843345
+  },
+  "kgsf_tune_top500_score_std": {
+    "median": 0.97780004462643,
+    "mean": 0.9504566442735508,
+    "p05": 0.6003992967803138,
+    "p95": 1.3077446373730934
+  },
+  "kg_support_rate_kbrd_pools_all_val": 0.19700174978127735,
+  "kg_support_rate_kgsf_pools_warm_tune": 0.2078896321070234,
+  "kbrd_test_files_opened": false
+}

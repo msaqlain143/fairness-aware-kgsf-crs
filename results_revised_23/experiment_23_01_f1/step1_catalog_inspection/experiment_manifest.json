@@ -1,0 +1,77 @@
+{
+  "experiment": "23.01_step1_catalog_scheme_inspection",
+  "created_utc": "2026-12-25T13:15:23.945311+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "a63d76a7d6e5210c5dfef6e77be475089d34f5a4",
+    "branch": "dev/revised-intrinsic-estimand",
+    "status_porcelain": "M .gitignore\n M README.md\n?? 23_01_catalog_scheme_inspection.py\n?? README_CRSLAB_ORIGINAL.md\n?? requirements-env.txt"
+  },
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit\\experiment_21_22A\\catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_final_test_m2\\experiment_22_27A\\kgsf_independent_test_top500.csv": "39f233d85d7387a11a60a0c66fc3f990e05f57d67ed8de7b9fc2768f8dc609d5"
+  },
+  "catalog_frequency_definition": "Number of movie targets in train Recommender-role utterances",
+  "legacy_quintile_definition": "Five rank-based catalog groups, sorted by (frequency, entity_id); frequency ties may cross boundaries",
+  "catalog_items": 6924,
+  "labelled_items": 568,
+  "labelled_categories": 31,
+  "frequency_summary_all": {
+    "n": 6924,
+    "sum": 26646,
+    "mean": 3.848353552859619,
+    "median": 1.0,
+    "max": 346,
+    "zero": 2477,
+    "one": 2010,
+    "q75": 3.0,
+    "q90": 8.0,
+    "q99": 55.0
+  },
+  "frequency_summary_labelled": {
+    "n": 568,
+    "sum": 1242,
+    "mean": 2.186619718309859,
+    "median": 1.0,
+    "max": 100,
+    "zero": 186,
+    "one": 246,
+    "q75": 1.0,
+    "q90": 4.0,
+    "q99": 35.0
+  },
+  "test_top500_pool_union_items": 4101,
+  "test_events": 4003,
+  "schemes": {
+    "S5": [
+      "0",
+      "1",
+      "2-3",
+      "4-9",
+      ">=10"
+    ],
+    "S3": [
+      "0-1",
+      "2-5",
+      ">=6"
+    ]
+  },
+  "definitions": {
+    "M_cp": "|G_cp|, G_cp = labelled items with category c in fixed level p",
+    "P_c": "levels with M_cp >= n_min",
+    "C_plus": "categories with |P_c| >= 2",
+    "pool_coverage": "share of G_cp items appearing in >= 1 frozen 22.27A test Top-500 pool"
+  },
+  "category_loader": "re-implementation of 22.16 load_metadata (identity-review items excluded)",
+  "outputs": [
+    "pool_coverage_by_level.csv",
+    "scheme_level_counts.csv",
+    "scheme_support_counts.csv",
+    "supported_cells_with_pool_coverage.csv",
+    "train_frequency_distribution.csv",
+    "experiment_manifest.json"
+  ]
+}

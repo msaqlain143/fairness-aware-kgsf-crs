@@ -1,0 +1,27 @@
+{
+  "tau_q_shared": 0.0001,
+  "coverage_guard_min": 0.8571428571428571,
+  "coverage_guard_changes_F2_selection": {
+    "0.95": false,
+    "0.98": false
+  },
+  "coverage_guard_changes_B1_selection": false,
+  "B2_guard_failed": true,
+  "B1": {
+    "lam": 15.0,
+    "norm": "Vc",
+    "init": "warm"
+  },
+  "B2": {
+    "gamma": 0.02
+  },
+  "extensions": [],
+  "B2_gamma_edges": [
+    0.01,
+    0.99
+  ],
+  "B1_lam_edges": [
+    0.1,
+    120.0
+  ]
+}

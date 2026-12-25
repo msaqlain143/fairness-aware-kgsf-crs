@@ -1,0 +1,173 @@
+{
+  "experiment": "23.09_kbrd_validation_check",
+  "created_utc": "2026-12-25T15:07:36.891346+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "a63d76a7d6e5210c5dfef6e77be475089d34f5a4",
+    "branch": "dev/revised-intrinsic-estimand",
+    "status_porcelain": "M .gitignore\n M README.md\n?? 23_01_catalog_scheme_inspection.py\n?? 23_01_f1_rescore_frozen_slates.py\n?? 23_02_f2_validation_tuning.py\n?? 23_03_f3_validation_ablations.py\n?? 23_04_f4_external_baselines_val.py\n?? 23_05_tune_pareto_and_kg_diagnostic.py\n?? 23_06_tune_k2_and_xquad.py\n?? 23_07_tune_extended_joint_guard.py\n?? 23_08_heldout_confirmation.py\n?? 23_09_kbrd_validation_check.py\n?? README_CRSLAB_ORIGINAL.md\n?? requirements-env.txt\n?? results_revised_23/\n?? revised_faircrs/\n?? tests/test_23_revised_properties.py"
+  },
+  "script": "23_09_kbrd_validation_check.py",
+  "script_sha256": "88bc3000044d46a58ab3eb5e99e70b95fe185a53353699f70a31753bdd94ed82",
+  "library_sha256": {
+    "__init__.py": "c745de4412b6ea0638889534544fde6f3f0f993a32b89050f1b7fb2c59e0f8fa",
+    "bootstrap.py": "a1c802a7ab8a9886d5a42fe2f4344510656e7c31717fd68ca16433e52aa1d2f4",
+    "data.py": "e4f8fd81a7f0e7351cb83fdcf9eb62d93e8040ed7324ea3e76d4f29d27ec73cf",
+    "diagnostics.py": "593c2c9311ddb824ef0e4cab30f7ef06c9c65df55c53c18dabb53729efb03333",
+    "diagnostics_2306.py": "53eee4ce9bad57055ac08d243ecffe8f23fcc8eb7cf884a964c5fbfb3438f69b",
+    "experiment.py": "c06f41b613294f80666776343188c5580c538675adc75cb69399bb521ec4f1c2",
+    "groups.py": "f61b5c4670e7068c2ed4fc37af1efee417f5e2aef7d8e8012259694193fb653e",
+    "heldout_2308.py": "0ae5c86eed1ed3ff174d7860e35eb6fd66b2d0980a8e4abef2a805e4a80e0576",
+    "kbrd_2309.py": "359375e6e28950a37d6f96cadc91dc41441571ecd02cd4705fb7bd26d1a8404a",
+    "metrics.py": "5b102dfe277776c46f03afdddfead83e84ef82934eeba9d1b802d846d4663d99",
+    "rerank.py": "5df338478c98d612203833efb6e079121a684e6cf96a7b925fc32a802097fefa"
+  },
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit/experiment_21_22A/catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_corrected/experiment_22_35/relevance_validation/event_candidate_q_ei_R0_filtered.csv": "538a5bd4091ee0ba4ac32654c9ec8c30fb77cc3a58d581856015be8de1cbfbde",
+    "results_corrected/experiment_22_35/kgsf_validation/kgsf_validation_event_manifest.csv": "585e0a375fe0827867278831df9cbebd10a99c02e1d856bb762c4359e351dd18",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/event_level_system_comparisons.csv": "fade67487c76220dda2c8fd7fc6da9463dfa44c5fbb9712fced16a938174f08c"
+  },
+  "test_split_accessed": false,
+  "training_performed": false,
+  "retrieval_performed": false,
+  "backbone": "KBRD",
+  "split_scored": "KBRD validation: warm+tune (audit, K3), tune (selection), held-out (one evaluation)",
+  "test_loaded": false,
+  "kbrd_test_accessed": false,
+  "kgsf_test_accessed": false,
+  "kbrd_inputs_sha256": {
+    "kbrd_top500": "73a96c09e183bbfa7716a586fe6fe30107da0f7214155247eb66b55fb2618147",
+    "kbrd_manifest": "e0a1f45cdd23f2c7c11ca8774b96815edb0ea25129fbe913aac7ae5544dc7df5",
+    "kbrd_export_summary": "5ea84defe6c5d365eebf9486b055a08a00204662bc414a199f992643819fc55c",
+    "kg_ranks_R0": "f6632a539e425f2ff6f8cc28917f7e44c669e09d6fd9b5d7f21be5eb2251f2f1"
+  },
+  "kg_evidence": "R0_filtered retrieval lists (22.35B), kappa = exp(-rank/50)",
+  "kg_lookup_mismatches_vs_22_35B": 0,
+  "A0_tune": {
+    "Recall@10": 0.18453427065026362,
+    "NDCG@10": 0.09862042686395325,
+    "F_n5": 8.056300418246273,
+    "coverage_n5": 0.7857142857142857
+  },
+  "A0_heldout": {
+    "Recall@10": 0.20352564102564102,
+    "NDCG@10": 0.10374496673970156,
+    "F_n5": 8.754448391119523,
+    "coverage_n5": 0.7857142857142857
+  },
+  "coverage_floor_tune": 0.7857142857142857,
+  "lambda_grid": [
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    24.0,
+    32.0,
+    48.0,
+    64.0,
+    96.0,
+    128.0,
+    192.0,
+    256.0,
+    384.0,
+    512.0
+  ],
+  "w0_grid": [
+    0.0,
+    0.15,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "gamma_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "selection_rules": {
+    "primary": "23.07 robust neighbourhood rule (joint r 0.98, else 0.97)",
+    "Bal": "min F_n5 on the joint r = 0.98 tune frontier"
+  },
+  "selected": {
+    "Form1+K2": {
+      "rule": "robust",
+      "selected_at_joint_r": 0.98,
+      "w0": 0.0,
+      "lam": 16.0
+    },
+    "Form1+K2-Bal": {
+      "rule": "frontier_joint_0.98",
+      "selected_at_joint_r": 0.98,
+      "w0": 0.15,
+      "lam": 1.0
+    },
+    "Form1": {
+      "rule": "robust",
+      "selected_at_joint_r": 0.97,
+      "w0": 1.0,
+      "lam": 3.0
+    },
+    "Form1-Bal": {
+      "rule": "frontier_joint_0.98",
+      "selected_at_joint_r": NaN,
+      "w0": null,
+      "lam": null
+    },
+    "Cat_FairCo": {
+      "rule": "robust",
+      "selected_at_joint_r": 0.97,
+      "w0": 1.0,
+      "lam": 12.0
+    },
+    "Global_FairCo": {
+      "rule": "robust",
+      "selected_at_joint_r": NaN,
+      "w0": null,
+      "lam": null
+    },
+    "xQuAD_Cat": {
+      "rule": "robust",
+      "selected_at_joint_r": 0.98,
+      "w0": 1.0,
+      "lam": 0.6
+    }
+  },
+  "parameters_tuned_on_heldout": false,
+  "ledger_init": "zero",
+  "tau_q": 0.0,
+  "form_alpha": 0.0,
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 2309,
+    "unit": "conversation",
+    "paired": true
+  },
+  "runtime_s": 19.1,
+  "outputs": [
+    "step1_audit.json",
+    "step2a_K3_warm_tune.csv",
+    "step2a_reachability_by_level.csv",
+    "step2a_reachability_cells.csv",
+    "step2b_selected_configs.csv",
+    "step2b_tune_joint_frontier.csv",
+    "step2b_tune_points.csv",
+    "step2c_heldout_main_table.csv",
+    "step2c_heldout_paired_contrasts.csv",
+    "experiment_manifest.json"
+  ]
+}

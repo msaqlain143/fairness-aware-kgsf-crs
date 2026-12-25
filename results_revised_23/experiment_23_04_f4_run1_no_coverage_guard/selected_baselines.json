@@ -1,0 +1,20 @@
+{
+  "tau_q_shared": 0.0001,
+  "B1": {
+    "lam": 15.0,
+    "norm": "Vc",
+    "init": "warm"
+  },
+  "B2": {
+    "gamma": 0.5
+  },
+  "extensions": [],
+  "B2_gamma_edges": [
+    0.01,
+    0.99
+  ],
+  "B1_lam_edges": [
+    0.1,
+    120.0
+  ]
+}
