@@ -1,0 +1,17 @@
+{
+ "level_chi2_p": 1.2293936063097082e-10,
+ "level_cramers_v": 0.08118726504878204,
+ "decade_chi2_p": 1.2382675520524322e-46,
+ "decade_cramers_v": 0.1888479510052188,
+ "year_mannwhitney_p": 6.082283449446467e-43,
+ "year_prob_labelled_newer": 0.32534286814571295,
+ "median_year_labelled": 1995.0,
+ "median_year_unlabelled": 2004.0,
+ "missing_year_labelled": 0.0035211267605633804,
+ "missing_year_unlabelled": 0.09628697293895531,
+ "missing_year_total": 614,
+ "mean_train_freq_labelled": 2.186619718309859,
+ "mean_train_freq_unlabelled": 3.9968533668974198,
+ "numeric_id_only_labelled": 0,
+ "numeric_id_only": 812
+}

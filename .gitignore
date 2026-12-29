@@ -280,6 +280,13 @@ external_validation/movielens_32m/*.zip
 # External IMDb datasets
 external_validation/imdb/*.tsv.gz
 
+# Third-party title data that must stay local (sources and checksums in README, Section 2)
+external_validation/movielens_32m/
+external_validation/redial_reference/movies_merged.csv
+
+# Phase 3B matched labels and hand-check sheets
+results_revised_23/phase_3B_local/
+
 results_corrected/
 *.npz
 *.csv

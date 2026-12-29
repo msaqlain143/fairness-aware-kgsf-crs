@@ -1,7 +1,7 @@
 # KG-FairCRS: Category-Conditioned Exposure Fairness for Knowledge-Grounded Conversational Recommendation
 
 > **Repository:** `fairness-aware-kgsf-crs` · **Active branch:** `dev/kg-rag-calibration` · **Backbones:** KGSF and KBRD on ReDial (via CRSLab)
-> **README updated:** 2026-12-29 (branch, commit status and data-use history only) · **HEAD at update:** `77f68e8` (the `23.x` work was committed in `594aa81`; see Section 9)
+> **README updated:** 2026-12-29 (branch, commit status, data-use history and third-party data only) · **HEAD at update:** `77f68e8` (the `23.x` work was committed in `594aa81`; see Section 9)
 > Every path, parameter, count and metric below was read from a file on disk or from `git`. Its source is given next to it.
 
 ## Table of Contents
@@ -85,6 +85,24 @@ The `+cu121` / `+pt23cu121` local-version pins are not on PyPI. Install those wh
 | `results_corrected/experiment_22_35/…` | Frozen KGSF **validation** Top-500, `R0_filtered` KG ranks / $q$, event manifest | All `23.x` manifests record identical hashes. Two of them (`event_candidate_q_ei_R0_filtered.csv`, `event_level_system_comparisons.csv`) match the 22.35J manifest pins. |
 | `results_corrected/experiment_22_04B/…` | Frozen KBRD **validation** Top-500 and event manifest (22.04B) | SHA-256 first recorded in the `23_09` / `23_09b` manifests (`kbrd_validation_top500.csv` `73a96c09…8147`, `kbrd_validation_event_manifest.csv` `e0a1f45c…c7df5`). No earlier manifest pins them, so the two `23.x` runs agree with each other but there is no older reference to check against. |
 | `results_final_test_m2/` | Frozen independent-**test** exports (KGSF 22.27A / 22.27A2, KBRD 22.22) and archived 22.35J outputs | **Test-locked** (Section 8). The 2026-12-25 README audit found **13/13 frozen 22.35J data inputs** matching `results_final_test_m2/experiment_22_35J/experiment_manifest.json`, and 6/6 source scripts matching after CRLF normalisation. They were not re-hashed in this update (test lock). |
+
+### 2.3 Third-party title and genre data
+
+| File in `external_validation/` | In git? | Source | SHA-256 |
+|---|---|---|---|
+| `movielens_32m/ml-32m.zip` | No | MovieLens 32M, <https://grouplens.org/datasets/movielens/> (MD5 `d472be332d4daa821edc399621853b57`) | `e4a68655d7386b8f95f2f2424b2ff975dfdd15ffd59e0d864a14dca43e99d6ee` |
+| `movielens_32m/movies.csv` | No (untracked 2026-12-29) | from the zip; MD5 in the zip's `checksums.txt`: `0df90835c19151f9d819d0822e190797` | `b8e4a824533f4e2ed5db3d7030f5cc98dcf53e16c0bde893a80ce6ad25e143c1` |
+| `movielens_32m/links.csv` | No (untracked 2026-12-29) | from the zip; MD5 in `checksums.txt`: `8f033867bcb4e6be8792b21468b4fa6e` | `2b1f5522a966d532885702ddceadec6ac8585a58fff62a9d55ec13b194786403` |
+| `imdb/title.basics.tsv.gz` | No | IMDb non-commercial datasets, <https://data.imdb.com/non-commercial-datasets/>, file dated 2026-11-05 | `b21a800d45e56eb07f8f8eb87053c63e828b71532cb1b31948c426acd3562c13` |
+| `redial_reference/movies_merged.csv` | No (untracked 2026-12-29) | output format of `match_movies.py` in <https://github.com/RaymondLi0/conversational-recommendations>; where this copy came from was not recorded; 53,022 of its 59,946 rows are MovieLens titles | `8d0167fad28d49601985434609a7d71e77d6a0d84f8eafb606ca286f8714fd04` |
+| `redial_reference/movies_with_mentions.csv` | **Yes** | ReDial, <https://redialdata.github.io/website/> | `6fa9a8be9cdafa5d687cddef74f8cba9b4db384105a615a462143d9550517978` |
+
+The two unzipped MovieLens files use LF line endings and the zip uses CRLF, so their MD5 differs from `checksums.txt`. They are identical after line-ending conversion.
+
+- **ReDial attribution.** `movies_with_mentions.csv` is part of the ReDial dataset (Li, Kahou, Schulz, Michalski, Charlin and Pal, *Towards Deep Conversational Recommendations*, NeurIPS 2018), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It is included unchanged.
+- **MovieLens.** Harper and Konstan, *The MovieLens Datasets: History and Context*, ACM TiiS 5(4), 2015, <https://doi.org/10.1145/2827872>. Use follows the licence in the zip's `README.txt`.
+- **IMDb.** Information courtesy of IMDb (<https://www.imdb.com>). Used with permission.
+- Raw third-party files other than the ReDial title file must not be committed. Earlier commits still contain the three files untracked on 2026-12-29; the history was not rewritten.
 
 ---
 
@@ -446,7 +464,7 @@ Source: `results_final_test_m2/experiment_22_35J/independent_test_system_compari
 - `revised_faircrs.data.guard` refuses paths under `results_final_test_m2`.
 - Disclosure: `23_01` (Phase 1) read frozen test artifacts. It re-scored the archived 22.35J test slates read-only and measured test Top-500 reachability, which was used to prefer S3 over S5 (Section 4.1).
 
-**Data-use history.** Neither the held-out part nor the test split is untouched. Details: `docs/PROTOCOL_23_10_to_23_12.md`, Section 2.
+**Data-use history.** Neither the held-out part nor the test split is untouched. Details: `docs/PROTOCOL_23_10_to_23_12.md`, Section 2. That section also records an unintended text search of the test folder on 2026-12-29.
 
 | Part | KGSF | KBRD |
 |---|---|---|

@@ -55,7 +55,8 @@ Consequences:
 1. The test split is **previously examined for both backbones**. It must not be called untouched or unseen. The earlier statement "22.22-22.34" is correct but incomplete: KGSF use began before 22.22, and 23.01 came after 22.35J.
 2. **Test information reached the `23.x` design.** 23.01 measured which popularity levels appear in the KGSF test candidate pools, and the README gives that as the reason for choosing S3 over S5. The KG weight `exp(-rank/50)` uses the constant 50 fixed in 22.31, a script that works on KGSF test candidates. (The exponential form came earlier, from 22.18 on KBRD validation, which had 50 in its grid but was not limited to it.)
 3. **Disclosure to use in the paper.** The S3 grouping and the KG decay constant 50 were partly informed by test data. The test splits of both backbones were examined in earlier experiments. F5 and F6 are therefore re-evaluations, not clean confirmations.
-4. What can be said: no `23.x` reranker has been run on the test split. F5 and F6 will be **frozen-setting re-evaluations on a previously examined split**.
+4. **Unintended search (2026-12-29, Phase 3B).** A text search for genre code covered the whole repository and removed `results_final_test_m2` only from its output. It may have opened `.py`, `.md` or `.ipynb` files in `results_final_test_m2/` and in the copy under `KG_FairCRS_FINAL_EVIDENCE_INPUTS/results_final_test_m2/`. No content from these folders was displayed, and no result used it. All later searches exclude the folder in the search command itself.
+5. What can be said: no `23.x` reranker has been run on the test split. F5 and F6 will be **frozen-setting re-evaluations on a previously examined split**.
 
 ---
 
@@ -334,6 +335,8 @@ Each script first runs on a small subset.
 **Deviation log:**
 
 - 2026-12-29: main method and scope of 23.11 changed after seeing 23.10. See Section 15.
+- 2026-12-29: an unintended text search may have opened files in the test-split folder. See Section 2.4, item 4.
+- 2026-12-29: 23.12 is paused for an audit of the genre labels (Phase 3B, `docs/GENRE_MATCHING_RULE.md`).
 
 ---
 
