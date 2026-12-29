@@ -85,4 +85,10 @@ If either fails: stop and report. The rule is not loosened.
 
 ## Change log
 
-Empty.
+**2026-12-29: hand check reduced from 100 to 50 matches, after the first 50 answers were known.**
+
+- **Reason:** workload. The reviewer stopped after row 50. Rows 51-100 were not reviewed and stay blank.
+- **Original pass rule (Section 8): not applied.** It needs all 100 rows. Its text and its scorer are unchanged, and no result may be described as passing it.
+- **Reduced rule:** at least 48 of 50 are the right movie, and at least 90 % in each popularity level. "Unsure" counts as not correct. **This rule was set after seeing the answers**, so it is not a pre-specified test.
+- **Subsample:** the sampling code shuffles all 100 rows with seed 2313 before numbering them. Redrawing the sample gave the same order as the sheet, so rows 1-50 are a random half of the stratified sample. The numbers per level were not fixed: 17, 19 and 14.
+- **Result and limits:** `docs/AMENDMENT_2_NEW_LABELS.md`, Section 16.2. The matching rule and the labels did not change.

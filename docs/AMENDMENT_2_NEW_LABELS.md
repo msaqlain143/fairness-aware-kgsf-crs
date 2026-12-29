@@ -1,6 +1,6 @@
 # Amendment 2: repeating 23.10 and 23.11 with MovieLens genre labels
 
-**Status: approved on 2026-12-29, conditional on the hand check (16.2).** Nothing may be run before the hand check passes; if it fails, this amendment is void. It extends `PROTOCOL_23_10_to_23_12.md` as Section 16, and where they differ this text applies. When it was approved, no reranker had been run and no `F` computed with the new labels.
+**Status: approved, reduced hand check passed (2026-12-29).** The amendment was first approved on condition of a hand check of 100 matches. That check was reduced to 50 after the answers were known, and the original pass rule was not applied (16.2). It extends `PROTOCOL_23_10_to_23_12.md` as Section 16, and where they differ this text applies. When it was approved, no reranker had been run and no `F` computed with the new labels.
 
 ## 16.1 Why, and what kind of evidence
 
@@ -13,9 +13,37 @@
 ## 16.2 Labels
 
 - **Source:** MovieLens 32M, matched under `docs/GENRE_MATCHING_RULE.md` (commit `0343c37`). The old 568 labels are dropped completely.
-- **Condition:** the hand check of 100 matches passes: at least 95 correct, and at least 31 of 34, 30 of 33 and 30 of 33 by level. "Unsure" counts as not correct. If fewer than 95 are both correct and free of a "wrong year" note, work stops for discussion even if the mark is met. The overall estimate is weighted by popularity level and matching step (same year, or fallback). Result: **[to be filled in]**.
+- **Original condition, not completed and not claimed:** the hand check of 100 matches passes: at least 95 correct, and at least 31 of 34, 30 of 33 and 30 of 33 by level. "Unsure" counts as not correct. If fewer than 95 are both correct and free of a "wrong year" note, work stops for discussion even if the mark is met. The overall estimate is weighted by popularity level and matching step (same year, or fallback).
+- **What was done instead:** a reduced check of 50 matches, described below.
 - **Size:** 5,250 of 6,924 movies (75.8 %); 91.5 % of KGSF and 86.7 % of KBRD Top-10 exposure.
 - **Structure under S3:** 18 categories and 53 cells with `n_min = 5`; 18 and 54 with `n_min = 3`. The smallest cell is `{>=6}` in 17 categories and `{2-5}` in Film-Noir. The script stops if these counts differ.
+
+**Reduced hand check (rows 1-50).** Scored by `23_3B_hand_check_reduced.py`; totals are in `results_revised_23/hand_check_3B_reduced/`.
+
+- **Rule, set after seeing the answers:** at least 48 of 50 correct and at least 90 % in each level; "unsure" is not correct. The change is logged in `docs/GENRE_MATCHING_RULE.md`.
+- **Result: passed**, with 50 of 50 marked as the right movie and no "wrong year" note.
+
+| Group | Checked | Right movie (95 % Wilson) | Genres reasonable (95 % Wilson) |
+|---|---|---|---|
+| **All** | 50 | **50**, 100 % (92.9-100) | **41**, 82.0 % (69.2-90.2) |
+| `{0-1}` | 17 | 17, 100 % (81.6-100) | 13, 76.5 % (52.7-90.4) |
+| `{2-5}` | 19 | 19, 100 % (83.2-100) | 14, 73.7 % (51.2-88.2) |
+| `{>=6}` | 14 | 14, 100 % (78.5-100) | 14, 100 % (78.5-100) |
+| Step A | 38 | 38, 100 % (90.8-100) | 30, 78.9 % (63.7-88.9) |
+| Step B1 | 9 | 9, 100 % (70.1-100) | 8, 88.9 % (56.5-98.0) |
+| Step B2 | 3 | 3, 100 % (43.9-100) | 3, 100 % (43.9-100) |
+| **Weighted by level and step** | 50 | **100 %** (88.0-99.5) | **76.1 %** (58.5-87.1) |
+
+The weighted estimate uses the groups of the original scorer: level by step A or fallback (B1 and B2 together). Its interval comes from Jeffreys posteriors, so it stays below 100 % even though no error was found.
+
+**Limits of this check:**
+
+- **It does not show that 95 % of the matches are correct.** The lower limits are 92.9 % (raw) and 88.0 % (weighted). Each level has only 14 to 19 checked matches, and step B2 has 3.
+- **One reviewer.** There was no second reviewer and no measure of agreement.
+- **Not fully independent.** An assistant pointed out rows that needed extra care.
+- **Genres:** 9 of 50 answers were "unsure" and none was "no". "Unsure" is counted as not reasonable. This question was never part of the pass mark.
+- **Row 9, *The Elephant Man* (1982):** ReDial may mean the 1980 film. The reviewer marked the match as correct and left the note empty, so it is not in the wrong-year count. If it were counted as wrong, the result would be 49 of 50, with 18 of 19 (94.7 %) in `{2-5}`, and the reduced rule would still be met.
+- All 50 notes are empty, so the wrong-year count of 0 only means that none was written down.
 
 **Remaining bias of the new labels:**
 

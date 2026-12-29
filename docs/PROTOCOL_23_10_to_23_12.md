@@ -338,6 +338,7 @@ Each script first runs on a small subset.
 - 2026-12-29: an unintended text search may have opened files in the test-split folder. See Section 2.4, item 4.
 - 2026-12-29: 23.12 is paused for an audit of the genre labels (Phase 3B, `docs/GENRE_MATCHING_RULE.md`).
 - 2026-12-29: Amendment 2 (`docs/AMENDMENT_2_NEW_LABELS.md`) repeats 23.10 and 23.11 with MovieLens labels. Approved, conditional on the hand check of the labels.
+- 2026-12-29: the hand check of the MovieLens labels was reduced from 100 to 50 matches after the first 50 answers were known. The reduced rule was set after seeing the answers and is not the original pass rule. It was met (50 of 50). See `docs/GENRE_MATCHING_RULE.md`, change log, and Amendment 2, Section 16.2.
 
 ---
 

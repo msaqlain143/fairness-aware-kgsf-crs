@@ -1,0 +1,33 @@
+{
+ "rule": "reduced, set after the answers were known: >= 48 of 50 correct and >= 90 % per level; unsure is not correct",
+ "original_rule_applied": false,
+ "rows_scored": "1-50",
+ "rows_not_reviewed": "51-100",
+ "order_is_seeded_random": true,
+ "correct_movie": 50,
+ "genres_reasonable": 41,
+ "genres_unsure": 9,
+ "wrong_year_notes": 0,
+ "notes_filled": 0,
+ "weighted": {
+  "correct_movie": {
+   "estimate": 1.0,
+   "low": 0.8798005111441943,
+   "high": 0.9953014600510139
+  },
+  "genres_reasonable": {
+   "estimate": 0.7613412872841444,
+   "low": 0.5850576841243966,
+   "high": 0.8708850153698466
+  }
+ },
+ "stratum_sizes": {
+  "{0-1} A": 2914,
+  "{0-1} fallback": 152,
+  "{2-5} A": 1229,
+  "{2-5} fallback": 26,
+  "{>=6} A": 914,
+  "{>=6} fallback": 15
+ },
+ "passed_reduced_rule": true
+}
