@@ -339,6 +339,8 @@ Each script first runs on a small subset.
 - 2026-12-29: 23.12 is paused for an audit of the genre labels (Phase 3B, `docs/GENRE_MATCHING_RULE.md`).
 - 2026-12-29: Amendment 2 (`docs/AMENDMENT_2_NEW_LABELS.md`) repeats 23.10 and 23.11 with MovieLens labels. Approved, conditional on the hand check of the labels.
 - 2026-12-29: the hand check of the MovieLens labels was reduced from 100 to 50 matches after the first 50 answers were known. The reduced rule was set after seeing the answers and is not the original pass rule. It was met (50 of 50). See `docs/GENRE_MATCHING_RULE.md`, change log, and Amendment 2, Section 16.2.
+- 2026-12-29: **final-test scripts renamed.** The original brief called them `23_13_F5_kgsf_test.py` and `23_14_F6_kbrd_test.py`. They are now `23_15_F5_kgsf_test.py` (F5, KGSF) and `23_16_F6_kbrd_test.py` (F6, KBRD), because 23.13 and 23.14 are development runs under Amendment 2. Neither final-test script has been written or run.
+- 2026-12-29: descriptive analysis of bias before reranking added (Amendment 2, Section 16.13), before any `F` with the new labels was computed.
 
 ---
 

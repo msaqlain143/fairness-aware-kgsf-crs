@@ -188,3 +188,57 @@ Each folder also holds `tables.tex`, `console_output.log` and `experiment_manife
 - **Graph:** the decision rule of Section 11, applied to each controller.
 - **Cat-FairCo against Relative shortfall:** the labels of Section 15.3. If they are equivalent or unresolved, the paper presents them as two weightings of one controller.
 - **Target and evaluation:** if the labelled-for-unlabelled step still explains most of the gain, the paper states that the metric mainly rewards label coverage.
+
+## 16.13 Added analysis: bias before any reranking (2026-12-29)
+
+**Added on 2026-12-29, after the hand check and before any `F` with the new labels was computed.** Descriptive. It changes no other part of this amendment and enters no decision rule.
+
+**Questions.** Does within-genre popularity bias exist under representative labels? Do the models amplify it beyond what human recommenders do?
+
+**Script:** `23_13a_bias_before_reranking.py`, run once, before 23.13. Output: `results_revised_23/experiment_23_13a_bias_before_reranking/`. It uses the frozen backbone Top-10 lists on the 1,794 warm + tune turns, as one pool. Nothing is reranked or selected.
+
+**Sources compared, on the same turns:**
+
+| Source | Weight |
+|---|---|
+| Catalogue | one per movie; within genres these are the target shares `m_{c,p}` |
+| Human recommenders | the target movies of each turn, repeated targets counted once, **no position weights** |
+| KGSF, KBRD | position-discounted Top-10 exposure, as in `F` |
+| KBRD without near-flat turns | same; human shares are recomputed on those turns |
+
+The model shares are also given without position weights, as a check that the comparison does not depend on them.
+
+**Reported:**
+
+1. `F`, coverage, `D_c` per genre and `theta = exposure share / target share` per genre and level, for each backbone and for the human recommendations.
+2. Shares per popularity level over all movies and over labelled movies, for all sources.
+3. Model minus human: share of each level (all movies, labelled movies, and the mean over genres), and `F`.
+
+Intervals: 95 % percentile, 2,000 resamples of conversations, seed 23130.
+
+**Reading, fixed now:**
+
+- **Bias exists** for a source if the mean over genres of `theta` for `{>=6}` has an interval above 1. The number of genres with their own interval above 1 is given beside it.
+- **Models amplify** if the mean over genres of the `{>=6}` share, model minus human, has an interval above 0. They **dampen** it if the interval is below 0. Otherwise this is unresolved. The other two levels are always shown as well.
+- Film-Noir has no supported `{>=6}` cell, so these means use 17 genres.
+
+**Limits.**
+
+- Popularity levels come from training counts, which are themselves human recommendations. Human targets are therefore expected to lean towards popular movies. The comparison shows amplification relative to human behaviour, not whether that behaviour is fair.
+- `D_c` is biased upwards when a genre has few observations. There are 2,360 human targets against about 18,000 displayed slots, so `D_c` and `F` of the human recommendations are inflated more. The share differences do not have this problem, and the reading above uses them.
+- A human recommender names one or two movies per turn; a model shows ten.
+- Rare movies are labelled less often (16.2: 68 % against 94 % of popular ones), so the within-genre part misses more of them.
+
+## 16.14 Details fixed before the runs (2026-12-29)
+
+The amendment left these open. They were written before any `F` with the new labels was computed.
+
+- **Smallest cell, tie.** Fantasy has 109 movies in both `{2-5}` and `{>=6}`. A tie goes to the more popular level. The counts in 16.2 (17 and 1) hold with this rule.
+- **Coverage-corrected sizes.** Only the sizes and target shares change. The supported cells stay the 53 of the main structure, and the corrected shares are used both by the controllers and in `F`.
+- **IMDb genres.** IMDb's own genre names, for movies matched to IMDb under the same rule. Which genres are comparable is decided by S3 and `n_min = 5`.
+- **Rescoring without a genre.** Removing a genre from fixed lists leaves every other cell unchanged, so `F` is the mean of the remaining `D_c`.
+- **Comparison 10** also gives each controller against the backbone in every re-selected analysis, without a change to its passes or rules.
+- **`theta` and levels (16.8)** are given for Relative shortfall against Cat-FairCo and for each controller against the backbone.
+- **Decision rule at other `r`.** The rule of Section 11 is primary at `r = .97`. It is also shown at the other `r`, with Holm inside each family and `r`, as secondary. KG-shuffled-all is outside the Holm families, and its p-values are unadjusted.
+- **Local folder for lists:** `results_revised_23/phase_3B_local/experiment_23_13_lists/`. The manifests hold the SHA-256 of these files and of the label file, `matched_labels_movielens.csv` (`3bc1661a85b2e69d3239147a915c2a7c5f1b9bccae9b0cefc76d55deb9214445`).
+- **Script numbers.** 23.13 and 23.14 here are development runs. The two final-test scripts to which the original brief gave these numbers are renamed `23_15_F5_kgsf_test.py` and `23_16_F6_kbrd_test.py`. They have not been written.
