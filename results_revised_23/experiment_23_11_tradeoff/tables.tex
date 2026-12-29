@@ -1,0 +1,44 @@
+\begin{table}[t]\centering
+\caption{Cross-fitted results at $r=.97$ (exploratory, development data).}\label{tab:2311main}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Backbone & System & $F$ & Cat. & mean $\theta_{\min}$ & worst $\theta_{\min}$ & R@10 & N@10 & MRR@10 & R ret. & Lab. share \\
+\midrule
+KGSF & Backbone & 5.718 & 14.000 & 0.090 & 0.000 & 0.200 & 0.107 & 0.079 & 1.000 & 0.027 \\
+KGSF & Relative shortfall & 1.196 & 14.000 & 0.619 & 0.376 & 0.194 & 0.105 & 0.078 & 0.966 & 0.062 \\
+KGSF & Relative shortfall + KG & 0.936 & 14.000 & 0.670 & 0.404 & 0.194 & 0.104 & 0.076 & 0.968 & 0.068 \\
+KGSF & Cat-FairCo & 1.195 & 14.000 & 0.658 & 0.310 & 0.196 & 0.105 & 0.078 & 0.977 & 0.059 \\
+KGSF & Cat-FairCo + KG & 0.730 & 14.000 & 0.742 & 0.465 & 0.194 & 0.104 & 0.077 & 0.968 & 0.071 \\
+KGSF & Global-FairCo & 5.745 & 13.000 & 0.099 & 0.000 & 0.200 & 0.107 & 0.079 & 0.998 & 0.027 \\
+KGSF & xQuAD-Cat & 3.146 & 14.000 & 0.412 & 0.000 & 0.194 & 0.105 & 0.078 & 0.970 & 0.058 \\
+KGSF & xQuAD-Pop & 4.463 & 14.000 & 0.224 & 0.000 & 0.196 & 0.106 & 0.078 & 0.977 & 0.029 \\
+KGSF & Cat-FairCo + KG-shuffled & 0.830 & 14.000 & 0.721 & 0.411 & 0.195 & 0.104 & 0.077 & 0.973 & 0.069 \\
+KBRD & Backbone & 6.623 & 13.000 & 0.092 & 0.000 & 0.183 & 0.097 & 0.071 & 1.000 & 0.027 \\
+KBRD & Relative shortfall & 0.055 & 14.000 & 0.900 & 0.790 & 0.178 & 0.095 & 0.069 & 0.970 & 0.222 \\
+KBRD & Relative shortfall + KG & 0.056 & 14.000 & 0.899 & 0.786 & 0.177 & 0.094 & 0.069 & 0.968 & 0.225 \\
+KBRD & Cat-FairCo & 0.056 & 14.000 & 0.834 & 0.612 & 0.177 & 0.095 & 0.070 & 0.968 & 0.217 \\
+KBRD & Cat-FairCo + KG & 0.048 & 14.000 & 0.851 & 0.628 & 0.178 & 0.095 & 0.070 & 0.972 & 0.225 \\
+KBRD & Global-FairCo & 4.865 & 14.000 & 0.163 & 0.000 & 0.178 & 0.096 & 0.071 & 0.970 & 0.031 \\
+KBRD & xQuAD-Cat & 2.401 & 14.000 & 0.304 & 0.000 & 0.182 & 0.097 & 0.071 & 0.993 & 0.057 \\
+KBRD & xQuAD-Pop & 4.825 & 14.000 & 0.105 & 0.000 & 0.179 & 0.096 & 0.070 & 0.979 & 0.032 \\
+KBRD & Cat-FairCo + KG-shuffled & 0.047 & 14.000 & 0.851 & 0.651 & 0.177 & 0.094 & 0.069 & 0.969 & 0.225 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[t]\centering
+\caption{Relative shortfall minus Cat-FairCo (exploratory). Negative $\Delta F$ favours Relative shortfall.}\label{tab:2311cmp}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Backbone & $r$ & $\Delta F$ & low & high & $F$ label & $\Delta$R@10 & low & high & R@10 label \\
+\midrule
+KGSF & 0.990 & -0.002 & -0.265 & 0.256 & Unresolved & 0.000 & -0.002 & 0.002 & Equivalent \\
+KGSF & 0.980 & -0.068 & -0.370 & 0.088 & Unresolved & 0.000 & -0.001 & 0.002 & Equivalent \\
+KGSF & 0.970 & 0.002 & -0.198 & 0.175 & Unresolved & -0.002 & -0.005 & -0.000 & Unresolved \\
+KGSF & 0.950 & 0.247 & 0.144 & 0.373 & Worse & 0.002 & -0.001 & 0.004 & Unresolved \\
+KBRD & 0.990 & 1.060 & 0.687 & 1.469 & Worse & 0.001 & 0.000 & 0.002 & Equivalent \\
+KBRD & 0.980 & -0.012 & -0.086 & 0.034 & At floor & -0.002 & -0.005 & 0.000 & Unresolved \\
+KBRD & 0.970 & -0.001 & -0.040 & 0.036 & At floor & 0.000 & -0.002 & 0.003 & Unresolved \\
+KBRD & 0.950 & 0.001 & -0.016 & 0.024 & At floor & -0.001 & -0.004 & 0.001 & Unresolved \\
+\bottomrule
+\end{tabular}
+\end{table}

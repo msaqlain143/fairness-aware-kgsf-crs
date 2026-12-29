@@ -1,0 +1,487 @@
+backbone,turns,system,seed,recall_retention,F_n5
+KGSF,all,Cat-FairCo + KG-shuffled,6,0.95,0.30537440905909996
+KGSF,all,Cat-FairCo + KG-shuffled,6,0.96,0.46520054062949984
+KGSF,all,Cat-FairCo + KG-shuffled,6,0.97,0.5629366623547563
+KGSF,all,Cat-FairCo + KG-shuffled,6,0.98,0.640536289636795
+KGSF,all,Cat-FairCo + KG-shuffled,6,0.99,1.0362229875420728
+KGSF,all,Cat-FairCo + KG-shuffled,6,1.0,3.405439607406457
+KGSF,all,Cat-FairCo + KG-shuffled,5,0.95,0.3278148430227894
+KGSF,all,Cat-FairCo + KG-shuffled,5,0.96,0.4119745306336438
+KGSF,all,Cat-FairCo + KG-shuffled,5,0.97,0.5065892229489743
+KGSF,all,Cat-FairCo + KG-shuffled,5,0.98,0.5561491252862377
+KGSF,all,Cat-FairCo + KG-shuffled,5,0.99,0.9321529109700547
+KGSF,all,Cat-FairCo + KG-shuffled,5,1.0,4.765779163575665
+KGSF,all,Cat-FairCo + KG-shuffled,4,0.95,0.2947386659001083
+KGSF,all,Cat-FairCo + KG-shuffled,4,0.96,0.42895473471540396
+KGSF,all,Cat-FairCo + KG-shuffled,4,0.97,0.503374616064498
+KGSF,all,Cat-FairCo + KG-shuffled,4,0.98,0.5467388029521256
+KGSF,all,Cat-FairCo + KG-shuffled,4,0.99,0.9549014084782376
+KGSF,all,Cat-FairCo + KG-shuffled,4,1.0,5.490573081512709
+KGSF,all,Cat-FairCo + KG-shuffled,2,0.95,0.32962390314546164
+KGSF,all,Cat-FairCo + KG-shuffled,2,0.96,0.44888818846171763
+KGSF,all,Cat-FairCo + KG-shuffled,2,0.97,0.5149488222429397
+KGSF,all,Cat-FairCo + KG-shuffled,2,0.98,0.5681623800629457
+KGSF,all,Cat-FairCo + KG-shuffled,2,0.99,0.7350152742309771
+KGSF,all,Cat-FairCo + KG-shuffled,2,1.0,4.832260776808453
+KGSF,all,Cat-FairCo + KG-shuffled,7,0.95,0.3269714923771072
+KGSF,all,Cat-FairCo + KG-shuffled,7,0.96,0.5781030859432463
+KGSF,all,Cat-FairCo + KG-shuffled,7,0.97,0.5899091640297084
+KGSF,all,Cat-FairCo + KG-shuffled,7,0.98,0.6017152421161704
+KGSF,all,Cat-FairCo + KG-shuffled,7,0.99,0.717772859947921
+KGSF,all,Cat-FairCo + KG-shuffled,7,1.0,1.8836498864304703
+KGSF,all,Cat-FairCo + KG-shuffled,8,0.95,0.34191333305193117
+KGSF,all,Cat-FairCo + KG-shuffled,8,0.96,0.47242587723966223
+KGSF,all,Cat-FairCo + KG-shuffled,8,0.97,0.5673042638652219
+KGSF,all,Cat-FairCo + KG-shuffled,8,0.98,0.6903225692397785
+KGSF,all,Cat-FairCo + KG-shuffled,8,0.99,1.117173248324444
+KGSF,all,Cat-FairCo + KG-shuffled,8,1.0,5.474686125243151
+KGSF,all,Cat-FairCo + KG-shuffled,1,0.95,0.336871603613895
+KGSF,all,Cat-FairCo + KG-shuffled,1,0.96,0.4483126306339084
+KGSF,all,Cat-FairCo + KG-shuffled,1,0.97,0.5124220036897266
+KGSF,all,Cat-FairCo + KG-shuffled,1,0.98,0.5441908872041719
+KGSF,all,Cat-FairCo + KG-shuffled,1,0.99,0.7262880240785493
+KGSF,all,Cat-FairCo + KG-shuffled,1,1.0,4.941039438512898
+KGSF,all,Cat-FairCo + KG-shuffled,3,0.95,0.31168882958820215
+KGSF,all,Cat-FairCo + KG-shuffled,3,0.96,0.4504101453815754
+KGSF,all,Cat-FairCo + KG-shuffled,3,0.97,0.5264641070453391
+KGSF,all,Cat-FairCo + KG-shuffled,3,0.98,0.5780897753886075
+KGSF,all,Cat-FairCo + KG-shuffled,3,0.99,0.8236380215676852
+KGSF,all,Cat-FairCo + KG-shuffled,3,1.0,5.489205883456892
+KGSF,all,Cat-FairCo + KG-shuffled,15,0.95,0.30789694240095145
+KGSF,all,Cat-FairCo + KG-shuffled,15,0.96,0.39221607170702283
+KGSF,all,Cat-FairCo + KG-shuffled,15,0.97,0.5890396616228761
+KGSF,all,Cat-FairCo + KG-shuffled,15,0.98,0.646006187350695
+KGSF,all,Cat-FairCo + KG-shuffled,15,0.99,1.1707896448908215
+KGSF,all,Cat-FairCo + KG-shuffled,15,1.0,4.89516620081037
+KGSF,all,Cat-FairCo + KG-shuffled,9,0.95,0.29490590628892566
+KGSF,all,Cat-FairCo + KG-shuffled,9,0.96,0.4113627313362195
+KGSF,all,Cat-FairCo + KG-shuffled,9,0.97,0.5169149029237373
+KGSF,all,Cat-FairCo + KG-shuffled,9,0.98,0.6004754712724419
+KGSF,all,Cat-FairCo + KG-shuffled,9,0.99,0.9379506585740803
+KGSF,all,Cat-FairCo + KG-shuffled,9,1.0,1.4950054596996782
+KGSF,all,Cat-FairCo + KG-shuffled,11,0.95,0.2321916328901561
+KGSF,all,Cat-FairCo + KG-shuffled,11,0.96,0.4449414619049529
+KGSF,all,Cat-FairCo + KG-shuffled,11,0.97,0.5452768073088047
+KGSF,all,Cat-FairCo + KG-shuffled,11,0.98,0.6904313368475599
+KGSF,all,Cat-FairCo + KG-shuffled,11,0.99,0.937492251900802
+KGSF,all,Cat-FairCo + KG-shuffled,11,1.0,3.98672079523315
+KGSF,all,Cat-FairCo + KG-shuffled,14,0.95,0.34433689393390726
+KGSF,all,Cat-FairCo + KG-shuffled,14,0.96,0.46124545022434
+KGSF,all,Cat-FairCo + KG-shuffled,14,0.97,0.5405675661230886
+KGSF,all,Cat-FairCo + KG-shuffled,14,0.98,0.6054815724147258
+KGSF,all,Cat-FairCo + KG-shuffled,14,0.99,1.0570012559998472
+KGSF,all,Cat-FairCo + KG-shuffled,14,1.0,3.7022570326592623
+KGSF,all,Cat-FairCo + KG-shuffled,12,0.95,0.3510489819609276
+KGSF,all,Cat-FairCo + KG-shuffled,12,0.96,0.5129431358975751
+KGSF,all,Cat-FairCo + KG-shuffled,12,0.97,0.570216021814651
+KGSF,all,Cat-FairCo + KG-shuffled,12,0.98,0.5977263645046891
+KGSF,all,Cat-FairCo + KG-shuffled,12,0.99,0.8679808364169329
+KGSF,all,Cat-FairCo + KG-shuffled,12,1.0,5.045379985614298
+KGSF,all,Cat-FairCo + KG-shuffled,16,0.95,0.32809976630471316
+KGSF,all,Cat-FairCo + KG-shuffled,16,0.96,0.38927737295335485
+KGSF,all,Cat-FairCo + KG-shuffled,16,0.97,0.5790101626758609
+KGSF,all,Cat-FairCo + KG-shuffled,16,0.98,0.7614715170621063
+KGSF,all,Cat-FairCo + KG-shuffled,16,0.99,0.9374385111236465
+KGSF,all,Cat-FairCo + KG-shuffled,16,1.0,4.692042648655827
+KGSF,all,Cat-FairCo + KG-shuffled,13,0.95,0.3329896334940155
+KGSF,all,Cat-FairCo + KG-shuffled,13,0.96,0.41830072237090865
+KGSF,all,Cat-FairCo + KG-shuffled,13,0.97,0.498670770778942
+KGSF,all,Cat-FairCo + KG-shuffled,13,0.98,0.5551286233376783
+KGSF,all,Cat-FairCo + KG-shuffled,13,0.99,0.7336678060002418
+KGSF,all,Cat-FairCo + KG-shuffled,13,1.0,4.871599141440504
+KGSF,all,Cat-FairCo + KG-shuffled,10,0.95,0.30556064259003024
+KGSF,all,Cat-FairCo + KG-shuffled,10,0.96,0.4276975052828731
+KGSF,all,Cat-FairCo + KG-shuffled,10,0.97,0.561472889093183
+KGSF,all,Cat-FairCo + KG-shuffled,10,0.98,0.6433664014502298
+KGSF,all,Cat-FairCo + KG-shuffled,10,0.99,1.15768081182848
+KGSF,all,Cat-FairCo + KG-shuffled,10,1.0,4.963969326401652
+KGSF,all,Relative shortfall,0,0.95,0.5310413724740287
+KGSF,all,Relative shortfall,0,0.96,0.7090482115459784
+KGSF,all,Relative shortfall,0,0.97,1.1043590894419362
+KGSF,all,Relative shortfall,0,0.98,1.5372987802224325
+KGSF,all,Relative shortfall,0,0.99,2.079756167877269
+KGSF,all,Relative shortfall,0,1.0,5.134228869228669
+KGSF,all,Cat-FairCo,0,0.95,0.37396034593476524
+KGSF,all,Cat-FairCo,0,0.96,0.5885556154651151
+KGSF,all,Cat-FairCo,0,0.97,0.8811215530964229
+KGSF,all,Cat-FairCo,0,0.98,1.5617112656993506
+KGSF,all,Cat-FairCo,0,0.99,2.2174998861952666
+KGSF,all,Cat-FairCo,0,1.0,5.078366476564303
+KGSF,all,Global-FairCo,0,0.95,4.046625949266537
+KGSF,all,Global-FairCo,0,0.96,
+KGSF,all,Global-FairCo,0,0.97,
+KGSF,all,Global-FairCo,0,0.98,
+KGSF,all,Global-FairCo,0,0.99,
+KGSF,all,Global-FairCo,0,1.0,
+KGSF,all,xQuAD-Cat,0,0.95,1.5834414465173348
+KGSF,all,xQuAD-Cat,0,0.96,1.8390177319159262
+KGSF,all,xQuAD-Cat,0,0.97,2.7233665074736324
+KGSF,all,xQuAD-Cat,0,0.98,3.7595448607075594
+KGSF,all,xQuAD-Cat,0,0.99,4.759371374599307
+KGSF,all,xQuAD-Cat,0,1.0,5.1665189171476715
+KGSF,all,xQuAD-Pop,0,0.95,3.795273631015784
+KGSF,all,xQuAD-Pop,0,0.96,3.960158832333743
+KGSF,all,xQuAD-Pop,0,0.97,4.450282703109762
+KGSF,all,xQuAD-Pop,0,0.98,5.11909419282462
+KGSF,all,xQuAD-Pop,0,0.99,5.450071300417284
+KGSF,all,xQuAD-Pop,0,1.0,
+KGSF,all,Cat-FairCo + KG-shuffled,17,0.95,0.3520522119200166
+KGSF,all,Cat-FairCo + KG-shuffled,17,0.96,0.536860940929716
+KGSF,all,Cat-FairCo + KG-shuffled,17,0.97,0.579082039006593
+KGSF,all,Cat-FairCo + KG-shuffled,17,0.98,0.7530478791899583
+KGSF,all,Cat-FairCo + KG-shuffled,17,0.99,0.9985528061634861
+KGSF,all,Cat-FairCo + KG-shuffled,17,1.0,5.491136951713947
+KGSF,all,Cat-FairCo + KG-shuffled,20,0.95,0.22925840446641238
+KGSF,all,Cat-FairCo + KG-shuffled,20,0.96,0.3956028055123111
+KGSF,all,Cat-FairCo + KG-shuffled,20,0.97,0.47710117069802427
+KGSF,all,Cat-FairCo + KG-shuffled,20,0.98,0.624782094168071
+KGSF,all,Cat-FairCo + KG-shuffled,20,0.99,1.0097726381707763
+KGSF,all,Cat-FairCo + KG-shuffled,20,1.0,4.331505275214004
+KGSF,all,Cat-FairCo + KG-shuffled,18,0.95,0.32420011777297364
+KGSF,all,Cat-FairCo + KG-shuffled,18,0.96,0.45471229566403415
+KGSF,all,Cat-FairCo + KG-shuffled,18,0.97,0.610975444411138
+KGSF,all,Cat-FairCo + KG-shuffled,18,0.98,0.7207617186395526
+KGSF,all,Cat-FairCo + KG-shuffled,18,0.99,1.0540978783767054
+KGSF,all,Cat-FairCo + KG-shuffled,18,1.0,3.854009648701791
+KGSF,all,Cat-FairCo + KG-shuffled,19,0.95,0.33216544473401716
+KGSF,all,Cat-FairCo + KG-shuffled,19,0.96,0.4993187730760102
+KGSF,all,Cat-FairCo + KG-shuffled,19,0.97,0.5871697912216727
+KGSF,all,Cat-FairCo + KG-shuffled,19,0.98,0.6037752261684801
+KGSF,all,Cat-FairCo + KG-shuffled,19,0.99,0.9581965475670368
+KGSF,all,Cat-FairCo + KG-shuffled,19,1.0,1.9361552128564419
+KGSF,all,Cat-FairCo + KG,0,0.95,0.29544311929159534
+KGSF,all,Cat-FairCo + KG,0,0.96,0.5086356089156078
+KGSF,all,Cat-FairCo + KG,0,0.97,0.5613910531036702
+KGSF,all,Cat-FairCo + KG,0,0.98,0.5951134705391166
+KGSF,all,Cat-FairCo + KG,0,0.99,0.8279686108013022
+KGSF,all,Cat-FairCo + KG,0,1.0,2.765530264044628
+KGSF,all,Relative shortfall + KG,0,0.95,0.3313436664785103
+KGSF,all,Relative shortfall + KG,0,0.96,0.4416644526855858
+KGSF,all,Relative shortfall + KG,0,0.97,0.49310128433522765
+KGSF,all,Relative shortfall + KG,0,0.98,0.5698443997698311
+KGSF,all,Relative shortfall + KG,0,0.99,0.8219826448068582
+KGSF,all,Relative shortfall + KG,0,1.0,3.8634421456490524
+KBRD,all,Cat-FairCo + KG-shuffled,2,0.95,0.023665446373416246
+KBRD,all,Cat-FairCo + KG-shuffled,2,0.96,0.029740723181384127
+KBRD,all,Cat-FairCo + KG-shuffled,2,0.97,0.03811744163373323
+KBRD,all,Cat-FairCo + KG-shuffled,2,0.98,0.05314648907180639
+KBRD,all,Cat-FairCo + KG-shuffled,2,0.99,0.587439515331656
+KBRD,all,Cat-FairCo + KG-shuffled,2,1.0,2.326458961631733
+KBRD,all,Cat-FairCo + KG-shuffled,8,0.95,0.02672653292976231
+KBRD,all,Cat-FairCo + KG-shuffled,8,0.96,0.03275624852768966
+KBRD,all,Cat-FairCo + KG-shuffled,8,0.97,0.03683135851274072
+KBRD,all,Cat-FairCo + KG-shuffled,8,0.98,0.060853374854196285
+KBRD,all,Cat-FairCo + KG-shuffled,8,0.99,0.7233090829837119
+KBRD,all,Cat-FairCo + KG-shuffled,8,1.0,2.5824875529575566
+KBRD,all,Cat-FairCo + KG-shuffled,4,0.95,0.02360231930737226
+KBRD,all,Cat-FairCo + KG-shuffled,4,0.96,0.03066493572831939
+KBRD,all,Cat-FairCo + KG-shuffled,4,0.97,0.0339076729234694
+KBRD,all,Cat-FairCo + KG-shuffled,4,0.98,0.053952743971178906
+KBRD,all,Cat-FairCo + KG-shuffled,4,0.99,0.5685555607769966
+KBRD,all,Cat-FairCo + KG-shuffled,4,1.0,1.6907117090286232
+KBRD,all,Cat-FairCo + KG-shuffled,3,0.95,0.02187066602688306
+KBRD,all,Cat-FairCo + KG-shuffled,3,0.96,0.02928614325313187
+KBRD,all,Cat-FairCo + KG-shuffled,3,0.97,0.04409254614111862
+KBRD,all,Cat-FairCo + KG-shuffled,3,0.98,0.05957504765732624
+KBRD,all,Cat-FairCo + KG-shuffled,3,0.99,0.483445988225245
+KBRD,all,Cat-FairCo + KG-shuffled,3,1.0,1.5085444735811868
+KBRD,all,Cat-FairCo + KG-shuffled,1,0.95,0.023851821150273705
+KBRD,all,Cat-FairCo + KG-shuffled,1,0.96,0.02809163376587207
+KBRD,all,Cat-FairCo + KG-shuffled,1,0.97,0.03233144638147043
+KBRD,all,Cat-FairCo + KG-shuffled,1,0.98,0.04954728565547578
+KBRD,all,Cat-FairCo + KG-shuffled,1,0.99,0.5897289230671522
+KBRD,all,Cat-FairCo + KG-shuffled,1,1.0,2.067858872209524
+KBRD,all,Cat-FairCo + KG-shuffled,7,0.95,0.025247961874602525
+KBRD,all,Cat-FairCo + KG-shuffled,7,0.96,0.0357674561797135
+KBRD,all,Cat-FairCo + KG-shuffled,7,0.97,0.04281991667376372
+KBRD,all,Cat-FairCo + KG-shuffled,7,0.98,0.05879245310797573
+KBRD,all,Cat-FairCo + KG-shuffled,7,0.99,0.5902481772296273
+KBRD,all,Cat-FairCo + KG-shuffled,7,1.0,2.5816833863790554
+KBRD,all,Cat-FairCo + KG-shuffled,5,0.95,0.024046521321055593
+KBRD,all,Cat-FairCo + KG-shuffled,5,0.96,0.03009322259873666
+KBRD,all,Cat-FairCo + KG-shuffled,5,0.97,0.03896072634264657
+KBRD,all,Cat-FairCo + KG-shuffled,5,0.98,0.0755886210329376
+KBRD,all,Cat-FairCo + KG-shuffled,5,0.99,0.5903046537033063
+KBRD,all,Cat-FairCo + KG-shuffled,5,1.0,2.5821110752229086
+KBRD,all,Cat-FairCo + KG-shuffled,6,0.95,0.026078463959839718
+KBRD,all,Cat-FairCo + KG-shuffled,6,0.96,0.02894761700899056
+KBRD,all,Cat-FairCo + KG-shuffled,6,0.97,0.039713583975466586
+KBRD,all,Cat-FairCo + KG-shuffled,6,0.98,0.05570667655817564
+KBRD,all,Cat-FairCo + KG-shuffled,6,0.99,0.7229519429484759
+KBRD,all,Cat-FairCo + KG-shuffled,6,1.0,2.4047632583602807
+KBRD,all,Cat-FairCo + KG-shuffled,9,0.95,0.02740126926619289
+KBRD,all,Cat-FairCo + KG-shuffled,9,0.96,0.0377253460689206
+KBRD,all,Cat-FairCo + KG-shuffled,9,0.97,0.0398815854013439
+KBRD,all,Cat-FairCo + KG-shuffled,9,0.98,0.08034081435557103
+KBRD,all,Cat-FairCo + KG-shuffled,9,0.99,0.5934083516231994
+KBRD,all,Cat-FairCo + KG-shuffled,9,1.0,2.582232304625393
+KBRD,all,Cat-FairCo + KG-shuffled,10,0.95,0.02402541603572162
+KBRD,all,Cat-FairCo + KG-shuffled,10,0.96,0.029551036942488892
+KBRD,all,Cat-FairCo + KG-shuffled,10,0.97,0.036117258996752076
+KBRD,all,Cat-FairCo + KG-shuffled,10,0.98,0.05763481086705058
+KBRD,all,Cat-FairCo + KG-shuffled,10,0.99,0.4622559226435221
+KBRD,all,Cat-FairCo + KG-shuffled,10,1.0,2.5818558802718967
+KBRD,all,Cat-FairCo + KG-shuffled,13,0.95,0.022524322175789115
+KBRD,all,Cat-FairCo + KG-shuffled,13,0.96,0.03458604631687455
+KBRD,all,Cat-FairCo + KG-shuffled,13,0.97,0.04470153809568843
+KBRD,all,Cat-FairCo + KG-shuffled,13,0.98,0.06050730512527331
+KBRD,all,Cat-FairCo + KG-shuffled,13,0.99,0.5762341643203666
+KBRD,all,Cat-FairCo + KG-shuffled,13,1.0,2.582232304625393
+KBRD,all,Cat-FairCo + KG-shuffled,12,0.95,0.021038877887066307
+KBRD,all,Cat-FairCo + KG-shuffled,12,0.96,0.030215237451974557
+KBRD,all,Cat-FairCo + KG-shuffled,12,0.97,0.0374393158737355
+KBRD,all,Cat-FairCo + KG-shuffled,12,0.98,0.05866848105355907
+KBRD,all,Cat-FairCo + KG-shuffled,12,0.99,0.5874293169829419
+KBRD,all,Cat-FairCo + KG-shuffled,12,1.0,2.582033369424643
+KBRD,all,Cat-FairCo + KG-shuffled,11,0.95,0.027871096772176432
+KBRD,all,Cat-FairCo + KG-shuffled,11,0.96,0.035732460289146645
+KBRD,all,Cat-FairCo + KG-shuffled,11,0.97,0.039034963508560415
+KBRD,all,Cat-FairCo + KG-shuffled,11,0.98,0.05627172666331845
+KBRD,all,Cat-FairCo + KG-shuffled,11,0.99,0.5708478314283256
+KBRD,all,Cat-FairCo + KG-shuffled,11,1.0,2.171006309041649
+KBRD,all,Cat-FairCo + KG-shuffled,14,0.95,0.02427539498267318
+KBRD,all,Cat-FairCo + KG-shuffled,14,0.96,0.036836668432009424
+KBRD,all,Cat-FairCo + KG-shuffled,14,0.97,0.04527035656795197
+KBRD,all,Cat-FairCo + KG-shuffled,14,0.98,0.071369721415099
+KBRD,all,Cat-FairCo + KG-shuffled,14,0.99,0.46248420932944445
+KBRD,all,Cat-FairCo + KG-shuffled,14,1.0,2.5819816551499506
+KBRD,all,Cat-FairCo + KG-shuffled,15,0.95,0.021759657982479638
+KBRD,all,Cat-FairCo + KG-shuffled,15,0.96,0.026219571334579413
+KBRD,all,Cat-FairCo + KG-shuffled,15,0.97,0.04317751361085329
+KBRD,all,Cat-FairCo + KG-shuffled,15,0.98,0.054150524874611305
+KBRD,all,Cat-FairCo + KG-shuffled,15,0.99,0.462827183623301
+KBRD,all,Cat-FairCo + KG-shuffled,15,1.0,2.3351187332953076
+KBRD,all,Cat-FairCo + KG-shuffled,16,0.95,0.02212754982524532
+KBRD,all,Cat-FairCo + KG-shuffled,16,0.96,0.02912131469444254
+KBRD,all,Cat-FairCo + KG-shuffled,16,0.97,0.03844549873682055
+KBRD,all,Cat-FairCo + KG-shuffled,16,0.98,0.06425960936837391
+KBRD,all,Cat-FairCo + KG-shuffled,16,0.99,0.58889902031448
+KBRD,all,Cat-FairCo + KG-shuffled,16,1.0,2.58217789107513
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,1,0.95,0.15667677506847788
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,1,0.96,0.15681197701366692
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,1,0.97,0.27913210432212404
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,1,0.98,0.4255097209085904
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,1,0.99,0.6283659837270388
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,1,1.0,0.9546301170808035
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,2,0.95,0.13518556922122132
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,2,0.96,0.17039172617383067
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,2,0.97,0.23977066390199162
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,2,0.98,0.3521046353362282
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,2,0.99,0.7236940821421973
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,2,1.0,0.9399371359400348
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,3,0.95,0.13179289432801405
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,3,0.96,0.1566786446634139
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,3,0.97,0.304681905940337
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,3,0.98,0.43807880040358477
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,3,0.99,0.7342704294207494
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,3,1.0,0.9672947069590763
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,4,0.95,0.13965608684623218
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,4,0.96,0.18044920832328706
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,4,0.97,0.23203102080850357
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,4,0.98,0.32665206276247355
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,4,0.99,0.43150533635186644
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,4,1.0,0.5410697947711476
+KBRD,all,Cat-FairCo + KG-shuffled,17,0.95,0.027837480176470197
+KBRD,all,Cat-FairCo + KG-shuffled,17,0.96,0.034206490455025634
+KBRD,all,Cat-FairCo + KG-shuffled,17,0.97,0.04745699717015688
+KBRD,all,Cat-FairCo + KG-shuffled,17,0.98,0.06179628934488109
+KBRD,all,Cat-FairCo + KG-shuffled,17,0.99,0.5704358060422222
+KBRD,all,Cat-FairCo + KG-shuffled,17,1.0,2.5818139565624927
+KBRD,all,Cat-FairCo + KG-shuffled,18,0.95,0.028608256419281348
+KBRD,all,Cat-FairCo + KG-shuffled,18,0.96,0.03143920953260319
+KBRD,all,Cat-FairCo + KG-shuffled,18,0.97,0.041937070659919716
+KBRD,all,Cat-FairCo + KG-shuffled,18,0.98,0.06077887966310334
+KBRD,all,Cat-FairCo + KG-shuffled,18,0.99,0.5900268245969026
+KBRD,all,Cat-FairCo + KG-shuffled,18,1.0,2.581708277629262
+KBRD,all,Cat-FairCo + KG-shuffled,19,0.95,0.028145738813892977
+KBRD,all,Cat-FairCo + KG-shuffled,19,0.96,0.03262961470852424
+KBRD,all,Cat-FairCo + KG-shuffled,19,0.97,0.043322236733702245
+KBRD,all,Cat-FairCo + KG-shuffled,19,0.98,0.0644446665375411
+KBRD,all,Cat-FairCo + KG-shuffled,19,0.99,0.5900379070005138
+KBRD,all,Cat-FairCo + KG-shuffled,19,1.0,2.582033369424643
+KBRD,all,Cat-FairCo + KG-shuffled,20,0.95,0.028875217893670917
+KBRD,all,Cat-FairCo + KG-shuffled,20,0.96,0.03192861085476559
+KBRD,all,Cat-FairCo + KG-shuffled,20,0.97,0.04861530139708407
+KBRD,all,Cat-FairCo + KG-shuffled,20,0.98,0.06046552678015821
+KBRD,all,Cat-FairCo + KG-shuffled,20,0.99,0.569071229642523
+KBRD,all,Cat-FairCo + KG-shuffled,20,1.0,2.579446770552738
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,5,0.95,0.15024273381028974
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,5,0.96,0.2353184538824243
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,5,0.97,0.28544691893147217
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,5,0.98,0.4015956910249945
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,5,0.99,0.5260763449253262
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,5,1.0,1.2202398868058064
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,6,0.95,0.13250226349499303
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,6,0.96,0.16768538150776668
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,6,0.97,0.21645718084562102
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,6,0.98,0.39503916216162005
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,6,0.99,0.6029356520914785
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,6,1.0,1.2093214085899395
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,8,0.95,0.1511403079429986
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,8,0.96,0.1570602891387921
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,8,0.97,0.26257210834924727
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,8,0.98,0.4289022372026149
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,8,0.99,0.5620408354578235
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,8,1.0,1.7031324618235273
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,7,0.95,0.13417825485017443
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,7,0.96,0.15443653679235234
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,7,0.97,0.27960210170851424
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,7,0.98,0.3679616198431881
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,7,0.99,0.6583325933221675
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,7,1.0,1.12440910307667
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,9,0.95,0.1549640657355819
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,9,0.96,0.16801770930450843
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,9,0.97,0.21691933358565035
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,9,0.98,0.32721744706494305
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,9,0.99,0.6965193403455022
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,9,1.0,1.1845821931549518
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,10,0.95,0.15176838474890547
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,10,0.96,0.1585559294053252
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,10,0.97,0.25891579357603106
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,10,0.98,0.44279021960456505
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,10,0.99,0.592057402376224
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,10,1.0,1.1241743654908951
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,11,0.95,0.15290642408412436
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,11,0.96,0.17468369115922955
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,11,0.97,0.24599298284246804
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,11,0.98,0.3719323189430392
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,11,0.99,0.541411089198011
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,11,1.0,1.1927918181372006
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,12,0.95,0.15238085265460874
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,12,0.96,0.1969194727639812
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,12,0.97,0.25424137283134424
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,12,0.98,0.3564765379586823
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,12,0.99,0.7373253922158797
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,12,1.0,1.1818938445409943
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,14,0.95,0.13153059573199308
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,14,0.96,0.17475024575455114
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,14,0.97,0.27054550931151594
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,14,0.98,0.35492758453093587
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,14,0.99,0.48116226172396015
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,14,1.0,1.1756413244816328
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,13,0.95,0.12921774340558081
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,13,0.96,0.16837643129987687
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,13,0.97,0.22416141833238767
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,13,0.98,0.38568246335616296
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,13,0.99,0.596628209979141
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,13,1.0,2.9662247290460426
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,15,0.95,0.1373365456773098
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,15,0.96,0.19174305781484843
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,15,0.97,0.24257864088538228
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,15,0.98,0.33334814549287217
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,15,0.99,0.4609527855713561
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,15,1.0,0.6335636542768557
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,16,0.95,0.13910423568032176
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,16,0.96,0.17965843534908704
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,16,0.97,0.2490973885733856
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,16,0.98,0.4160281225162572
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,16,0.99,0.6139081559576318
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,16,1.0,1.1123604824133932
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,17,0.95,0.15374165907060672
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,17,0.96,0.19477312294504578
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,17,0.97,0.25648084994428594
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,17,0.98,0.3396528541161333
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,17,0.99,0.45941767852463605
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,17,1.0,3.0342311057438485
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,18,0.95,0.12784969287505407
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,18,0.96,0.15514058585871054
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,18,0.97,0.2529139555561456
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,18,0.98,0.4268784250269181
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,18,0.99,0.6517232857573685
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,18,1.0,3.860636723848756
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,19,0.95,0.15038589152181386
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,19,0.96,0.17840640079717365
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,19,0.97,0.25821076788235037
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,19,0.98,0.370290288508324
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,19,0.99,0.5777489290114116
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,19,1.0,1.109266971871143
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,20,0.95,0.1519693183304407
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,20,0.96,0.1723897439624676
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,20,0.97,0.24173716173574394
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,20,0.98,0.330713776335114
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,20,0.99,0.40232412227184533
+KBRD,near_flat_removed,Cat-FairCo + KG-shuffled,20,1.0,2.911713371308378
+KBRD,all,Relative shortfall,0,0.95,0.029742288543921115
+KBRD,all,Relative shortfall,0,0.96,0.035233267415161335
+KBRD,all,Relative shortfall,0,0.97,0.045973428258991644
+KBRD,all,Relative shortfall,0,0.98,0.08173612843660222
+KBRD,all,Relative shortfall,0,0.99,
+KBRD,all,Relative shortfall,0,1.0,
+KBRD,all,Cat-FairCo,0,0.95,0.029361530822298886
+KBRD,all,Cat-FairCo,0,0.96,0.0362593229538024
+KBRD,all,Cat-FairCo,0,0.97,0.04705249363828443
+KBRD,all,Cat-FairCo,0,0.98,0.07819266725211899
+KBRD,all,Cat-FairCo,0,0.99,0.590344851119369
+KBRD,all,Cat-FairCo,0,1.0,
+KBRD,all,Global-FairCo,0,0.95,3.181476668070073
+KBRD,all,Global-FairCo,0,0.96,3.936850261347252
+KBRD,all,Global-FairCo,0,0.97,4.5817234104937175
+KBRD,all,Global-FairCo,0,0.98,5.818218326164664
+KBRD,all,Global-FairCo,0,0.99,
+KBRD,all,Global-FairCo,0,1.0,
+KBRD,near_flat_removed,Relative shortfall,0,0.95,0.27202468197007046
+KBRD,near_flat_removed,Relative shortfall,0,0.96,0.3122458832882477
+KBRD,near_flat_removed,Relative shortfall,0,0.97,0.35703429216597987
+KBRD,near_flat_removed,Relative shortfall,0,0.98,0.4748980219965879
+KBRD,near_flat_removed,Relative shortfall,0,0.99,0.5927617518271959
+KBRD,near_flat_removed,Relative shortfall,0,1.0,1.335664515254476
+KBRD,all,xQuAD-Pop,0,0.95,2.47398549873471
+KBRD,all,xQuAD-Pop,0,0.96,3.120719453398179
+KBRD,all,xQuAD-Pop,0,0.97,3.7674534080616473
+KBRD,all,xQuAD-Pop,0,0.98,4.584440817270912
+KBRD,all,xQuAD-Pop,0,0.99,5.404057494520962
+KBRD,all,xQuAD-Pop,0,1.0,6.558167585919392
+KBRD,near_flat_removed,Cat-FairCo,0,0.95,0.16829161776809617
+KBRD,near_flat_removed,Cat-FairCo,0,0.96,0.2145653511634969
+KBRD,near_flat_removed,Cat-FairCo,0,0.97,0.26436559448995706
+KBRD,near_flat_removed,Cat-FairCo,0,0.98,0.5747347645080106
+KBRD,near_flat_removed,Cat-FairCo,0,0.99,0.9358206096011046
+KBRD,near_flat_removed,Cat-FairCo,0,1.0,1.2940218549172275
+KBRD,all,xQuAD-Cat,0,0.95,0.8116523151671705
+KBRD,all,xQuAD-Cat,0,0.96,1.1807251992940677
+KBRD,all,xQuAD-Cat,0,0.97,1.5497980834209648
+KBRD,all,xQuAD-Cat,0,0.98,1.918870967547862
+KBRD,all,xQuAD-Cat,0,0.99,2.287943851674759
+KBRD,all,xQuAD-Cat,0,1.0,4.456226576981361
+KBRD,near_flat_removed,Global-FairCo,0,0.95,2.7484379948519444
+KBRD,near_flat_removed,Global-FairCo,0,0.96,3.001360686393659
+KBRD,near_flat_removed,Global-FairCo,0,0.97,3.6183491465819664
+KBRD,near_flat_removed,Global-FairCo,0,0.98,4.281753669320653
+KBRD,near_flat_removed,Global-FairCo,0,0.99,5.030254306735037
+KBRD,near_flat_removed,Global-FairCo,0,1.0,6.038256206112525
+KBRD,near_flat_removed,xQuAD-Pop,0,0.95,2.527444460661098
+KBRD,near_flat_removed,xQuAD-Pop,0,0.96,3.1658236091980863
+KBRD,near_flat_removed,xQuAD-Pop,0,0.97,3.8042027577350748
+KBRD,near_flat_removed,xQuAD-Pop,0,0.98,4.818455275260996
+KBRD,near_flat_removed,xQuAD-Pop,0,0.99,5.828493225737396
+KBRD,near_flat_removed,xQuAD-Pop,0,1.0,7.111811770340849
+KBRD,near_flat_removed,xQuAD-Cat,0,0.95,0.9158890751112507
+KBRD,near_flat_removed,xQuAD-Cat,0,0.96,1.270468975047366
+KBRD,near_flat_removed,xQuAD-Cat,0,0.97,1.6250488749834808
+KBRD,near_flat_removed,xQuAD-Cat,0,0.98,1.979628774919596
+KBRD,near_flat_removed,xQuAD-Cat,0,0.99,2.334208674855711
+KBRD,near_flat_removed,xQuAD-Cat,0,1.0,4.823366587953788
+KBRD,all,Relative shortfall + KG,0,0.95,0.03259290140780812
+KBRD,all,Relative shortfall + KG,0,0.96,0.03779593705130014
+KBRD,all,Relative shortfall + KG,0,0.97,0.04293218140874726
+KBRD,all,Relative shortfall + KG,0,0.98,0.06598982729819963
+KBRD,all,Relative shortfall + KG,0,0.99,0.632562001388634
+KBRD,all,Relative shortfall + KG,0,1.0,1.8034025549988804
+KBRD,all,Cat-FairCo + KG,0,0.95,0.024823196379517562
+KBRD,all,Cat-FairCo + KG,0,0.96,0.03285347831728763
+KBRD,all,Cat-FairCo + KG,0,0.97,0.04969246782754556
+KBRD,all,Cat-FairCo + KG,0,0.98,0.05505665176858432
+KBRD,all,Cat-FairCo + KG,0,0.99,0.6434673282628328
+KBRD,all,Cat-FairCo + KG,0,1.0,1.5946407116405663
+KBRD,near_flat_removed,Relative shortfall + KG,0,0.95,0.18308850208722438
+KBRD,near_flat_removed,Relative shortfall + KG,0,0.96,0.22804269090792773
+KBRD,near_flat_removed,Relative shortfall + KG,0,0.97,0.30224560730997085
+KBRD,near_flat_removed,Relative shortfall + KG,0,0.98,0.4738755789940094
+KBRD,near_flat_removed,Relative shortfall + KG,0,0.99,0.5438727497749903
+KBRD,near_flat_removed,Relative shortfall + KG,0,1.0,0.89250673995116
+KBRD,near_flat_removed,Cat-FairCo + KG,0,0.95,0.15340395239828242
+KBRD,near_flat_removed,Cat-FairCo + KG,0,0.96,0.18716751359815398
+KBRD,near_flat_removed,Cat-FairCo + KG,0,0.97,0.2462728574537171
+KBRD,near_flat_removed,Cat-FairCo + KG,0,0.98,0.3924046114137187
+KBRD,near_flat_removed,Cat-FairCo + KG,0,0.99,0.5405012228454315
+KBRD,near_flat_removed,Cat-FairCo + KG,0,1.0,1.1099547125037432
