@@ -1,0 +1,11 @@
+split,system_label,events,unique_turns,conversations,multi_target_turns,conflicting_turns,events_in_conflicting_turns,pairs_rescored_first,pairs_rescored_last
+test,A0,4003,3035,1283,762,0,0,0,0
+test,A1,4003,3035,1283,762,25,59,31,30
+test,A2,4003,3035,1283,762,8,20,12,9
+test,A3-R0,4003,3035,1283,762,26,64,34,28
+test,A3-R1,4003,3035,1283,762,24,59,29,30
+validation_heldout,A0,624,492,176,113,0,0,0,0
+validation_heldout,A1,624,492,176,113,6,14,8,7
+validation_heldout,A2,624,492,176,113,3,6,3,3
+validation_heldout,A3-R0,624,492,176,113,3,6,3,3
+validation_heldout,A3-R1,624,492,176,113,3,6,3,3

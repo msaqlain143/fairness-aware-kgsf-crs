@@ -1,0 +1,11 @@
+split,system_label,Recall@10_last_minus_first,NDCG@10_last_minus_first,MRR@10_last_minus_first
+test,A0,0.0,0.0,0.0
+test,A1,0.0,0.0,0.0
+test,A2,0.0,0.0,0.0
+test,A3-R0,0.0,0.0,0.0
+test,A3-R1,0.0,0.0,0.0
+validation_heldout,A0,0.0,0.0,0.0
+validation_heldout,A1,0.0,3.665681694661749e-05,3.815628815628802e-05
+validation_heldout,A2,0.0,0.0,0.0
+validation_heldout,A3-R0,0.0,0.0,0.0
+validation_heldout,A3-R1,0.0,0.0,0.0

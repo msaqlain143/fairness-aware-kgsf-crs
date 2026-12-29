@@ -1,0 +1,2 @@
+contrast,dF_n5_point,dF_n5_ci,dF_n3_point,dF_n3_ci,common_set_reduction_vs_B1_n5_ci,d_Recall@10_point,d_NDCG@10_point,d_MRR@10_point,d_Recall@10_ci,d_NDCG@10_ci,d_MRR@10_ci
+"N_FULL_revised_A3 minus B1_FairCo (held-out, paired 2000 reps, seed 2302)",-0.0595085388983031,"[-0.3169, 0.1736]",-0.09497896515608917,"[-0.4509, 0.1272]","[-29.16, 31.52]",-0.0032051282051282215,-0.0016362846100187872,-0.001206374643874658,"[-0.0084, 0.0]","[-0.0038, -0.0]","[-0.0034, 0.0003]"

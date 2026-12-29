@@ -1,0 +1,9 @@
+scheme,n_min,labelled_categories,nonempty_cells,cells_with_M_ge_nmin,categories_with_ge1_supported_level,C_plus,supported_cells_in_C_plus,labelled_items_in_C_plus_cells,C_plus_categories
+S5,1,31,106,106,31,25,100,567,action;adventure;animation;biography;buddy comedy;comedy;crime;documentary;drama;family;fantasy;film-noir;history;horror;music;musical;mystery;news;romance;sci-fi;short;sport;thriller;war;western
+S5,3,31,106,78,22,21,77,564,action;adventure;animation;biography;comedy;crime;documentary;drama;family;fantasy;history;horror;music;mystery;romance;sci-fi;short;sport;thriller;war;western
+S5,5,31,106,62,21,17,58,560,action;adventure;biography;comedy;crime;documentary;drama;family;fantasy;history;horror;mystery;romance;sci-fi;sport;thriller;war
+S5,10,31,106,39,15,12,36,533,action;adventure;comedy;crime;drama;family;fantasy;horror;mystery;romance;sci-fi;thriller
+S3,1,31,67,67,31,24,60,567,action;adventure;animation;biography;comedy;crime;documentary;drama;family;fantasy;film-noir;history;horror;music;musical;mystery;news;romance;sci-fi;short;sport;thriller;war;western
+S3,3,31,67,51,23,20,48,566,action;adventure;animation;biography;comedy;crime;documentary;drama;family;fantasy;history;horror;music;mystery;romance;sci-fi;short;sport;thriller;western
+S3,5,31,67,43,21,14,36,551,action;adventure;biography;comedy;crime;drama;family;fantasy;horror;mystery;romance;sci-fi;sport;thriller
+S3,10,31,67,31,17,11,25,543,action;adventure;comedy;crime;drama;family;fantasy;horror;mystery;romance;thriller
