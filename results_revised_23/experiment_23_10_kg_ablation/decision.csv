@@ -1,0 +1,11 @@
+backbone,analysis,1_not_testable,2_supported,3_no_meaningful_benefit,outcome
+KGSF,primary,False,False,False,Unresolved
+KBRD,primary,True,False,True,Not testable at this margin
+KGSF,primary with NoKG-dense,False,False,False,Unresolved
+KBRD,primary with NoKG-dense,True,False,True,Not testable at this margin
+KGSF,neighbourhood,False,False,False,Unresolved
+KBRD,neighbourhood,True,False,True,Not testable at this margin
+KGSF,no_kg_turns_removed,False,False,False,Unresolved
+KBRD,no_kg_turns_removed,False,False,False,Unresolved
+KGSF,near_flat_removed,False,False,False,Unresolved
+KBRD,near_flat_removed,False,False,False,Unresolved

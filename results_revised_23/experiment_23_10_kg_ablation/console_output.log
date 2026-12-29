@@ -1,0 +1,24 @@
+protocol {'path': 'docs/PROTOCOL_23_10_to_23_12.md', 'commit': '40501a75778f8c2e3f28efab4beb1b0c4c67b110', 'sha256': '2b0b1cec1a4eedb13efd8a746fc837a17ad222e9f06f63e4297d3772f29f189c'}
+KGSF: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 4923, grid 84 s, analysis 24 s
+KBRD: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 6539, grid 98 s, analysis 25 s
+
+DECISION
+ backbone                analysis  1_not_testable  2_supported  3_no_meaningful_benefit                     outcome
+    KGSF                 primary           False        False                    False                  Unresolved
+    KBRD                 primary            True        False                     True Not testable at this margin
+    KGSF primary with NoKG-dense           False        False                    False                  Unresolved
+    KBRD primary with NoKG-dense            True        False                     True Not testable at this margin
+    KGSF           neighbourhood           False        False                    False                  Unresolved
+    KBRD           neighbourhood            True        False                     True Not testable at this margin
+    KGSF     no_kg_turns_removed           False        False                    False                  Unresolved
+    KBRD     no_kg_turns_removed           False        False                    False                  Unresolved
+    KGSF       near_flat_removed           False        False                    False                  Unresolved
+    KBRD       near_flat_removed           False        False                    False                  Unresolved
+
+PRIMARY
+ backbone         contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_raw  p_holm  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi
+    KGSF        KG - NoKG  0.9363  1.1963         14 -0.2600    -0.5704    -0.0122 0.0430  0.1719       0.0004         -0.0017          0.0026
+    KGSF KG - KG-shuffled  0.9363  0.9026         14  0.0336    -0.1116     0.1910 0.6617  1.0000       0.0001         -0.0017          0.0020
+    KBRD        KG - NoKG  0.0556  0.0551         14  0.0006    -0.0264     0.0202 0.9095  1.0000      -0.0004         -0.0025          0.0013
+    KBRD KG - KG-shuffled  0.0556  0.0564         14 -0.0008    -0.0173     0.0162 0.7716  1.0000      -0.0003         -0.0019          0.0011
+runtime 236 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_10_kg_ablation

@@ -1,0 +1,40 @@
+\begin{table}[t]\centering
+\caption{Cross-fitted results at $r=.97$ on warm and tune validation (development evidence).}\label{tab:2310main}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Backbone & System & $F$ shared & $F$ own & Cov. & R@10 & N@10 & MRR@10 & R ret. & N ret. \\
+\midrule
+KGSF & Backbone & 5.718 & 5.718 & 1.000 & 0.200 & 0.107 & 0.079 & 1.000 & 1.000 \\
+KGSF & NoKG & 1.196 & 1.196 & 1.000 & 0.194 & 0.105 & 0.078 & 0.966 & 0.974 \\
+KGSF & KG & 0.936 & 0.936 & 1.000 & 0.194 & 0.104 & 0.076 & 0.968 & 0.964 \\
+KGSF & KG-w.5 & 1.155 & 1.155 & 1.000 & 0.194 & 0.104 & 0.077 & 0.966 & 0.973 \\
+KGSF & Cat-FairCo & 1.195 & 1.195 & 1.000 & 0.196 & 0.105 & 0.078 & 0.977 & 0.981 \\
+KGSF & Cat-FairCo+KG & 0.730 & 0.730 & 1.000 & 0.194 & 0.104 & 0.077 & 0.968 & 0.972 \\
+KGSF & NoKG-dense & 0.999 & 0.999 & 1.000 & 0.192 & 0.104 & 0.077 & 0.960 & 0.970 \\
+KGSF & KG-shuffled & 0.903 & 0.903 & 1.000 & 0.194 & 0.104 & 0.076 & 0.968 & 0.966 \\
+KGSF & KG-shuffled-all & 0.906 & 0.906 & 1.000 & 0.193 & 0.104 & 0.077 & 0.963 & 0.966 \\
+KBRD & Backbone & 6.623 & 6.623 & 0.929 & 0.183 & 0.097 & 0.071 & 1.000 & 1.000 \\
+KBRD & NoKG & 0.059 & 0.055 & 1.000 & 0.178 & 0.095 & 0.069 & 0.970 & 0.971 \\
+KBRD & KG & 0.060 & 0.056 & 1.000 & 0.177 & 0.094 & 0.069 & 0.968 & 0.967 \\
+KBRD & KG-w.5 & 0.068 & 0.063 & 1.000 & 0.179 & 0.095 & 0.069 & 0.977 & 0.974 \\
+KBRD & Cat-FairCo & 0.060 & 0.056 & 1.000 & 0.177 & 0.095 & 0.070 & 0.968 & 0.973 \\
+KBRD & Cat-FairCo+KG & 0.051 & 0.048 & 1.000 & 0.178 & 0.095 & 0.070 & 0.972 & 0.976 \\
+KBRD & NoKG-dense & 0.054 & 0.050 & 1.000 & 0.176 & 0.093 & 0.069 & 0.961 & 0.960 \\
+KBRD & KG-shuffled & 0.060 & 0.056 & 1.000 & 0.177 & 0.094 & 0.069 & 0.969 & 0.968 \\
+KBRD & KG-shuffled-all & 0.062 & 0.058 & 1.000 & 0.177 & 0.094 & 0.069 & 0.970 & 0.969 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[t]\centering
+\caption{Primary contrasts; negative $\Delta F$ favours the graph.}\label{tab:2310prim}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Backbone & Contrast & $\Delta F$ & low & high & $p$ & $p$ Holm & $\Delta$R@10 & low & high \\
+\midrule
+KGSF & KG - NoKG & -0.260 & -0.570 & -0.012 & 0.043 & 0.172 & 0.000 & -0.002 & 0.003 \\
+KGSF & KG - KG-shuffled & 0.034 & -0.112 & 0.191 & 0.662 & 1.000 & 0.000 & -0.002 & 0.002 \\
+KBRD & KG - NoKG & 0.001 & -0.026 & 0.020 & 0.910 & 1.000 & -0.000 & -0.002 & 0.001 \\
+KBRD & KG - KG-shuffled & -0.001 & -0.017 & 0.016 & 0.772 & 1.000 & -0.000 & -0.002 & 0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}
