@@ -1,0 +1,173 @@
+{
+  "experiment": "23.08_heldout_confirmation",
+  "created_utc": "2026-12-29T03:32:44.415100+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "f1c42e4eeffc772c4d77d4f3b06accdb1fe0adae",
+    "branch": "dev/kg-rag-calibration",
+    "status_porcelain": ""
+  },
+  "script": "23_08_heldout_confirmation.py",
+  "script_sha256": "9e07c7aa0c33f110c60df3db6148513172537ad95b09bf89913912c7d0cc968b",
+  "library_sha256": {
+    "__init__.py": "c745de4412b6ea0638889534544fde6f3f0f993a32b89050f1b7fb2c59e0f8fa",
+    "bootstrap.py": "a1c802a7ab8a9886d5a42fe2f4344510656e7c31717fd68ca16433e52aa1d2f4",
+    "data.py": "e4f8fd81a7f0e7351cb83fdcf9eb62d93e8040ed7324ea3e76d4f29d27ec73cf",
+    "diagnostics.py": "593c2c9311ddb824ef0e4cab30f7ef06c9c65df55c53c18dabb53729efb03333",
+    "diagnostics_2306.py": "53eee4ce9bad57055ac08d243ecffe8f23fcc8eb7cf884a964c5fbfb3438f69b",
+    "experiment.py": "c06f41b613294f80666776343188c5580c538675adc75cb69399bb521ec4f1c2",
+    "groups.py": "f61b5c4670e7068c2ed4fc37af1efee417f5e2aef7d8e8012259694193fb653e",
+    "heldout_2308.py": "0ae5c86eed1ed3ff174d7860e35eb6fd66b2d0980a8e4abef2a805e4a80e0576",
+    "kbrd_2309.py": "359375e6e28950a37d6f96cadc91dc41441571ecd02cd4705fb7bd26d1a8404a",
+    "metrics.py": "5b102dfe277776c46f03afdddfead83e84ef82934eeba9d1b802d846d4663d99",
+    "rerank.py": "5df338478c98d612203833efb6e079121a684e6cf96a7b925fc32a802097fefa"
+  },
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit/experiment_21_22A/catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_corrected/experiment_22_35/relevance_validation/event_candidate_q_ei_R0_filtered.csv": "538a5bd4091ee0ba4ac32654c9ec8c30fb77cc3a58d581856015be8de1cbfbde",
+    "results_corrected/experiment_22_35/kgsf_validation/kgsf_validation_event_manifest.csv": "585e0a375fe0827867278831df9cbebd10a99c02e1d856bb762c4359e351dd18",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/event_level_system_comparisons.csv": "fade67487c76220dda2c8fd7fc6da9463dfa44c5fbb9712fced16a938174f08c"
+  },
+  "test_split_accessed": false,
+  "training_performed": false,
+  "retrieval_performed": false,
+  "split_scored": "heldout validation only",
+  "heldout_loaded": true,
+  "test_loaded": false,
+  "warm_tune_scored": false,
+  "heldout_turns": 492,
+  "heldout_conversations": 176,
+  "heldout_events": 624,
+  "heldout_pairs": 624,
+  "ledger_init": "zero",
+  "tau_q": 0.0,
+  "kg_evidence": "kappa = kg_confidence (R0_filtered q file)",
+  "structures": {
+    "primary": "S3 n_min=5",
+    "sensitivity": "S3 n_min=3"
+  },
+  "locked_configurations": {
+    "A0": {
+      "kind": "baseline"
+    },
+    "KG-FairCRS": {
+      "kind": "deficit",
+      "S": "cat",
+      "form": "form1",
+      "alpha": 0.0,
+      "w0": 0.75,
+      "lam": 6.0,
+      "history": true
+    },
+    "KG-FairCRS-Bal": {
+      "kind": "deficit",
+      "S": "cat",
+      "form": "form1",
+      "alpha": 0.0,
+      "w0": 0.5,
+      "lam": 12.0,
+      "history": true
+    },
+    "Abl-NoKG-Prim": {
+      "kind": "deficit",
+      "S": "cat",
+      "form": "form1",
+      "alpha": 0.0,
+      "w0": 1.0,
+      "lam": 4.0,
+      "history": true
+    },
+    "Abl-NoKG-Bal": {
+      "kind": "deficit",
+      "S": "cat",
+      "form": "form1",
+      "alpha": 0.0,
+      "w0": 1.0,
+      "lam": 6.0,
+      "history": true
+    },
+    "Abl-NoCat": {
+      "kind": "deficit",
+      "S": "global",
+      "form": "form1",
+      "alpha": 0.0,
+      "w0": 0.75,
+      "lam": 6.0,
+      "history": true
+    },
+    "Abl-NoHist": {
+      "kind": "deficit",
+      "S": "cat",
+      "form": "form1",
+      "alpha": 0.0,
+      "w0": 0.75,
+      "lam": 6.0,
+      "history": false
+    },
+    "Cat-FairCo": {
+      "kind": "fairco",
+      "S": "cat",
+      "norm": "Vc",
+      "w0": 1.0,
+      "lam": 8.0
+    },
+    "Cat-FairCo+K2": {
+      "kind": "fairco",
+      "S": "cat",
+      "norm": "Vc",
+      "w0": 0.5,
+      "lam": 16.0
+    },
+    "Global-FairCo": {
+      "kind": "fairco",
+      "S": "global",
+      "norm": "Vc",
+      "w0": 1.0,
+      "lam": 1.0
+    },
+    "xQuAD-Cat": {
+      "kind": "xquad",
+      "variant": "category_cells",
+      "gamma": 0.4
+    },
+    "xQuAD-S3": {
+      "kind": "xquad",
+      "variant": "S3_3level",
+      "gamma": 0.1
+    }
+  },
+  "locked_from": "results_revised_23/experiment_23_07_tune_final/recommended_operating_points.csv",
+  "parameters_tuned_on_heldout": false,
+  "form2_run": false,
+  "contrasts": [
+    "KG-FairCRS vs A0",
+    "KG-FairCRS vs Abl-NoKG-Prim",
+    "KG-FairCRS vs Cat-FairCo",
+    "KG-FairCRS-Bal vs A0",
+    "KG-FairCRS-Bal vs Abl-NoKG-Bal",
+    "KG-FairCRS-Bal vs Cat-FairCo",
+    "KG-FairCRS vs Global-FairCo",
+    "KG-FairCRS vs xQuAD-Cat"
+  ],
+  "bootstrap": {
+    "reps": 2000,
+    "seed": 2308,
+    "unit": "conversation",
+    "paired": true,
+    "F_contrast_set": "per replicate C_L+(X) \u2229 C_L+(Y)"
+  },
+  "A0_regression_check_vs_23_02": true,
+  "abl_nohist_identical_to_A0": true,
+  "runtime_s": 2.6,
+  "outputs": [
+    "heldout_all_systems_vs_A0.csv",
+    "heldout_displayed_lists.csv",
+    "heldout_main_table.csv",
+    "heldout_paired_contrasts.csv",
+    "heldout_per_category_vs_A0.csv",
+    "experiment_manifest.json"
+  ]
+}

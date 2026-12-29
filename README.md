@@ -1,7 +1,7 @@
 # KG-FairCRS: Category-Conditioned Exposure Fairness for Knowledge-Grounded Conversational Recommendation
 
-> **Repository:** `fairness-aware-kgsf-crs` · **Active branch:** `dev/revised-intrinsic-estimand` · **Backbones:** KGSF and KBRD on ReDial (via CRSLab)
-> **README updated:** 2026-12-25 · **HEAD:** `a63d76a` (the `23.x` work is uncommitted; see Section 9)
+> **Repository:** `fairness-aware-kgsf-crs` · **Active branch:** `dev/kg-rag-calibration` · **Backbones:** KGSF and KBRD on ReDial (via CRSLab)
+> **README updated:** 2026-12-29 (branch, commit status and data-use history only) · **HEAD at update:** `77f68e8` (the `23.x` work was committed in `594aa81`; see Section 9)
 > Every path, parameter, count and metric below was read from a file on disk or from `git`. Its source is given next to it.
 
 ## Table of Contents
@@ -31,9 +31,9 @@
 >
 > | Line | State | Estimand |
 > |---|---|---|
-> | **Active: `23.x` revised Section 3** (branch `dev/revised-intrinsic-estimand`, uncommitted) | Validation complete on **KGSF** (`23_08`, held-out) and **KBRD** (`23_09b`, common-budget held-out). No `23.x` reranker has been run on any test split. | Intrinsic merit $M_{c,p}=\lvert G_{c,p}\rvert$. Tie-free popularity levels **S3** = `{0-1}, {2-5}, {>=6}`. Scale-invariant Pearson $\chi^2$ disparity $D_c$ / $F$. One list and one exposure update per unique turn. Soft KG-modulated ratio-deficit controller (**Form 1 + K2**). |
+> | **Active: `23.x` revised Section 3** (branch `dev/kg-rag-calibration`, committed in `594aa81`, tag `freeze/pre-test-f5-f6`) | Validation complete on **KGSF** (`23_08`, held-out) and **KBRD** (`23_09b`, common-budget held-out). No `23.x` reranker has been run on any test split. The held-out and test parts were both examined earlier (Section 8). | Intrinsic merit $M_{c,p}=\lvert G_{c,p}\rvert$. Tie-free popularity levels **S3** = `{0-1}, {2-5}, {>=6}`. Scale-invariant Pearson $\chi^2$ disparity $D_c$ / $F$. One list and one exposure update per unique turn. Soft KG-modulated ratio-deficit controller (**Form 1 + K2**). |
 > | **Locked next step: pre-test freeze** | Waiting for supervisor approval of Section 3. Then **F5** (KGSF test) and **F6** (KBRD test) each run **once** with frozen configurations (Section 8). | Same as above, evaluated on test only. |
-> | **Archived: `22.35`** (branch `dev/kg-rag-calibration`, tag `backup/pre-revised-estimand-20261225`, both at `a63d76a`) | Frozen. Read-only, kept for provenance and an appendix comparison. | Model-derived opportunity $R_{cg}$ and the opportunity-weighted variance of $E/R$ over tie-split quintiles (Section 7). |
+> | **Archived: `22.35`** (tag `backup/pre-revised-estimand-20261225`, at `a63d76a`) | Frozen. Read-only, kept for provenance and an appendix comparison. | Model-derived opportunity $R_{cg}$ and the opportunity-weighted variance of $E/R$ over tie-split quintiles (Section 7). |
 >
 > Do not report `22.35` numbers as results for the `23.x` estimand, or the reverse.
 
@@ -100,7 +100,7 @@ fairness-aware-kgsf-crs/
 │   ├── test_23_revised_properties.py              # 30 pytest tests (20 functions, some parametrised)
 │   └── test_22_35M_theory_properties.py           # 8 legacy 22.35M theory tests
 ├── 23_01_catalog_scheme_inspection.py … 23_09b_kbrd_common_budget_heldout.py   # active 23.x scripts (12)
-├── results_revised_23/experiment_23_*/            # 23.x outputs (CSV git-ignored; manifests tracked)
+├── results_revised_23/experiment_23_*/            # 23.x outputs (manifests and, since `77f68e8`, CSVs tracked)
 ├── 22_35A … 22_35N *.py, 22_27A*.py, 22_16*, 22_18*   # archived 22.35 line (Section 7)
 ├── 21_*.py (46 scripts)                           # catalog identity & category provenance audits
 ├── 22_04B, 22_06A/B, 22_09–22_11*, 22_22–22_26*   # historical KBRD line (different estimand)
@@ -140,9 +140,9 @@ fairness-aware-kgsf-crs/
 | `23_05_tune_pareto_and_kg_diagnostic.py` | `experiment_23_05_diag/` | Tune: matched frontier, K1/K2/K3, joint Steck |
 | `23_06_tune_k2_and_xquad.py` | `experiment_23_06_diag/` | Tune: K2 on Form 1/2/FairCo; K3 on warm+tune; xQuAD |
 | `23_07_tune_extended_joint_guard.py` | `experiment_23_07_tune_final/` | Tune: λ ≤ 128, joint Recall+NDCG guard, stability, locked picks |
-| `23_08_heldout_confirmation.py` | `experiment_23_08_heldout/` | **KGSF held-out confirmation** (one run, 12 locked systems) |
+| `23_08_heldout_confirmation.py` | `experiment_23_08_heldout/` | **KGSF held-out evaluation** (12 locked systems; fifth `23.x` run on this part, see Section 8) |
 | `23_09_kbrd_validation_check.py` | `experiment_23_09_kbrd_val/` | KBRD audit, K3, tune selection, held-out (unequal budget, disclosed) |
-| `23_09b_kbrd_common_budget_heldout.py` | `experiment_23_09b_kbrd_common_budget/` | **KBRD common-budget held-out confirmation** (second declared look) |
+| `23_09b_kbrd_common_budget_heldout.py` | `experiment_23_09b_kbrd_common_budget/` | **KBRD common-budget held-out evaluation** (second `23.x` look, see Section 8) |
 
 > [!WARNING]
 > **Do not mix numbers across lines.** The following use different estimands, backbones or splits:
@@ -276,7 +276,7 @@ Notes:
 > - `22_35F`'s default output is not guarded either.
 > - Every `23.x` input hash depends on those folders.
 
-**Git-ignore behaviour.** `.gitignore` ignores `*.csv`, `*.log`, `*.npz`, `__pycache__/` and `_backups/`. So by default only the `experiment_manifest.json` files (and small JSONs such as `selected_config.json`) under `results_revised_23/` are tracked. CSV tables and `console_output.log` files must be force-added (`git add -f`) if they are to be versioned.
+**Git-ignore behaviour.** `.gitignore` ignores `*.csv`, `*.log`, `*.npz`, `__pycache__/` and `_backups/`. So by default only the `experiment_manifest.json` files (and small JSONs such as `selected_config.json`) under `results_revised_23/` are tracked. CSV tables and `console_output.log` files must be force-added (`git add -f`) if they are to be versioned. The CSV tables were force-added in `77f68e8`; the log files are not tracked.
 
 ---
 
@@ -311,7 +311,7 @@ KG = the candidate has a KG rank > 0 in `R0_filtered`. Lift = P(KG | target) / P
 
 The L1 sample sizes are small. These counts include the tune turns used for selection, so only the warm part is fresh evidence.
 
-### Table 6.3: KGSF held-out confirmation (`23_08`; 492 turns, 176 conversations, 624 events)
+### Table 6.3: KGSF held-out evaluation (`23_08`; 492 turns, 176 conversations, 624 events)
 
 Configurations were locked on tune in `23_07`, with zero-initialised ledgers, $\tau_q=0$ and $\alpha=0$. "Cons" = the `23_07` rule-selected point (labelled `KG-FairCRS` in `23_08`). "Bal" = the pre-declared secondary point. Source: `experiment_23_08_heldout/heldout_main_table.csv`.
 
@@ -349,7 +349,7 @@ Configurations were locked on tune in `23_07`, with zero-initialised ledgers, $\
 
 The Cons point's Recall retention fell from 0.991 on tune to 0.952 on held-out. One held-out hit ≈ 0.008 of retention. No multiplicity correction was applied.
 
-### Table 6.4: KBRD common-budget held-out confirmation (`23_09b`; 492 turns, 176 conversations, 624 events)
+### Table 6.4: KBRD common-budget held-out evaluation (`23_09b`; 492 turns, 176 conversations, 624 events)
 
 > [!NOTE]
 > **Disclosures.**
@@ -444,7 +444,17 @@ Source: `results_final_test_m2/experiment_22_35J/independent_test_system_compari
 **No `23.x` reranker has been run on any test split.**
 - Every `23.x` manifest from `23_02` to `23_09b` records `test_split_accessed: false`.
 - `revised_faircrs.data.guard` refuses paths under `results_final_test_m2`.
-- Disclosure: `23_01` (Phase 1) read frozen test artifacts. It re-scored the archived 22.35J test slates read-only and measured test Top-500 reachability.
+- Disclosure: `23_01` (Phase 1) read frozen test artifacts. It re-scored the archived 22.35J test slates read-only and measured test Top-500 reachability, which was used to prefer S3 over S5 (Section 4.1).
+
+**Data-use history.** Neither the held-out part nor the test split is untouched. Details: `docs/PROTOCOL_23_10_to_23_12.md`, Section 2.
+
+| Part | KGSF | KBRD |
+|---|---|---|
+| Held-out validation (176 conversations), `23.x` line | Scored in five saved runs: `23_02`, `23_04` (first run), `23_03`, `23_04`, `23_08`. The first four came before the final method was chosen. | Scored in two runs: `23_09`, `23_09b`. |
+| Same held-out conversations, archived line | `22_35E`, `22_35F`, `22_35N`; also the KGSF-based M2 runs `22_00` to `22_02` | `22_09`, `22_10`, `22_16`, `22_18`, `22_19`, `22_21` |
+| Test split (1,283 conversations) | Phase-1 M2 evaluation, `22_08`, `22_08B`, `22_15`, `22_23`, `22_27A`, `22_27A2`, `22_28` to `22_34`, `22_35J`, `23_01` | `22_22`, `22_24A` to `22_24D`, `22_25`, `22_26`, `22_28` |
+
+The `23_08` and `23_09b` results are therefore not clean confirmations, and F5/F6 will be frozen-setting re-evaluations on a previously examined split.
 
 ### 8.1 Locked rosters
 
@@ -489,7 +499,7 @@ The F5/F6 scripts do not exist yet. They need a separately reviewed test loader,
 
 ### 8.2 Checklist
 
-- [ ] 1. Commit the `23.x` work and tag `freeze/pre-test-f5-f6` (commands in Section 9).
+- [x] 1. Commit the `23.x` work and tag `freeze/pre-test-f5-f6` (done: `594aa81`).
 - [ ] 2. Incorporate the supervisor's Section 3 feedback: multi-target turns, and moving KG from the hard C2 gate to soft modulation in Section 4.
 - [ ] 3. Write and review the F5/F6 scripts, then run F5 and F6 **once** each.
 - [ ] 4. Update this README with the final test tables and rewrite manuscript Sections 1, 2 and 4–9.
@@ -504,7 +514,7 @@ The F5/F6 scripts do not exist yet. They need a separately reviewed test loader,
 | Previous project README (before this update) | `_backups/readme_update_20261225-2334/README.md` (+ `backup_manifest.json`) | `ecd68e1e03435a4a29faaeb0535c5c8c53011fd35d6ddbc87ea4c577ad209aeb` |
 | `.gitignore` before `_backups/` was added | `_backups/gitignore_backup_20261225/.gitignore` | n/a |
 | `requirements-env.txt` before the pytest re-export | `_backups/20261225-2155/` (+ `backup_manifest.json`) | n/a |
-| Pre-revision code state | tag `backup/pre-revised-estimand-20261225` → `a63d76a` (also `dev/kg-rag-calibration`) | n/a |
+| Pre-revision code state | tag `backup/pre-revised-estimand-20261225` → `a63d76a` | n/a |
 
 `_backups/` is git-ignored and local only.
 
@@ -516,30 +526,16 @@ cp _backups/readme_backup_20261225-2102/README.md README.md     # upstream CRSLa
 sha256sum README.md
 ```
 
-**Return to the pre-revision code state** without discarding the uncommitted `23.x` work:
+**Inspect the pre-revision code state** (commit or stash any open changes first):
 
 ```bash
-git stash push --include-untracked -m "23.x work"        # park the 23.x changes (or commit them first)
-git switch dev/kg-rag-calibration                          # archived 22.35 line at a63d76a
-# or inspect the tag read-only:
-git switch --detach backup/pre-revised-estimand-20261225
-git switch dev/revised-intrinsic-estimand && git stash pop # come back
+git switch --detach backup/pre-revised-estimand-20261225   # archived 22.35 line at a63d76a
+git switch dev/kg-rag-calibration                          # come back
 ```
 
-Git-ignored files (all CSV/log results and `_backups/`) are not affected by `git stash` and stay on disk.
+Git-ignored files that are not tracked (log files and `_backups/`) are not affected by `git stash` and stay on disk.
 
-**Pre-test freeze commit (to run after reviewing the staged changes):**
-
-```bash
-git switch dev/revised-intrinsic-estimand
-git add README.md README_CRSLAB_ORIGINAL.md .gitignore requirements-env.txt \
-        revised_faircrs/*.py tests/test_23_revised_properties.py 23_0*.py
-git add results_revised_23                 # manifests and small JSONs (CSV/log are git-ignored)
-git add -f results_revised_23              # optional: also version the CSV tables and console logs
-git status --short                         # review before committing
-git commit -m "research: revised intrinsic-merit estimand (23.x) validation on KGSF and KBRD; pre-test freeze"
-git tag -a freeze/pre-test-f5-f6 -m "Frozen 23.x configurations before the single F5 (KGSF) and F6 (KBRD) test runs"
-```
+**Pre-test freeze commit (done).** The `23.x` code, manifests and README were committed in `594aa81` and tagged `freeze/pre-test-f5-f6`. The CSV tables were added in `77f68e8`.
 
 ---
 
