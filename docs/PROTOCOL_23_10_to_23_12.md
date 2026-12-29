@@ -2,6 +2,8 @@
 
 **Status:** approved on 2026-12-29 with amendments A-E, before any 23.10-23.12 result exists. Later changes are logged in Section 14 as deviations, never edited in silently.
 
+**Amendment 1 (2026-12-29, after 23.10, before 23.11): Section 15.** Where it differs from Sections 1-14, Section 15 applies.
+
 **Evidence level.** 23.10-23.12 are **development evidence**. They use the warm and tune parts of validation, and those data already influenced the design of the method (Section 2). Cross-fitting protects against tuning settings on the turns that are scored. It does not undo earlier design choices.
 
 ---
@@ -329,4 +331,67 @@ Every folder also holds `tables.tex`, `console_output.log` and `experiment_manif
 
 Each script first runs on a small subset.
 
-**Deviation log:** empty.
+**Deviation log:**
+
+- 2026-12-29: main method and scope of 23.11 changed after seeing 23.10. See Section 15.
+
+---
+
+## 15. Amendment 1 (2026-12-29): main method and 23.11
+
+Written after the 23.10 results (commit `908a3be`) and before any 23.11 run. Folds, seeds, grids, margins and the selection rule do not change.
+
+### 15.1 Main method
+
+The main method is now the reranker **without** the graph (`omega = 1`, called NoKG in 23.10). This change **follows from the 23.10 results**: KG did not beat its own placebo on either backbone. KG is reported as a negative ablation. Outputs use the neutral name **Relative shortfall**. The version with the graph is called Relative shortfall + KG.
+
+### 15.2 Main comparison: Relative shortfall against Cat-FairCo
+
+Both controllers keep the same ledger, add `lambda` times a correction to the backbone score, average it over an item's comparable cells, and apply no correction while `V_c = 0`. They differ only in the shortfall of a cell (`revised_faircrs/rerank.py` at commit `908a3be`):
+
+| Method | Shortfall of cell `(c,p)` | Code |
+|---|---|---|
+| Relative shortfall | `max(0, 1 - e/m)`, the missing share **relative to** the target share | lines 60, 63, 65; applied in line 99 |
+| Cat-FairCo | `max(0, m - e)`, the missing share in **absolute** terms | lines 121, 125; applied in line 126 |
+
+Since `m - e = m (1 - e/m)`, the Cat-FairCo shortfall is exactly `m_{c,p}` times the relative one. The methods differ by one weight per cell. For the same relative gap, Cat-FairCo corrects a small group less, in proportion to its size.
+
+**Already seen.** The 23.10 tables contain pooled `F`, utility and `theta_min` for both methods at **all four** `r` values, and these were known before this amendment. At `r = .97`: `F` 1.196 and 1.195 on KGSF, .055 and .056 on KBRD. Paired intervals between the two methods had not been computed. **23.11 is exploratory.** No multiplicity correction is applied, and no result is called confirmed.
+
+### 15.3 Labels
+
+Given separately for `F` and Recall@10, for each backbone and each `r`. Margins: 0.15 for `F`, 0.003 for Recall@10. Checked in this order:
+
+1. **At floor** (`F` only): both methods have pooled `F` below 0.15 on the shared categories. Not called equivalent.
+2. **Better / Worse:** the 95 % interval excludes zero and the point estimate is at least the margin, in favour of / against Relative shortfall.
+3. **Equivalent:** the interval lies strictly inside the margin on both sides.
+4. **Unresolved:** anything else.
+
+The same labels are used against the other baselines. The number of folds in which a method falls back to the backbone is reported next to every label.
+
+### 15.4 Mechanism: `theta_min` and small groups
+
+**Expectation:** the relative rule raises `theta_min`, because it does not shrink the correction of small groups.
+
+- Paired differences, with intervals, in the mean and in the worst `theta_min` over shared categories.
+- **Smallest groups:** `theta` of the cell with the smallest merit in each comparable category. Of these 14 cells, **8 are the popular level `{>=6}`, 6 are the middle level `{2-5}`, and none is `{0-1}`.**
+- **By level:** for each popularity level, the mean over cells of `theta` and of the shortfall `max(0, 1 - theta)`, with paired intervals.
+- A gain in the middle or popular level is not called long-tail protection. Only `{0-1}` could support that term.
+
+### 15.5 Post hoc control inside Cat-FairCo
+
+**Cat-FairCo + KG-shuffled** is added: `kappa` permuted within turn and popularity level, seeds 1-20, with the generator, grid, folds and rule of Section 7. The contrast is `F(Cat-FairCo + KG)` minus the mean over seeds, at every `r`. It is added **because** Cat-FairCo + KG had the lowest `F` on KGSF in 23.10 without having a placebo, so it is post hoc. The labels of 15.3 apply.
+
+### 15.6 Robustness of the main comparison
+
+- **Without KBRD near-flat turns:** selection and evaluation are repeated for all systems. KGSF has none.
+- **Leave one fold out:** each fold is dropped from the pooled evaluation in turn. Selected settings stay as they are.
+
+### 15.7 Other details
+
+- **Reuse of 23.10.** 23.10 did not store exposure vectors for every setting, so the four shared arms are recomputed with the same code. The script stops unless every per-fold value equals the saved 23.10 value.
+- **Equal realised retention.** `F` is interpolated along each method's pooled curve (Section 8). The settings are not cross-fitted there, so this is descriptive.
+- **Replacing unlabelled movies.** This refines Section 13.1. For each turn, movies entering and leaving the backbone list are paired in rank order, labelled with labelled first. `F` is then computed after three steps: (1) labelled-for-labelled swaps, in place; (2) all remaining swaps, in place, which are mainly labelled for unlabelled; (3) the final order. The share of the total reduction due to step 2 is the part that comes from replacing unlabelled movies. The split depends on the order of the steps and is descriptive.
+- **Figure.** One panel per backbone and one for KBRD without near-flat turns.
+- **Extra output files:** `main_comparison.csv`, `theta_min.csv`, `by_level.csv`, `placebo_catfairco.csv`, `baseline_contrasts.csv`, `leave_one_fold_out.csv`, `interpolated_curves.csv`, `main_table_by_fold.csv`. `main_comparison.csv` replaces `kg_vs_catfairco.csv`.
+- **Runtime:** about 5,300 passes, 3-6 min.
