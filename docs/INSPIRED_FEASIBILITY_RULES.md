@@ -18,8 +18,8 @@
 - **Human recommendation:** one distinct movie in one recommendation turn.
 - **Already mentioned:** the movie was named earlier in the dialogue, by either speaker, before this turn. **These are left out of the human recommendations for gates b and d.** Their number is reported.
 - **Movie:** normalised title and year. The year is taken from, in this order: the annotated title; the text directly after the title; the authors' movie database, only if it holds exactly one film with this normalised title over all years. Otherwise the year is missing. Within one dialogue, equal normalised titles without a conflicting year are one movie. Shares per year source are reported.
-- **Catalogue:** all movies named in any dialogue by either speaker, as in ReDial. The larger authors' database is not used as catalogue, because most of its movies would never occur and would fill the lowest level.
-- **Popularity:** number of human recommendations in the **four training folds only**, already mentioned ones included, as in ReDial. Levels `{0-1}`, `{2-5}`, `{>=6}`, not adapted to the smaller data set. A movie can have different levels in different folds.
+- **Catalogue:** all movies named in any dialogue by either speaker, as in ReDial. The larger authors' database is not used as catalogue, because most of its movies would never occur and would fill the lowest level. **The catalogue uses titles from all five folds,** the evaluation fold included: it only says which movies exist. So a movie named only in the evaluation fold is in the catalogue with training count 0.
+- **Popularity:** number of human recommendations in the **four training folds only**, never the evaluation fold, already mentioned ones included, as in ReDial. Levels `{0-1}`, `{2-5}`, `{>=6}`, not adapted to the smaller data set. A movie can have different levels in different folds.
 
 ## 3. Genres
 
@@ -54,10 +54,15 @@ E1 alone and E1 with E2 are reported beside the gate value.
 
 Five folds of KGSF and of KBRD, scaled per batch from the ReDial training logs on this machine, with the counted numbers of recommender turns and recommendations.
 
-## 7. What this phase cannot show
+## 7. Model quality check (for the later training stage)
 
-Whether the models learn enough from about 800 dialogues to be a fair test. This is not a gate and is stated in the report.
+This phase cannot show whether the models learn enough from about 800 dialogues. So this rule is fixed now:
+
+- A model's bias result is interpreted **only if** its pooled out-of-fold Recall@10, without already mentioned movies, is higher than that of a simple recommender that ranks movies by training-fold popularity, **and** the dialogue-bootstrap 95 % interval of the difference is above zero.
+- Otherwise the model is labelled **"model too weak to test"**, whatever its bias gap.
+- Both recommenders are scored on the same turns, with already mentioned movies removed from both lists and from the human recommendations.
+- Nothing is tuned on the evaluation folds to pass this check.
 
 ## 8. Change log
 
-None.
+**2026-12-30, before any data file was downloaded or opened.** The user approved the download and the missing-year, catalogue and gate e rules. Added on request: the model quality check (Section 7), and the statements that the catalogue uses titles from all folds and that popularity comes from the training folds only. The gates are unchanged.
