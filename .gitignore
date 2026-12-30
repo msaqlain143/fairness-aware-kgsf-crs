@@ -296,3 +296,6 @@ _backups/
 
 # Reddit-v2 (unclear licence, user posts): local only, never commit
 external_validation/reddit_v2/
+
+# INSPIRED raw data: no licence, dialogue text; never commit
+external_validation/inspired/
