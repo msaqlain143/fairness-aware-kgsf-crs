@@ -1,0 +1,27 @@
+\begin{table}[t]\centering
+\caption{KG arms against baselines with 104 settings each at $r=.97$ (exploratory, unadjusted).}\label{tab:2321}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Backbone & Turns & Contrast & $\Delta F$ & low & high & $F$ label & $\Delta$R@10 & low & high & R@10 label \\
+\midrule
+KGSF & all & Relative shortfall + KG - xQuAD-Cat & -0.479 & -0.567 & -0.359 & Better & 0.002 & -0.003 & 0.008 & Unresolved \\
+KGSF & all & Relative shortfall + KG - xQuAD-Pop & -0.406 & -0.491 & -0.284 & Better & 0.002 & -0.003 & 0.007 & Unresolved \\
+KGSF & all & Relative shortfall + KG - Global-FairCo & -0.496 & -0.572 & -0.398 & Better & 0.002 & -0.003 & 0.007 & Unresolved \\
+KGSF & all & Cat-FairCo + KG - xQuAD-Cat & -0.356 & -0.448 & -0.228 & Better & 0.001 & -0.004 & 0.006 & Unresolved \\
+KGSF & all & Cat-FairCo + KG - xQuAD-Pop & -0.282 & -0.374 & -0.152 & Better & 0.000 & -0.004 & 0.005 & Unresolved \\
+KGSF & all & Cat-FairCo + KG - Global-FairCo & -0.372 & -0.431 & -0.302 & Better & 0.001 & -0.004 & 0.005 & Unresolved \\
+KBRD & all & Relative shortfall + KG - xQuAD-Cat & -1.346 & -1.510 & -1.185 & Better & -0.003 & -0.010 & 0.005 & Unresolved \\
+KBRD & all & Relative shortfall + KG - xQuAD-Pop & -1.371 & -1.507 & -1.203 & Better & -0.001 & -0.008 & 0.005 & Unresolved \\
+KBRD & all & Relative shortfall + KG - Global-FairCo & -1.006 & -1.161 & -0.878 & Better & 0.000 & -0.005 & 0.006 & Unresolved \\
+KBRD & all & Cat-FairCo + KG - xQuAD-Cat & -1.198 & -1.361 & -1.054 & Better & -0.003 & -0.009 & 0.003 & Unresolved \\
+KBRD & all & Cat-FairCo + KG - xQuAD-Pop & -1.222 & -1.356 & -1.081 & Better & -0.002 & -0.008 & 0.004 & Unresolved \\
+KBRD & all & Cat-FairCo + KG - Global-FairCo & -0.858 & -0.989 & -0.766 & Better & 0.000 & -0.005 & 0.005 & Unresolved \\
+KBRD & near\_flat\_removed & Relative shortfall + KG - xQuAD-Cat & -1.191 & -1.326 & -1.042 & Better & -0.005 & -0.013 & 0.004 & Unresolved \\
+KBRD & near\_flat\_removed & Relative shortfall + KG - xQuAD-Pop & -1.140 & -1.256 & -0.994 & Better & -0.004 & -0.012 & 0.004 & Unresolved \\
+KBRD & near\_flat\_removed & Relative shortfall + KG - Global-FairCo & -0.770 & -0.882 & -0.688 & Better & -0.001 & -0.009 & 0.006 & Unresolved \\
+KBRD & near\_flat\_removed & Cat-FairCo + KG - xQuAD-Cat & -0.914 & -1.046 & -0.781 & Better & -0.003 & -0.010 & 0.004 & Unresolved \\
+KBRD & near\_flat\_removed & Cat-FairCo + KG - xQuAD-Pop & -0.864 & -0.978 & -0.727 & Better & -0.003 & -0.009 & 0.004 & Unresolved \\
+KBRD & near\_flat\_removed & Cat-FairCo + KG - Global-FairCo & -0.494 & -0.611 & -0.417 & Better & 0.001 & -0.005 & 0.006 & Unresolved \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,6 @@
+amendment {'path': 'docs/AMENDMENT_4_OTHER_CONVERSATION_PLACEBO.md', 'commit': 'ab72040194e234c890ff592a86e3b04ec0028140', 'sha256': '71ce3b05b73152206dfd9273ede4e0418124b6406531c44007629adc04511df3'} 
+EXPLORATORY development run, designed after seeing 23.17, last placebo on these conversations; margin: 0.06
+KGSF: fast code equals the reference on 373152 KG lists, min donors 23, 12 s
+KGSF: turns 1794, passes 29120, seconds {'inputs': 3, 'check': 12, 'grid': 121, 'stats': 17, 'analysis': 43}
+KGSF: rows equal to the saved 23.13 table: 20
+KBRD: fast code equals the reference on 690768 KG lists, min donors 23, 21 s

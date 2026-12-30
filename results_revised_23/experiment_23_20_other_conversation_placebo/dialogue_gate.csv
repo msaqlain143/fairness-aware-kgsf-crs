@@ -1,0 +1,5 @@
+controller,backbone,KG-other-dialogue | all,KG-static | all,dialogue_evidence_may_be_claimed,KG-other-dialogue | near_flat_removed,KG-static | near_flat_removed
+Relative shortfall,KGSF,The gain depends on the current dialogue,KG beats the static order,True,,
+Relative shortfall,KBRD,The gain depends on the current dialogue,KG beats the static order,True,The gain depends on the current dialogue,KG beats the static order
+Cat-FairCo,KGSF,The gain depends on the current dialogue,KG beats the static order,True,,
+Cat-FairCo,KBRD,The gain depends on the current dialogue,KG beats the static order,True,The gain depends on the current dialogue,KG beats the static order
