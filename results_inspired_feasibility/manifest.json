@@ -1,0 +1,99 @@
+{
+ "rules": {
+  "commit": "2a759ef07f6456f594e66ad991c264d922ccda9c",
+  "sha256": "a67a631f1068af1c56e046ab7052a13eafd9a7d27deb445a916930b9bc11816c"
+ },
+ "script_sha256": "3455446f90c24c11014e4ac518f98d5e58fe46df31fceec7bc6c5924383fa3dd",
+ "imported_script_sha256": "6d8a6ac249e909c03509a2dd2cc75e259c25aaa2bf24d9ba1ec19b87ece3ea66",
+ "run_date": "2026-12-30",
+ "source": {
+  "repository": "https://github.com/sweetpeach/Inspired",
+  "commit": "782d7c1845d11f75d2542809c7f2a51b63ef0304",
+  "download_date": "2026-12-30",
+  "files": {
+   "train.tsv": {
+    "bytes": 10499241,
+    "sha256": "b998f43d0d5ab8f514770639617f85baa0067efe57a44e3b7b5964f40cffaf3a"
+   },
+   "dev.tsv": {
+    "bytes": 1318247,
+    "sha256": "15a955be002222ba9e95f886802e06a91fb5e457f8a25deae3e7908d58faa947"
+   },
+   "test.tsv": {
+    "bytes": 1239679,
+    "sha256": "a10f63ff26045158460730d4829ffba74bee86fb744d9f48c1c1c511ef609993"
+   },
+   "movie_database.tsv": {
+    "bytes": 19922660,
+    "sha256": "e3104c1e6c3d16fa33e97a98fa99e8423766b5fd6977c7008a09acb88344997a"
+   }
+  }
+ },
+ "licence": "none found in the repository; local research use only, only aggregates are published",
+ "code_from_repository_run": false,
+ "fold_seed": 2310,
+ "catalogue": "titles named in any dialogue, all five folds",
+ "popularity": "human recommendations in the four training folds only",
+ "counts": {
+  "dialogues": 999,
+  "dialogues_with_recommendation": 948,
+  "dialogues_with_new_recommendation": 941,
+  "recommendation_turns": 2692,
+  "recommendation_turns_with_new_recommendation": 2324,
+  "human_recommendations": 3173,
+  "already_mentioned_removed": 514,
+  "human_recommendations_left": 2659,
+  "left_with_training_count_0": 1010,
+  "unique_movies_recommended_new": 1370,
+  "catalogue_movies": 1860,
+  "catalogue_without_year": 7,
+  "catalogue_with_genre": 1488,
+  "catalogue_with_dbpedia_name": 773,
+  "catalogue_outside_redial": 1045,
+  "catalogue_per_level_by_fold": [
+   [
+    1446,
+    344,
+    70
+   ],
+   [
+    1479,
+    306,
+    75
+   ],
+   [
+    1471,
+    320,
+    69
+   ],
+   [
+    1441,
+    342,
+    77
+   ],
+   [
+    1455,
+    332,
+    73
+   ]
+  ],
+  "year_source": {
+   "annotation": 5374,
+   "missing": 9,
+   "database": 2
+  },
+  "movielens_step": {
+   "A": 1445,
+   "none": 332,
+   "B1": 53,
+   "B2": 7,
+   "no_year": 4,
+   "ambiguous": 10,
+   "dropped_duplicate": 6,
+   "C_unique_no_year": 3
+  }
+ },
+ "training_performed": false,
+ "recommendation_lists": false,
+ "model_results": false
+}

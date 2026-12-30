@@ -1,0 +1,6 @@
+gate,value,result
+a dialogues with a recommendation >= 700,948 (941 without already mentioned movies),PASS
+"b genre >= 80 %, each level >= 60 %",80.9%; levels 81.9% / 86.3% / 74.3%,PASS
+c dialogue entity >= 80 % of turns,90.1%,PASS
+d two lower levels >= 10 %,74.0%,PASS
+"e genres with >= 5 movies in two levels, every fold",17 / 15 / 16 / 15 / 16,PASS
