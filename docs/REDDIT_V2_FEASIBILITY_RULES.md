@@ -86,4 +86,15 @@ From the code, the GPU and the ReDial training logs on this machine: what must c
 
 ## 8. Change log
 
-None.
+**2026-12-30, after looking at the file formats and before any gate count.** Seen so far: field names, record numbers, the prompt template, how often dialogue titles occur and carry a year, and answers per sample. No threads, genres, links or popularity had been counted. The gates are unchanged.
+
+1. **Training split: all 383,013 records of the reinforcement-learning file.** Section 3 pointed to the supervised file, but its 95,753 training records are only the first quarter of the same data (every record is identical, in the same order). Popularity from a quarter of the training data would be wrong. Validation (9,421) and test (10,972) come from the supervised files.
+2. **Threads: proxy.** File A has no thread id. The first post is the text after the first `USER: ` up to the next `SYSTEM: ` or `USER: `.
+3. **Human answer:** the field `groundtruth_with_release_year`. The field `completion` is a list written by a model and is ignored.
+4. **Dialogue movies have no year** (field `seen_titles`). Yearless movies stay unlinked, so E1 needs a year directly after the title in the dialogue text. This holds for about 6 % of the titles. **The rule is not loosened.** For information only, never for the gate, a relaxed E1 is reported: a yearless title is linked if MovieLens holds exactly one film with it over all years and that film has a DBpedia name under Section 5.
+5. **Dialogue text** for E1 to E3 is the whole conversation given to the model, without the template.
+6. **Repeated movies (a)** are compared by normalised title only, because the dialogue titles have no year.
+7. **Catalogue: movies recommended in the training split.** File A holds no movie list. So the level `{0-1}` holds catalogue movies recommended exactly once. Recommended movies outside the catalogue have training count 0 and also belong to `{0-1}` in gate 2b.
+8. **Pickle files in C are not loaded.** They need `pandas` and `numpy` classes, which the safe reader refuses. File C is not needed for the counts.
+9. **Not covered by the approval:** `gt_catalog.pkl` (169 KB) was fetched from the Rank-GRPO repository by mistake. Only its checksum and the types of its opcodes were looked at. It was deleted and is not used.
+10. **Extraction:** the archives have no unsafe path; A unpacks to 9.8 GB. Its 1,500 or so cache files are copies and were not extracted.
