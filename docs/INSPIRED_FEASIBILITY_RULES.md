@@ -66,3 +66,9 @@ This phase cannot show whether the models learn enough from about 800 dialogues.
 ## 8. Change log
 
 **2026-12-30, before any data file was downloaded or opened.** The user approved the download and the missing-year, catalogue and gate e rules. Added on request: the model quality check (Section 7), and the statements that the catalogue uses titles from all folds and that popularity comes from the training folds only. The gates are unchanged.
+
+**2026-12-30, after looking at the file formats and before any gate count.** Downloaded 13:48 (+08:00) from the repository at commit `782d7c1`. Seen so far: fields, record numbers, number of movie fields and the format of their entries. Nothing was linked or counted by turn, level or genre. The gates are unchanged.
+
+1. **999 dialogues, not 1,001.** The development and test files hold 99 each instead of 100. Reading without quote handling gives the same number, so nothing is lost in reading. All 999 are used.
+2. **Titles carry a year** as `Title (YYYY)`; several movies are separated by `;`. A form such as `(YYYY film)` also gives its year. 18 of 5,386 entries have no plain `(YYYY)`; the year sources of Section 2 then apply, and an empty entry is skipped. If a year is still missing but the same normalised title has exactly one year in that dialogue, it is the same movie.
+3. **Turns** are runs of one speaker. The field `turn_id` counts pairs of turns and is not used.
