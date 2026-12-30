@@ -1,0 +1,4 @@
+backbone,turns,n_turns,turns_with_removed_candidates,candidates_removed,max_removed_per_turn,pools_below_500_after_refill,smallest_pool,comparable_cell_candidates_before,comparable_cell_candidates_after,targets,targets_mentioned,turns_with_mentioned_target,turns_without_scored_target
+KGSF,all,1794,1410,3455,10,0,500,455.81326644370125,455.77369007803793,2360,213,193,122
+KBRD,all,1794,1422,3396,10,0,500,442.7876254180602,442.7185061315496,2360,213,193,122
+KBRD,near_flat_removed,1527,1420,3394,10,0,500,448.2305173542895,448.1493123772102,1967,213,193,122

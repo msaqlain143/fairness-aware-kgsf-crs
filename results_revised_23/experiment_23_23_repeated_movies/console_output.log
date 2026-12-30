@@ -1,0 +1,156 @@
+amendment {'path': 'docs/AMENDMENT_5_REPEATED_MOVIES.md', 'commit': 'b742e64593a5cef56b3cb5f8e1a0179c52e2e54c', 'sha256': '435339f0a6cc3eba757899f7c0030acc13c38f21b05b5a24810eecfe7f022637'} 
+EXPLORATORY validity check, designed after seeing 23.20; margin: 0.06
+KGSF: 1794 pools rebuilt without removal equal the frozen pools; inputs 7 s
+KGSF: 261 settings equal the saved 23.13 lists
+KGSF: 40 placebo runs of 23.20 rebuilt, F, Recall, NDCG and MRR equal the saved values
+KGSF: 4420 passes after removal, 4 settings equal the reference code, 26 s
+KGSF: analysis 5 s
+KBRD: 1794 pools rebuilt without removal equal the frozen pools; inputs 8 s
+KBRD: 522 settings equal the saved 23.13 lists
+KBRD: 80 placebo runs of 23.20 rebuilt, F, Recall, NDCG and MRR equal the saved values
+KBRD: 8840 passes after removal, 4 settings equal the reference code, 39 s
+KBRD: analysis 9 s
+
+READINGS
+          analysis backbone         controller                                             reading  recall_condition_met_in_both
+              all     KGSF Relative shortfall Not shown to survive the removal of repeated movies                         False
+              all     KGSF         Cat-FairCo Not shown to survive the removal of repeated movies                         False
+              all     KBRD Relative shortfall Not shown to survive the removal of repeated movies                         False
+              all     KBRD         Cat-FairCo Not shown to survive the removal of repeated movies                          True
+near_flat_removed     KGSF Relative shortfall         The gain does not depend on repeated movies                         False
+near_flat_removed     KGSF         Cat-FairCo Not shown to survive the removal of repeated movies                         False
+near_flat_removed     KBRD Relative shortfall Not shown to survive the removal of repeated movies                         False
+near_flat_removed     KBRD         Cat-FairCo         The gain does not depend on repeated movies                         False
+
+CONTRASTS
+          analysis backbone         controller                 comparison  F_condition_met  F_x_n5  F_y_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_holm  before_d_F_n5  display_change  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi  recall_condition_met
+              all     KGSF Relative shortfall                  KG - NoKG             True  2.5170  2.7512 -0.2342    -0.3521    -0.1103  0.0350        -0.5201             NaN       0.0005         -0.0038          0.0051                 False
+              all     KGSF Relative shortfall KG - value-matched placebo            False  2.5170  2.6741 -0.1571    -0.2618    -0.0445  0.0750        -0.3401          0.1345       0.0012         -0.0030          0.0059                  True
+              all     KGSF         Cat-FairCo                  KG - NoKG             True  2.6250  2.7680 -0.1430    -0.2623    -0.0640  0.0320        -0.3598             NaN      -0.0028         -0.0061          0.0005                 False
+              all     KGSF         Cat-FairCo KG - value-matched placebo            False  2.6250  2.7093 -0.0843    -0.1528    -0.0127  0.0960        -0.2171          0.0687      -0.0015         -0.0045          0.0013                 False
+              all     KBRD Relative shortfall                  KG - NoKG            False  2.0910  2.1490 -0.0580    -0.1085    -0.0007  0.1000        -0.6906             NaN      -0.0028         -0.0056         -0.0005                 False
+              all     KBRD Relative shortfall KG - value-matched placebo            False  2.0910  2.1205 -0.0295    -0.0784     0.0283  0.2749        -0.5221          0.1053      -0.0026         -0.0051         -0.0002                 False
+              all     KBRD         Cat-FairCo                  KG - NoKG            False  2.1232  2.0400  0.0832     0.0161     0.1429  0.0960        -0.3525             NaN       0.0009         -0.0014          0.0037                  True
+              all     KBRD         Cat-FairCo KG - value-matched placebo            False  2.1232  2.0629  0.0603     0.0215     0.0941  0.0480        -0.3590          0.0679       0.0011         -0.0012          0.0033                  True
+near_flat_removed     KGSF Relative shortfall                  KG - NoKG             True  2.5170  2.7512 -0.2342    -0.3521    -0.1103  0.0250        -0.5201             NaN       0.0005         -0.0038          0.0051                 False
+near_flat_removed     KGSF Relative shortfall KG - value-matched placebo             True  2.5170  2.6741 -0.1571    -0.2618    -0.0445  0.0450        -0.3401          0.1345       0.0012         -0.0030          0.0059                  True
+near_flat_removed     KGSF         Cat-FairCo                  KG - NoKG             True  2.6250  2.7680 -0.1430    -0.2623    -0.0640  0.0240        -0.3598             NaN      -0.0028         -0.0061          0.0005                 False
+near_flat_removed     KGSF         Cat-FairCo KG - value-matched placebo            False  2.6250  2.7093 -0.0843    -0.1528    -0.0127  0.0540        -0.2171          0.0687      -0.0015         -0.0045          0.0013                 False
+near_flat_removed     KBRD Relative shortfall                  KG - NoKG             True  2.5235  2.8557 -0.3322    -0.4873    -0.2226  0.0080        -0.8576             NaN      -0.0029         -0.0073          0.0017                 False
+near_flat_removed     KBRD Relative shortfall KG - value-matched placebo            False  2.5235  2.5783 -0.0549    -0.1587     0.0410  0.2299        -0.7333          0.1113       0.0015         -0.0023          0.0053                  True
+near_flat_removed     KBRD         Cat-FairCo                  KG - NoKG             True  2.3980  2.4954 -0.0974    -0.2122    -0.0386  0.0250        -0.5576             NaN      -0.0017         -0.0057          0.0023                 False
+near_flat_removed     KBRD         Cat-FairCo KG - value-matched placebo             True  2.3980  2.4913 -0.0933    -0.1761    -0.0423  0.0210        -0.4366          0.0881       0.0006         -0.0027          0.0040                  True
+
+DESCRIPTION_BEFORE_REMOVAL
+ backbone             turns         controller                system  top10_slots_mentioned  turns_with_a_mentioned_movie  exposure_mentioned  comparable_exposure_mentioned   targets  targets_mentioned     hits  hits_mentioned  positive_kappa_candidates_mentioned  kappa_sum_mentioned
+    KGSF               all Relative shortfall              Backbone                 0.1279                        0.7503              0.1895                         0.1932 2360.0000             0.0903 473.0000          0.2812                                  NaN                  NaN
+    KGSF               all Relative shortfall                  NoKG                 0.1288                        0.7536              0.1906                         0.1940 2360.0000             0.0903 464.0000          0.2909                                  NaN                  NaN
+    KGSF               all Relative shortfall                    KG                 0.1345                        0.7659              0.1995                         0.2029 2360.0000             0.0903 464.0000          0.2996                               0.0176               0.1329
+    KGSF               all Relative shortfall Value-matched placebo                 0.1283                        0.7535              0.1896                         0.1927 2360.0000             0.0903 458.1000          0.2932                               0.0061               0.0057
+    KGSF               all         Cat-FairCo              Backbone                 0.1279                        0.7503              0.1895                         0.1932 2360.0000             0.0903 473.0000          0.2812                                  NaN                  NaN
+    KGSF               all         Cat-FairCo                  NoKG                 0.1282                        0.7531              0.1901                         0.1936 2360.0000             0.0903 464.0000          0.2888                                  NaN                  NaN
+    KGSF               all         Cat-FairCo                    KG                 0.1334                        0.7648              0.1965                         0.2002 2360.0000             0.0903 461.0000          0.2993                               0.0176               0.1329
+    KGSF               all         Cat-FairCo Value-matched placebo                 0.1275                        0.7514              0.1882                         0.1913 2360.0000             0.0903 457.2000          0.2915                               0.0061               0.0057
+    KBRD               all Relative shortfall              Backbone                 0.1123                        0.7051              0.1684                         0.1831 2360.0000             0.0903 432.0000          0.2685                                  NaN                  NaN
+    KBRD               all Relative shortfall                  NoKG                 0.1137                        0.7140              0.1709                         0.1729 2360.0000             0.0903 420.0000          0.2762                                  NaN                  NaN
+    KBRD               all Relative shortfall                    KG                 0.1205                        0.7397              0.1799                         0.1814 2360.0000             0.0903 418.0000          0.3062                               0.0184               0.1289
+    KBRD               all Relative shortfall Value-matched placebo                 0.1138                        0.7160              0.1716                         0.1733 2360.0000             0.0903 415.6000          0.2812                               0.0064               0.0065
+    KBRD               all         Cat-FairCo              Backbone                 0.1123                        0.7051              0.1684                         0.1831 2360.0000             0.0903 432.0000          0.2685                                  NaN                  NaN
+    KBRD               all         Cat-FairCo                  NoKG                 0.1137                        0.7168              0.1714                         0.1730 2360.0000             0.0903 416.0000          0.2788                                  NaN                  NaN
+    KBRD               all         Cat-FairCo                    KG                 0.1195                        0.7414              0.1786                         0.1804 2360.0000             0.0903 417.0000          0.2926                               0.0184               0.1289
+    KBRD               all         Cat-FairCo Value-matched placebo                 0.1137                        0.7159              0.1713                         0.1729 2360.0000             0.0903 416.9000          0.2791                               0.0064               0.0065
+    KBRD near_flat_removed Relative shortfall              Backbone                 0.1319                        0.8284              0.1979                         0.2033 1967.0000             0.1083 425.0000          0.2729                                  NaN                  NaN
+    KBRD near_flat_removed Relative shortfall                  NoKG                 0.1339                        0.8441              0.2024                         0.2062 1967.0000             0.1083 409.0000          0.2861                                  NaN                  NaN
+    KBRD near_flat_removed Relative shortfall                    KG                 0.1398                        0.8710              0.2071                         0.2100 1967.0000             0.1083 406.0000          0.3005                               0.0184               0.1288
+    KBRD near_flat_removed Relative shortfall Value-matched placebo                 0.1329                        0.8412              0.2007                         0.2043 1967.0000             0.1083 407.2500          0.2867                               0.0064               0.0065
+    KBRD near_flat_removed         Cat-FairCo              Backbone                 0.1319                        0.8284              0.1979                         0.2033 1967.0000             0.1083 425.0000          0.2729                                  NaN                  NaN
+    KBRD near_flat_removed         Cat-FairCo                  NoKG                 0.1337                        0.8441              0.2013                         0.2049 1967.0000             0.1083 415.0000          0.2819                                  NaN                  NaN
+    KBRD near_flat_removed         Cat-FairCo                    KG                 0.1387                        0.8657              0.2068                         0.2103 1967.0000             0.1083 409.0000          0.2983                               0.0184               0.1288
+    KBRD near_flat_removed         Cat-FairCo Value-matched placebo                 0.1331                        0.8415              0.2005                         0.2037 1967.0000             0.1083 411.0500          0.2854                               0.0064               0.0065
+
+REMOVAL_COUNTS
+                                          0        1                  2
+backbone                              KGSF     KBRD               KBRD
+turns                                  all      all  near_flat_removed
+n_turns                               1794     1794               1527
+turns_with_removed_candidates         1410     1422               1420
+candidates_removed                    3455     3396               3394
+max_removed_per_turn                    10       10                 10
+pools_below_500_after_refill             0        0                  0
+smallest_pool                          500      500                500
+comparable_cell_candidates_before 455.8133 442.7876           448.2305
+comparable_cell_candidates_after  455.7737 442.7185           448.1493
+targets                               2360     2360               1967
+targets_mentioned                      213      213                213
+turns_with_mentioned_target            193      193                193
+turns_without_scored_target            122      122                122
+
+MAIN_TABLE
+ backbone             turns                                 system  runs   F_n5  covered_n5  Recall@10  NDCG@10  MRR@10  Recall@10_retention  NDCG@10_retention  fallback_folds
+    KGSF               all                               Backbone     1 3.0630     18.0000     0.1765   0.0935  0.0687               1.0000             1.0000          0.0000
+    KGSF               all                     Relative shortfall     1 2.7512     18.0000     0.1719   0.0917  0.0677               0.9736             0.9809          0.0000
+    KGSF               all                Relative shortfall + KG     1 2.5170     18.0000     0.1723   0.0912  0.0669               0.9763             0.9750          0.0000
+    KGSF               all                             Cat-FairCo     1 2.7680     18.0000     0.1733   0.0923  0.0681               0.9815             0.9872          0.0000
+    KGSF               all                        Cat-FairCo + KG     1 2.6250     18.0000     0.1705   0.0908  0.0669               0.9657             0.9710          0.0000
+    KGSF               all Relative shortfall + KG-other-dialogue    20 2.6741     18.0000     0.1711   0.0914  0.0675               0.9693             0.9772          0.0000
+    KGSF               all         Cat-FairCo + KG-other-dialogue    20 2.7093     18.0000     0.1720   0.0919  0.0679               0.9744             0.9823          0.0000
+    KBRD               all                               Backbone     1 3.3548     18.0000     0.1616   0.0856  0.0628               1.0000             1.0000          0.0000
+    KBRD               all                     Relative shortfall     1 2.1490     18.0000     0.1570   0.0838  0.0619               0.9712             0.9790          0.0000
+    KBRD               all                Relative shortfall + KG     1 2.0910     18.0000     0.1542   0.0822  0.0605               0.9539             0.9599          0.0000
+    KBRD               all                             Cat-FairCo     1 2.0400     18.0000     0.1556   0.0834  0.0617               0.9625             0.9734          0.0000
+    KBRD               all                        Cat-FairCo + KG     1 2.1232     18.0000     0.1565   0.0838  0.0619               0.9683             0.9782          0.0000
+    KBRD               all Relative shortfall + KG-other-dialogue    20 2.1205     18.0000     0.1567   0.0837  0.0618               0.9697             0.9776          0.0000
+    KBRD               all         Cat-FairCo + KG-other-dialogue    20 2.0629     18.0000     0.1554   0.0832  0.0615               0.9615             0.9715          0.0000
+    KBRD near_flat_removed                               Backbone     1 3.3403     18.0000     0.1938   0.1033  0.0761               1.0000             1.0000          0.0000
+    KBRD near_flat_removed                     Relative shortfall     1 2.8557     18.0000     0.1910   0.1019  0.0751               0.9853             0.9859          0.0000
+    KBRD near_flat_removed                Relative shortfall + KG     1 2.5235     18.0000     0.1881   0.0993  0.0725               0.9706             0.9606          0.0000
+    KBRD near_flat_removed                             Cat-FairCo     1 2.4954     18.0000     0.1881   0.1014  0.0753               0.9706             0.9812          0.0000
+    KBRD near_flat_removed                        Cat-FairCo + KG     1 2.3980     18.0000     0.1864   0.0995  0.0733               0.9618             0.9626          0.0000
+    KBRD near_flat_removed Relative shortfall + KG-other-dialogue    20 2.5783     18.0000     0.1866   0.1001  0.0741               0.9628             0.9691          0.0000
+    KBRD near_flat_removed         Cat-FairCo + KG-other-dialogue    20 2.4913     18.0000     0.1859   0.1000  0.0742               0.9588             0.9679          0.0000
+
+SELECTED_PARAMETERS
+ backbone             turns                                 system  folds_and_seeds  fallback  lambda_median  lambda_min  lambda_max  omega_mean  at_edge
+    KGSF               all                     Relative shortfall                5    0.0000         0.5000      0.3000      0.5000      1.0000   0.0000
+    KGSF               all                Relative shortfall + KG                5    0.0000         4.0000      2.0000      4.0000      0.0000   0.0000
+    KGSF               all                             Cat-FairCo                5    0.0000         1.0000      1.0000      1.0000      1.0000   0.0000
+    KGSF               all                        Cat-FairCo + KG                5    0.0000         6.0000      2.0000      8.0000      0.1500   0.0000
+    KGSF               all Relative shortfall + KG-other-dialogue              100    0.0000         2.0000      0.5000      4.0000      0.3250   0.0000
+    KGSF               all         Cat-FairCo + KG-other-dialogue              100    0.0000         4.0000      2.0000      8.0000      0.2775   0.0000
+    KBRD               all                     Relative shortfall                5    0.0000         0.5000      0.5000      1.0000      1.0000   0.0000
+    KBRD               all                Relative shortfall + KG                5    0.0000         2.0000      0.5000      3.0000      0.4500   0.0000
+    KBRD               all                             Cat-FairCo                5    0.0000         2.0000      2.0000      4.0000      1.0000   0.0000
+    KBRD               all                        Cat-FairCo + KG                5    0.0000         4.0000      3.0000      4.0000      0.4500   0.0000
+    KBRD               all Relative shortfall + KG-other-dialogue              100    0.0000         1.0000      1.0000      3.0000      0.5850   0.0000
+    KBRD               all         Cat-FairCo + KG-other-dialogue              100    0.0000         4.0000      2.0000      8.0000      0.5850   0.0000
+    KBRD near_flat_removed                     Relative shortfall                5    0.0000         1.0000      1.0000      1.0000      1.0000   0.0000
+    KBRD near_flat_removed                Relative shortfall + KG                5    0.0000         3.0000      2.0000      4.0000      0.3500   0.0000
+    KBRD near_flat_removed                             Cat-FairCo                5    0.0000         4.0000      3.0000      4.0000      1.0000   0.0000
+    KBRD near_flat_removed                        Cat-FairCo + KG                5    0.0000         8.0000      4.0000      8.0000      0.5000   0.0000
+    KBRD near_flat_removed Relative shortfall + KG-other-dialogue              100    0.0000         3.0000      1.0000      4.0000      0.5200   0.0000
+    KBRD near_flat_removed         Cat-FairCo + KG-other-dialogue              100    0.0000         6.0000      4.0000      8.0000      0.6400   0.0000
+
+POSSIBLE_UNTAGGED_MENTIONS
+ backbone             turns      r                                 system  slots_with_possible_untagged_mention
+    KGSF               all 0.9700                               Backbone                                0.0005
+    KGSF               all 0.9700                     Relative shortfall                                0.0004
+    KGSF               all 0.9700                Relative shortfall + KG                                0.0004
+    KGSF               all 0.9700                             Cat-FairCo                                0.0005
+    KGSF               all 0.9700                        Cat-FairCo + KG                                0.0005
+    KGSF               all 0.9700 Relative shortfall + KG-other-dialogue                                0.0004
+    KGSF               all 0.9700         Cat-FairCo + KG-other-dialogue                                0.0005
+    KBRD               all 0.9700                               Backbone                                0.0004
+    KBRD               all 0.9700                     Relative shortfall                                0.0004
+    KBRD               all 0.9700                Relative shortfall + KG                                0.0004
+    KBRD               all 0.9700                             Cat-FairCo                                0.0004
+    KBRD               all 0.9700                        Cat-FairCo + KG                                0.0004
+    KBRD               all 0.9700 Relative shortfall + KG-other-dialogue                                0.0004
+    KBRD               all 0.9700         Cat-FairCo + KG-other-dialogue                                0.0004
+    KBRD near_flat_removed 0.9700                               Backbone                                0.0005
+    KBRD near_flat_removed 0.9700                     Relative shortfall                                0.0005
+    KBRD near_flat_removed 0.9700                Relative shortfall + KG                                0.0005
+    KBRD near_flat_removed 0.9700                             Cat-FairCo                                0.0005
+    KBRD near_flat_removed 0.9700                        Cat-FairCo + KG                                0.0005
+    KBRD near_flat_removed 0.9700 Relative shortfall + KG-other-dialogue                                0.0005
+    KBRD near_flat_removed 0.9700         Cat-FairCo + KG-other-dialogue                                0.0005
+runtime 148 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_23_repeated_movies

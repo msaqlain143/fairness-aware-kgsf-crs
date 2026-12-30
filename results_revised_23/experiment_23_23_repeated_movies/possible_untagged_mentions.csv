@@ -1,0 +1,22 @@
+backbone,turns,r,system,slots_with_possible_untagged_mention
+KGSF,all,0.97,Backbone,0.0005016722408026755
+KGSF,all,0.97,Relative shortfall,0.0004459308807134894
+KGSF,all,0.97,Relative shortfall + KG,0.00039018952062430326
+KGSF,all,0.97,Cat-FairCo,0.0005016722408026755
+KGSF,all,0.97,Cat-FairCo + KG,0.0005016722408026755
+KGSF,all,0.97,Relative shortfall + KG-other-dialogue,0.0004459308807134894
+KGSF,all,0.97,Cat-FairCo + KG-other-dialogue,0.00047658862876254177
+KBRD,all,0.97,Backbone,0.00039018952062430326
+KBRD,all,0.97,Relative shortfall,0.00039018952062430326
+KBRD,all,0.97,Relative shortfall + KG,0.00039018952062430326
+KBRD,all,0.97,Cat-FairCo,0.00039018952062430326
+KBRD,all,0.97,Cat-FairCo + KG,0.00039018952062430326
+KBRD,all,0.97,Relative shortfall + KG-other-dialogue,0.00039018952062430326
+KBRD,all,0.97,Cat-FairCo + KG-other-dialogue,0.00039018952062430326
+KBRD,near_flat_removed,0.97,Backbone,0.00045841519318926
+KBRD,near_flat_removed,0.97,Relative shortfall,0.00045841519318926
+KBRD,near_flat_removed,0.97,Relative shortfall + KG,0.00045841519318926
+KBRD,near_flat_removed,0.97,Cat-FairCo,0.00045841519318926
+KBRD,near_flat_removed,0.97,Cat-FairCo + KG,0.00045841519318926
+KBRD,near_flat_removed,0.97,Relative shortfall + KG-other-dialogue,0.00045841519318926005
+KBRD,near_flat_removed,0.97,Cat-FairCo + KG-other-dialogue,0.00045841519318926005

@@ -1,0 +1,4 @@
+backbone,turns,turns_with_recommendation_left,human_recommendations,removed,top10_slots_removed,top10_slots
+KGSF,1794,1672,2360,213,2295,17940
+KBRD,1794,1672,2360,213,2014,17940
+KBRD without near-flat turns,1527,1405,1967,213,2014,15270

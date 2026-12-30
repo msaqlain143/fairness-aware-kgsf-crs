@@ -1,0 +1,9 @@
+analysis,backbone,controller,reading,recall_condition_met_in_both
+all,KGSF,Relative shortfall,Not shown to survive the removal of repeated movies,False
+all,KGSF,Cat-FairCo,Not shown to survive the removal of repeated movies,False
+all,KBRD,Relative shortfall,Not shown to survive the removal of repeated movies,False
+all,KBRD,Cat-FairCo,Not shown to survive the removal of repeated movies,True
+near_flat_removed,KGSF,Relative shortfall,The gain does not depend on repeated movies,False
+near_flat_removed,KGSF,Cat-FairCo,Not shown to survive the removal of repeated movies,False
+near_flat_removed,KBRD,Relative shortfall,Not shown to survive the removal of repeated movies,False
+near_flat_removed,KBRD,Cat-FairCo,The gain does not depend on repeated movies,False

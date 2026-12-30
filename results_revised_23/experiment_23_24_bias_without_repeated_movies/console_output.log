@@ -1,0 +1,86 @@
+definition of mentioned movies {'path': 'docs/AMENDMENT_5_REPEATED_MOVIES.md', 'commit': 'b742e64593a5cef56b3cb5f8e1a0179c52e2e54c', 'sha256': '435339f0a6cc3eba757899f7c0030acc13c38f21b05b5a24810eecfe7f022637'} 
+DESCRIPTIVE, POST HOC: no reranking
+KGSF: 1794 frozen pools rebuilt, no mentioned movie left after removal
+KBRD: 1794 frozen pools rebuilt, no mentioned movie left after removal
+before removal: all five tables equal 23.13a
+
+REMOVAL_COUNTS
+                     backbone  turns  turns_with_recommendation_left  human_recommendations  removed  top10_slots_removed  top10_slots
+                        KGSF   1794                            1672                   2360      213                 2295        17940
+                        KBRD   1794                            1672                   2360      213                 2014        17940
+KBRD without near-flat turns   1527                            1405                   1967      213                 2014        15270
+
+READINGS
+                 analysis                     backbone  conversations  turns level  model  human  difference     lo     hi reading
+ before removal (23.13a)                         KGSF            707   1794 {>=6} 0.8725 0.7185      0.1541 0.1250 0.1840 amplify
+           after removal                         KGSF            703   1672 {>=6} 0.8680 0.7204      0.1476 0.1136 0.1855 amplify
+after removal, all turns                         KGSF            707   1794 {>=6} 0.8720 0.7204      0.1516 0.1200 0.1888 amplify
+ before removal (23.13a)                         KBRD            707   1794 {>=6} 0.9153 0.7185      0.1969 0.1622 0.2294 amplify
+           after removal                         KBRD            703   1672 {>=6} 0.9140 0.7204      0.1937 0.1574 0.2297 amplify
+after removal, all turns                         KBRD            707   1794 {>=6} 0.9175 0.7204      0.1971 0.1629 0.2312 amplify
+ before removal (23.13a) KBRD without near-flat turns            681   1527 {>=6} 0.9137 0.7082      0.2055 0.1642 0.2433 amplify
+           after removal KBRD without near-flat turns            669   1405 {>=6} 0.9122 0.7099      0.2022 0.1610 0.2441 amplify
+after removal, all turns KBRD without near-flat turns            681   1527 {>=6} 0.9159 0.7099      0.2060 0.1654 0.2415 amplify
+
+LEVEL {>=6}, MODEL MINUS HUMAN
+                 analysis                     backbone                                            source                                      quantity  model  human  difference     lo     hi
+           after removal                         KGSF                                              KGSF                    share of level, all movies 0.9312 0.7392      0.1921 0.1700 0.2140
+           after removal                         KGSF                                              KGSF               share of level, labelled movies 0.9327 0.7531      0.1797 0.1575 0.2012
+           after removal                         KGSF                                              KGSF share of level within genre, mean over genres 0.8680 0.7204      0.1476 0.1136 0.1855
+           after removal                         KGSF                         KGSF, no position weights                    share of level, all movies 0.9282 0.7392      0.1890 0.1671 0.2110
+           after removal                         KGSF                         KGSF, no position weights               share of level, labelled movies 0.9305 0.7531      0.1775 0.1555 0.1989
+           after removal                         KGSF                         KGSF, no position weights share of level within genre, mean over genres 0.8695 0.7204      0.1491 0.1153 0.1841
+after removal, all turns                         KGSF                                              KGSF                    share of level, all movies 0.9311 0.7392      0.1919 0.1706 0.2132
+after removal, all turns                         KGSF                                              KGSF               share of level, labelled movies 0.9330 0.7531      0.1799 0.1589 0.2017
+after removal, all turns                         KGSF                                              KGSF share of level within genre, mean over genres 0.8720 0.7204      0.1516 0.1200 0.1888
+after removal, all turns                         KGSF                         KGSF, no position weights                    share of level, all movies 0.9281 0.7392      0.1890 0.1678 0.2103
+after removal, all turns                         KGSF                         KGSF, no position weights               share of level, labelled movies 0.9308 0.7531      0.1778 0.1570 0.1993
+after removal, all turns                         KGSF                         KGSF, no position weights share of level within genre, mean over genres 0.8734 0.7204      0.1530 0.1223 0.1882
+           after removal                         KBRD                                              KBRD                    share of level, all movies 0.9264 0.7392      0.1872 0.1638 0.2106
+           after removal                         KBRD                                              KBRD               share of level, labelled movies 0.9591 0.7531      0.2061 0.1831 0.2285
+           after removal                         KBRD                                              KBRD share of level within genre, mean over genres 0.9140 0.7204      0.1937 0.1574 0.2297
+           after removal                         KBRD                         KBRD, no position weights                    share of level, all movies 0.9237 0.7392      0.1845 0.1611 0.2080
+           after removal                         KBRD                         KBRD, no position weights               share of level, labelled movies 0.9569 0.7531      0.2038 0.1810 0.2263
+           after removal                         KBRD                         KBRD, no position weights share of level within genre, mean over genres 0.9126 0.7204      0.1922 0.1577 0.2269
+after removal, all turns                         KBRD                                              KBRD                    share of level, all movies 0.9300 0.7392      0.1909 0.1690 0.2152
+after removal, all turns                         KBRD                                              KBRD               share of level, labelled movies 0.9605 0.7531      0.2075 0.1857 0.2300
+after removal, all turns                         KBRD                                              KBRD share of level within genre, mean over genres 0.9175 0.7204      0.1971 0.1629 0.2312
+after removal, all turns                         KBRD                         KBRD, no position weights                    share of level, all movies 0.9273 0.7392      0.1881 0.1661 0.2118
+after removal, all turns                         KBRD                         KBRD, no position weights               share of level, labelled movies 0.9582 0.7531      0.2051 0.1830 0.2278
+after removal, all turns                         KBRD                         KBRD, no position weights share of level within genre, mean over genres 0.9149 0.7204      0.1945 0.1615 0.2281
+           after removal KBRD without near-flat turns                      KBRD without near-flat turns                    share of level, all movies 0.9524 0.7241      0.2284 0.2033 0.2535
+           after removal KBRD without near-flat turns                      KBRD without near-flat turns               share of level, labelled movies 0.9554 0.7376      0.2179 0.1927 0.2436
+           after removal KBRD without near-flat turns                      KBRD without near-flat turns share of level within genre, mean over genres 0.9122 0.7099      0.2022 0.1610 0.2441
+           after removal KBRD without near-flat turns KBRD without near-flat turns, no position weights                    share of level, all movies 0.9483 0.7241      0.2242 0.1992 0.2493
+           after removal KBRD without near-flat turns KBRD without near-flat turns, no position weights               share of level, labelled movies 0.9519 0.7376      0.2143 0.1890 0.2400
+           after removal KBRD without near-flat turns KBRD without near-flat turns, no position weights share of level within genre, mean over genres 0.9100 0.7099      0.2001 0.1610 0.2402
+after removal, all turns KBRD without near-flat turns                      KBRD without near-flat turns                    share of level, all movies 0.9546 0.7241      0.2305 0.2055 0.2543
+after removal, all turns KBRD without near-flat turns                      KBRD without near-flat turns               share of level, labelled movies 0.9573 0.7376      0.2197 0.1931 0.2445
+after removal, all turns KBRD without near-flat turns                      KBRD without near-flat turns share of level within genre, mean over genres 0.9159 0.7099      0.2060 0.1654 0.2415
+after removal, all turns KBRD without near-flat turns KBRD without near-flat turns, no position weights                    share of level, all movies 0.9505 0.7241      0.2264 0.2010 0.2505
+after removal, all turns KBRD without near-flat turns KBRD without near-flat turns, no position weights               share of level, labelled movies 0.9537 0.7376      0.2162 0.1896 0.2408
+after removal, all turns KBRD without near-flat turns KBRD without near-flat turns, no position weights share of level within genre, mean over genres 0.9127 0.7099      0.2027 0.1643 0.2383
+
+SUMMARY
+                 analysis                     backbone                       source     F  F_lo  F_hi  covered  theta_L1  theta_L2  theta_L3
+ before removal (23.13a)                         KGSF                         KGSF 3.125 3.008 3.254       18     0.051     0.636     4.604
+ before removal (23.13a)                         KGSF                        Human 1.767 1.623 2.060       18     0.272     0.657     3.825
+           after removal                         KGSF                         KGSF 3.044 2.924 3.321       18     0.064     0.611     4.576
+           after removal                         KGSF                        Human 1.781 1.629 2.065       18     0.274     0.647     3.844
+after removal, all turns                         KGSF                         KGSF 3.063 2.944 3.386       18     0.062     0.596     4.637
+after removal, all turns                         KGSF                        Human 1.781 1.635 2.063       18     0.274     0.647     3.844
+ before removal (23.13a)                         KBRD                         KBRD 3.421 3.224 3.681       18     0.059     0.405     4.973
+ before removal (23.13a)                         KBRD                        Human 1.767 1.623 2.060       18     0.272     0.657     3.825
+           after removal                         KBRD                         KBRD 3.328 3.160 3.687       18     0.084     0.344     4.931
+           after removal                         KBRD                        Human 1.781 1.629 2.065       18     0.274     0.647     3.844
+after removal, all turns                         KBRD                         KBRD 3.355 3.198 3.713       18     0.084     0.324     4.967
+after removal, all turns                         KBRD                        Human 1.781 1.635 2.063       18     0.274     0.647     3.844
+ before removal (23.13a) KBRD without near-flat turns KBRD without near-flat turns 3.406 3.199 3.683       18     0.059     0.410     4.965
+ before removal (23.13a) KBRD without near-flat turns                        Human 1.724 1.561 2.074       18     0.300     0.625     3.766
+           after removal KBRD without near-flat turns KBRD without near-flat turns 3.311 3.147 3.705       18     0.085     0.350     4.922
+           after removal KBRD without near-flat turns                        Human 1.742 1.572 2.082       18     0.303     0.616     3.788
+after removal, all turns KBRD without near-flat turns KBRD without near-flat turns 3.340 3.178 3.702       18     0.084     0.329     4.958
+after removal, all turns KBRD without near-flat turns                        Human 1.742 1.580 2.080       18     0.303     0.616     3.788
+
+AMPLIFICATION HOLDS: {'KGSF': True, 'KBRD': True}
+runtime 29 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_24_bias_without_repeated_movies

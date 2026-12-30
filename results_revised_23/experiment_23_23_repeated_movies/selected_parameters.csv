@@ -1,0 +1,19 @@
+backbone,turns,system,folds_and_seeds,fallback,lambda_median,lambda_min,lambda_max,omega_mean,at_edge
+KGSF,all,Relative shortfall,5,0.0,0.5,0.3,0.5,1.0,0.0
+KGSF,all,Relative shortfall + KG,5,0.0,4.0,2.0,4.0,0.0,0.0
+KGSF,all,Cat-FairCo,5,0.0,1.0,1.0,1.0,1.0,0.0
+KGSF,all,Cat-FairCo + KG,5,0.0,6.0,2.0,8.0,0.15,0.0
+KGSF,all,Relative shortfall + KG-other-dialogue,100,0.0,2.0,0.5,4.0,0.325,0.0
+KGSF,all,Cat-FairCo + KG-other-dialogue,100,0.0,4.0,2.0,8.0,0.2775,0.0
+KBRD,all,Relative shortfall,5,0.0,0.5,0.5,1.0,1.0,0.0
+KBRD,all,Relative shortfall + KG,5,0.0,2.0,0.5,3.0,0.45,0.0
+KBRD,all,Cat-FairCo,5,0.0,2.0,2.0,4.0,1.0,0.0
+KBRD,all,Cat-FairCo + KG,5,0.0,4.0,3.0,4.0,0.45,0.0
+KBRD,all,Relative shortfall + KG-other-dialogue,100,0.0,1.0,1.0,3.0,0.585,0.0
+KBRD,all,Cat-FairCo + KG-other-dialogue,100,0.0,4.0,2.0,8.0,0.585,0.0
+KBRD,near_flat_removed,Relative shortfall,5,0.0,1.0,1.0,1.0,1.0,0.0
+KBRD,near_flat_removed,Relative shortfall + KG,5,0.0,3.0,2.0,4.0,0.35,0.0
+KBRD,near_flat_removed,Cat-FairCo,5,0.0,4.0,3.0,4.0,1.0,0.0
+KBRD,near_flat_removed,Cat-FairCo + KG,5,0.0,8.0,4.0,8.0,0.5,0.0
+KBRD,near_flat_removed,Relative shortfall + KG-other-dialogue,100,0.0,3.0,1.0,4.0,0.52,0.0
+KBRD,near_flat_removed,Cat-FairCo + KG-other-dialogue,100,0.0,6.0,4.0,8.0,0.64,0.0
