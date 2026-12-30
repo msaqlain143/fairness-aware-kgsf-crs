@@ -293,3 +293,6 @@ results_corrected/
 
 # Local README/config backups (never commit)
 _backups/
+
+# Reddit-v2 (unclear licence, user posts): local only, never commit
+external_validation/reddit_v2/
