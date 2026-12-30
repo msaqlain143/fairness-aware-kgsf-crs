@@ -1,0 +1,55 @@
+{
+ "rules": {
+  "commit": "0baa32c97db33519b402718af68c190ceda585a7",
+  "sha256": "0f40bf6bd9fc0e86b5cf651e3d564ae398211b12267017d11a2d66243fda8ef6"
+ },
+ "script_sha256": "6d8a6ac249e909c03509a2dd2cc75e259c25aaa2bf24d9ba1ec19b87ece3ea66",
+ "run_date": "2026-12-30",
+ "download_date": "2026-12-30",
+ "sources": {
+  "A_processed_datasets.zip": {
+   "link": "https://drive.google.com/file/d/11tOfUMlVOylkkcnwPqGM_0IuiIeHjLle",
+   "from": "https://github.com/yaochenzhu/Rank-GRPO",
+   "sha256": "71f5548dfca2244c5235aa17118523357113ec24e03d7d02d2762cc07d696829"
+  },
+  "C_data.zip": {
+   "link": "https://drive.google.com/file/d/1PLxHu-claqgI_yPm1zQHG97mHob7xmUz",
+   "from": "https://github.com/yaochenzhu/CRAG",
+   "sha256": "e88ac90dc7c676e0ce1bf6ae0547f78bec76de2be84fdeb889558863d68b1356",
+   "used_in_counts": false
+  }
+ },
+ "licence": "unclear: no licence in either repository; the Hugging Face Apache-2.0 tag is not relied on; original authors state research use only",
+ "catalogue": {
+  "movies": 6980,
+  "without_year": 0,
+  "outside_redial": 4189,
+  "per_level": {
+   "{0-1}": 207,
+   "{2-5}": 581,
+   "{>=6}": 6192
+  },
+  "movielens_step": {
+   "A": 5971,
+   "B1": 196,
+   "B2": 41,
+   "none": 713,
+   "ambiguous": 39,
+   "dropped_duplicate": 20
+  },
+  "threads_shared": {
+   "train and validation": 91,
+   "train and test": 41,
+   "validation and test": 51
+  },
+  "genre_words_without_name": [
+   "Romantic_comedy_film",
+   "Superhero"
+  ]
+ },
+ "training_performed": false,
+ "recommendation_lists": false,
+ "fairness_results": false,
+ "redial_test_split_accessed": false,
+ "test_popularity_shares": "not computed for output"
+}
