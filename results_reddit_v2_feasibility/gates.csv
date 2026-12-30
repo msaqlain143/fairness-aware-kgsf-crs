@@ -1,0 +1,6 @@
+gate,value,result
+1 independent threads (proxy),"validation 1176, test 1442",PASS
+"2a genre, recommendations >= 80 %","train 91.9%, validation 94.6%, test 92.1%",PASS
+"2b genre, each level >= 60 %",train 80.2%/81.5%/91.9%; validation 83.0%/87.4%/94.7%; test lowest level 69.3%,PASS
+3 dialogue entity >= 80 %,"train 47.2%, validation 52.3%, test 45.0%",FAIL
+4 genres with >= 5 movies in two levels,17,PASS

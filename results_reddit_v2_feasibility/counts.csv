@@ -1,0 +1,4 @@
+split,samples,threads_proxy,independent_threads_proxy,threads_shared_with_other_splits,samples_in_independent_threads,unique_movies_recommended,human_recommendations,recommendations_outside_catalogue,already_mentioned_in_dialogue,listed_twice_in_one_answer,recommendations_without_year,samples_without_dialogue_movie
+train,383013,48613,48481,132,381593,6980,925448,0,2292,196,0,126805
+validation,9421,1318,1176,142,8698,4498,21214,48,39,3,0,2977
+test,10972,1534,1442,92,10762,7384,25135,509,160,4,1,4002
