@@ -1,0 +1,66 @@
+amendment {'path': 'docs/AMENDMENT_3_RANK_MATCHED_PLACEBO.md', 'commit': '1a5a15b80aad4b633861aaec7760ca8f26edfcb3', 'sha256': '55f6e97b77ede15d1bacc2b1832bade067d20882d677e05c32d213faa245aa03'} 
+EXPLORATORY development run, designed after seeing 23.13; margin: 0.06
+KGSF: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 4160, grid 122 s, analysis 37 s
+KGSF checks against saved files: {'23.13 table rows': 20, '23.13b correlation': 'equal', '23.13 change rates': 'equal'}
+KBRD: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 8320, grid 205 s, analysis 208 s
+KBRD checks against saved files: {'23.13 table rows': 40, '23.13b correlation': 'equal', '23.13 change rates': 'equal'}
+
+PRIMARY_CONTRASTS
+ analysis      r backbone         controller                        reading  informative  interval_includes_0  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_raw  p_holm  display_change  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi  recall_condition_met label_Recall
+     all 0.9700     KGSF Relative shortfall Not explained by backbone rank         True                False  2.2926  2.5959         18 -0.3034    -0.3634    -0.2346 0.0010  0.0040          0.1059       0.0030         -0.0008          0.0067                  True   Unresolved
+     all 0.9700     KBRD Relative shortfall Not explained by backbone rank         True                False  1.5538  2.0019         18 -0.4481    -0.5283    -0.3804 0.0020  0.0040          0.2000       0.0004         -0.0045          0.0051                 False   Unresolved
+     all 0.9700     KGSF         Cat-FairCo Not explained by backbone rank        False                False  2.4163  2.6019         18 -0.1856    -0.2438    -0.0932 0.0030  0.0040          0.0940       0.0011         -0.0021          0.0045                  True   Unresolved
+     all 0.9700     KBRD         Cat-FairCo Not explained by backbone rank         True                False  1.7020  1.9803         18 -0.2784    -0.3483    -0.2196 0.0010  0.0040          0.1750      -0.0000         -0.0036          0.0036                 False   Unresolved
+
+SECONDARY_CONTRASTS
+          analysis      r backbone         controller                        reading  informative  interval_includes_0  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_raw  p_holm  display_change  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi  recall_condition_met label_Recall
+              all 0.9900     KGSF Relative shortfall Not explained by backbone rank         True                False  2.5426  2.9236         18 -0.3810    -0.4630    -0.3101 0.0030  0.0060          0.1186       0.0041          0.0000          0.0082                  True       Better
+              all 0.9900     KBRD Relative shortfall Not explained by backbone rank         True                False  1.8425  2.8829         18 -1.0404    -1.1999    -0.9218 0.0010  0.0040          0.1720       0.0002         -0.0048          0.0053                 False   Unresolved
+              all 0.9900     KGSF         Cat-FairCo Not explained by backbone rank         True                False  2.5255  2.8909         18 -0.3654    -0.4465    -0.2859 0.0040  0.0060          0.1125       0.0025         -0.0010          0.0066                  True   Unresolved
+              all 0.9900     KBRD         Cat-FairCo Not explained by backbone rank         True                False  2.3560  2.8943         18 -0.5383    -0.6319    -0.4500 0.0010  0.0040          0.1059       0.0018         -0.0014          0.0051                  True   Unresolved
+              all 0.9800     KGSF Relative shortfall Not explained by backbone rank         True                False  2.2780  2.7581         18 -0.4801    -0.5578    -0.3993 0.0010  0.0040          0.1391       0.0018         -0.0025          0.0061                  True   Unresolved
+              all 0.9800     KBRD Relative shortfall Not explained by backbone rank         True                False  1.7117  2.2638         18 -0.5521    -0.6316    -0.4503 0.0010  0.0040          0.1852       0.0016         -0.0036          0.0070                 False   Unresolved
+              all 0.9800     KGSF         Cat-FairCo Not explained by backbone rank         True                False  2.5103  2.7546         18 -0.2443    -0.3278    -0.1748 0.0030  0.0040          0.1047       0.0033         -0.0001          0.0070                  True   Unresolved
+              all 0.9800     KBRD         Cat-FairCo Not explained by backbone rank         True                False  1.9980  2.2020         18 -0.2040    -0.2624    -0.1496 0.0010  0.0040          0.1018      -0.0015         -0.0041          0.0011                 False   Unresolved
+              all 0.9500     KGSF Relative shortfall Not explained by backbone rank         True                False  1.9636  2.3307         18 -0.3671    -0.4633    -0.2742 0.0010  0.0040          0.2232       0.0054          0.0001          0.0109                  True       Better
+              all 0.9500     KBRD Relative shortfall Not explained by backbone rank         True                False  1.2688  1.6959         18 -0.4271    -0.5033    -0.3594 0.0010  0.0040          0.2276      -0.0018         -0.0069          0.0033                 False   Unresolved
+              all 0.9500     KGSF         Cat-FairCo Not explained by backbone rank         True                False  2.1002  2.3942         18 -0.2940    -0.3836    -0.1671 0.0060  0.0060          0.1784       0.0061          0.0015          0.0110                  True       Better
+              all 0.9500     KBRD         Cat-FairCo Not explained by backbone rank         True                False  1.3461  1.7272         18 -0.3811    -0.4506    -0.3158 0.0010  0.0040          0.2156       0.0026         -0.0018          0.0071                  True   Unresolved
+near_flat_removed 0.9900     KGSF Relative shortfall Not explained by backbone rank         True                False  2.5426  2.9236         18 -0.3810    -0.4630    -0.3101 0.0030  0.0060          0.1186       0.0041          0.0000          0.0082                  True       Better
+near_flat_removed 0.9900     KBRD Relative shortfall Not explained by backbone rank         True                False  2.2804  2.8848         18 -0.6044    -0.7124    -0.4850 0.0010  0.0040          0.1460       0.0018         -0.0037          0.0073                 False   Unresolved
+near_flat_removed 0.9900     KGSF         Cat-FairCo Not explained by backbone rank         True                False  2.5255  2.8909         18 -0.3654    -0.4465    -0.2859 0.0040  0.0060          0.1125       0.0025         -0.0010          0.0066                  True   Unresolved
+near_flat_removed 0.9900     KBRD         Cat-FairCo Not explained by backbone rank         True                False  2.5496  2.8451         18 -0.2955    -0.3861    -0.2027 0.0020  0.0060          0.1035       0.0020         -0.0019          0.0060                  True   Unresolved
+near_flat_removed 0.9800     KGSF Relative shortfall Not explained by backbone rank         True                False  2.2780  2.7581         18 -0.4801    -0.5578    -0.3993 0.0010  0.0040          0.1391       0.0018         -0.0025          0.0061                  True   Unresolved
+near_flat_removed 0.9800     KBRD Relative shortfall Not explained by backbone rank         True                False  2.0849  2.6591         18 -0.5742    -0.6821    -0.4983 0.0010  0.0040          0.1811       0.0021         -0.0035          0.0079                 False   Unresolved
+near_flat_removed 0.9800     KGSF         Cat-FairCo Not explained by backbone rank         True                False  2.5103  2.7546         18 -0.2443    -0.3278    -0.1748 0.0030  0.0040          0.1047       0.0033         -0.0001          0.0070                  True   Unresolved
+near_flat_removed 0.9800     KBRD         Cat-FairCo Not explained by backbone rank         True                False  2.4032  2.6355         18 -0.2323    -0.2997    -0.1741 0.0010  0.0040          0.1029       0.0015         -0.0023          0.0054                  True   Unresolved
+near_flat_removed 0.9700     KGSF Relative shortfall Not explained by backbone rank         True                False  2.2926  2.5959         18 -0.3034    -0.3634    -0.2346 0.0010  0.0040          0.1059       0.0030         -0.0008          0.0067                  True   Unresolved
+near_flat_removed 0.9700     KBRD Relative shortfall Not explained by backbone rank         True                False  1.7650  2.4456         18 -0.6806    -0.7695    -0.6037 0.0010  0.0040          0.1913      -0.0020         -0.0077          0.0036                 False   Unresolved
+near_flat_removed 0.9700     KGSF         Cat-FairCo Not explained by backbone rank        False                False  2.4163  2.6019         18 -0.1856    -0.2438    -0.0932 0.0030  0.0040          0.0940       0.0011         -0.0021          0.0045                  True   Unresolved
+near_flat_removed 0.9700     KBRD         Cat-FairCo Not explained by backbone rank         True                False  2.0413  2.3809         18 -0.3396    -0.4142    -0.2784 0.0010  0.0040          0.1301      -0.0002         -0.0044          0.0047                 False   Unresolved
+near_flat_removed 0.9500     KGSF Relative shortfall Not explained by backbone rank         True                False  1.9636  2.3307         18 -0.3671    -0.4633    -0.2742 0.0010  0.0040          0.2232       0.0054          0.0001          0.0109                  True       Better
+near_flat_removed 0.9500     KBRD Relative shortfall Not explained by backbone rank         True                False  1.5866  2.0810         18 -0.4944    -0.5814    -0.4247 0.0010  0.0040          0.2084      -0.0011         -0.0067          0.0046                 False   Unresolved
+near_flat_removed 0.9500     KGSF         Cat-FairCo Not explained by backbone rank         True                False  2.1002  2.3942         18 -0.2940    -0.3836    -0.1671 0.0060  0.0060          0.1784       0.0061          0.0015          0.0110                  True       Better
+near_flat_removed 0.9500     KBRD         Cat-FairCo Not explained by backbone rank         True                False  1.6073  2.0867         18 -0.4794    -0.5496    -0.4186 0.0010  0.0040          0.1894       0.0028         -0.0026          0.0086                  True   Unresolved
+
+PLACEBO_CHANGE_RATES
+ backbone             turns             placebo  candidates_changed_L1  candidates_changed_L2  candidates_changed_L3  candidates_changed_all  turns_changed
+    KGSF               all KG-shuffled (23.13)                 0.3348                 0.4105                 0.3417                  0.3595         0.8113
+    KGSF               all     KG-rank-matched                 0.3128                 0.3986                 0.3349                  0.3504         0.8109
+    KBRD               all KG-shuffled (23.13)                 0.2324                 0.3495                 0.3737                  0.3518         0.8094
+    KBRD               all     KG-rank-matched                 0.2223                 0.3385                 0.3662                  0.3429         0.8092
+    KBRD near_flat_removed KG-shuffled (23.13)                 0.3056                 0.4106                 0.4224                  0.4082         0.9489
+    KBRD near_flat_removed     KG-rank-matched                 0.2923                 0.3977                 0.4139                  0.3979         0.9487
+
+KAPPA_RANK_CORRELATION
+ backbone             turns               kappa  turns_used  turns_used_within  spearman_total  within_level_and_bin  within_sd_over_seeds
+    KGSF               all                  KG        1417               1417          0.1065                0.0291                   NaN
+    KGSF               all KG-shuffled (23.13)        1417               1417          0.0010               -0.0002                0.0012
+    KGSF               all     KG-rank-matched        1417               1417          0.0934                0.0003                0.0012
+    KBRD               all                  KG        1419               1419          0.1176                0.0323                   NaN
+    KBRD               all KG-shuffled (23.13)        1419               1419          0.0071               -0.0004                0.0015
+    KBRD               all     KG-rank-matched        1419               1419          0.1033                0.0001                0.0011
+    KBRD near_flat_removed                  KG        1416               1416          0.1179                0.0324                   NaN
+    KBRD near_flat_removed KG-shuffled (23.13)        1416               1416          0.0072               -0.0004                0.0015
+    KBRD near_flat_removed     KG-rank-matched        1416               1416          0.1035                0.0001                0.0011
+runtime 587 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_17_rank_matched_placebo

@@ -1,0 +1,79 @@
+{
+  "experiment": "23.19_redraw_fig_tradeoff",
+  "created_utc": "2026-12-30T03:18:22.084413+00:00",
+  "python": "3.10.11",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "git": {
+    "commit": "1a5a15b80aad4b633861aaec7760ca8f26edfcb3",
+    "branch": "dev/kg-rag-calibration",
+    "status_porcelain": "?? 23_17_rank_matched_placebo.py\n?? 23_18_kg_arms_vs_baselines.py\n?? 23_19_redraw_fig_tradeoff.py\n?? EXPERIMENT_PROMPT.md\n?? results_revised_23/experiment_23_18_kg_arms_vs_baselines/\n?? results_revised_23/experiment_23_19_fig_tradeoff/\n?? revised_faircrs/rankmatched_2317.py\n?? tests/test_2317_rank_matched.py"
+  },
+  "script": "23_19_redraw_fig_tradeoff.py",
+  "script_sha256": "5d29a2a6615ea4d421a2f51891420801977890596bc0962573d4a40c6534827e",
+  "library_sha256": {
+    "__init__.py": "c745de4412b6ea0638889534544fde6f3f0f993a32b89050f1b7fb2c59e0f8fa",
+    "ablation_2310.py": "9a7772f659e3a855f8f548545373f3f67bf22acab885069242749e1bcdef9506",
+    "bootstrap.py": "a1c802a7ab8a9886d5a42fe2f4344510656e7c31717fd68ca16433e52aa1d2f4",
+    "data.py": "e4f8fd81a7f0e7351cb83fdcf9eb62d93e8040ed7324ea3e76d4f29d27ec73cf",
+    "diagnostics.py": "593c2c9311ddb824ef0e4cab30f7ef06c9c65df55c53c18dabb53729efb03333",
+    "diagnostics_2306.py": "53eee4ce9bad57055ac08d243ecffe8f23fcc8eb7cf884a964c5fbfb3438f69b",
+    "experiment.py": "c06f41b613294f80666776343188c5580c538675adc75cb69399bb521ec4f1c2",
+    "genre_match_3b.py": "08e0ca4884c394a8ec333c2717156d756e3100602ebe27ac576b1db80df5b1ad",
+    "groups.py": "f61b5c4670e7068c2ed4fc37af1efee417f5e2aef7d8e8012259694193fb653e",
+    "heldout_2308.py": "0ae5c86eed1ed3ff174d7860e35eb6fd66b2d0980a8e4abef2a805e4a80e0576",
+    "kbrd_2309.py": "359375e6e28950a37d6f96cadc91dc41441571ecd02cd4705fb7bd26d1a8404a",
+    "metrics.py": "5b102dfe277776c46f03afdddfead83e84ef82934eeba9d1b802d846d4663d99",
+    "movielens_2313.py": "a707b00519ce658d017a1faaef311ce955af8a221938b1e2446010ff62d86090",
+    "rankmatched_2317.py": "846f63ef414076d8c1bdbde47bdfcb02c5895ccdc85ee81d8132cc288079ddfa",
+    "rerank.py": "5df338478c98d612203833efb6e079121a684e6cf96a7b925fc32a802097fefa",
+    "targets_2310.py": "f682eadfc09b9c6552ae4f970f3386b9f94f84fdd3a62a891e41419a51be11d5",
+    "tradeoff_2311.py": "fec67161a243b458970252974f10d73420711522544f00ce179c430446b70cc1"
+  },
+  "read_only_inputs_sha256": {
+    "catalog_audit_corrected.pkl": "87473ddadeacbc6ae61cdde7c8232bbd5a50e815e6f77d3ce7b78ffd1eee3827",
+    "results_category_audit/experiment_21_22A/catalog_item_category_profiles.csv": "6703da1200b2addcd673806b909d78f37f1883bcb9ee0b00c020649aef7fa54b",
+    "results_corrected/experiment_22_35/relevance_validation/event_candidate_q_ei_R0_filtered.csv": "538a5bd4091ee0ba4ac32654c9ec8c30fb77cc3a58d581856015be8de1cbfbde",
+    "results_corrected/experiment_22_35/kgsf_validation/kgsf_validation_event_manifest.csv": "585e0a375fe0827867278831df9cbebd10a99c02e1d856bb762c4359e351dd18",
+    "results_corrected/experiment_22_35/validated_fairness_evaluation_run_20261121/event_level_system_comparisons.csv": "fade67487c76220dda2c8fd7fc6da9463dfa44c5fbb9712fced16a938174f08c"
+  },
+  "test_split_accessed": false,
+  "training_performed": false,
+  "retrieval_performed": false,
+  "amendment": {
+    "path": "docs/AMENDMENT_3_RANK_MATCHED_PLACEBO.md",
+    "commit": "1a5a15b80aad4b633861aaec7760ca8f26edfcb3",
+    "sha256": "55f6e97b77ede15d1bacc2b1832bade067d20882d677e05c32d213faa245aa03"
+  },
+  "source_sha256": {
+    "all_settings.csv": "8672944ed89993ceb2628f63509254acd46c06384fd9b802758ec1da4e4ab4b6",
+    "main_table.csv": "7c9eb34937650256c961a6104755cc0a6f523973b31844cccc1b385881ff3640"
+  },
+  "original_figure_sha256": "dbba5a92df02537a04cda8e72d89e97926acd5a1340cc09086f6c95b76b7cae1",
+  "changes": "linear F axis, shared by the panels; margin as a scale bar; no legend entry for reduced coverage because no setting has it",
+  "axes": {
+    "retention": [
+      0.93,
+      1.012
+    ],
+    "F": [
+      0.9,
+      3.6
+    ]
+  },
+  "counts": {
+    "settings": 939,
+    "settings_left_of_retention_range_not_shown": 439,
+    "settings_right_of_range_not_shown": 3,
+    "settings_in_retention_range_outside_F_axis": 0,
+    "selected_points": 84,
+    "selected_points_outside_axes": 0,
+    "settings_with_reduced_coverage": 0
+  },
+  "heldout_loaded": false,
+  "test_loaded": false,
+  "outputs": [
+    "fig_tradeoff.pdf",
+    "experiment_manifest.json"
+  ]
+}

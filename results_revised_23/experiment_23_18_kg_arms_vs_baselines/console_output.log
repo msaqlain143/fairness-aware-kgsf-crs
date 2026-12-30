@@ -1,0 +1,106 @@
+amendment {'path': 'docs/AMENDMENT_3_RANK_MATCHED_PLACEBO.md', 'commit': '1a5a15b80aad4b633861aaec7760ca8f26edfcb3', 'sha256': '55f6e97b77ede15d1bacc2b1832bade067d20882d677e05c32d213faa245aa03'} 
+EXPLORATORY, secondary, unadjusted; lists of 23.14; margin: 0.06
+rows without KG equal to the saved 23.14 contrasts: 72
+
+KG ARMS AGAINST BASELINES
+ backbone             turns      r                                contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi label_F  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi label_Recall  fallback_folds_x  fallback_folds_y
+    KGSF               all 0.9900     Relative shortfall + KG - xQuAD-Cat  2.5426  3.0126         18 -0.4700    -0.5617    -0.3910  Better       0.0047          0.0000          0.0098   Unresolved            0.0000            0.0000
+    KGSF               all 0.9900     Relative shortfall + KG - xQuAD-Pop  2.5426  3.0411         18 -0.4985    -0.5813    -0.4224  Better       0.0034         -0.0013          0.0082   Unresolved            0.0000            0.0000
+    KGSF               all 0.9900 Relative shortfall + KG - Global-FairCo  2.5426  3.0395         18 -0.4969    -0.5962    -0.4174  Better       0.0030         -0.0013          0.0076   Unresolved            0.0000            0.0000
+    KGSF               all 0.9900             Cat-FairCo + KG - xQuAD-Cat  2.5255  3.0126         18 -0.4872    -0.5770    -0.3957  Better       0.0030         -0.0017          0.0081   Unresolved            0.0000            0.0000
+    KGSF               all 0.9900             Cat-FairCo + KG - xQuAD-Pop  2.5255  3.0411         18 -0.5156    -0.5977    -0.4276  Better       0.0017         -0.0030          0.0064   Unresolved            0.0000            0.0000
+    KGSF               all 0.9900         Cat-FairCo + KG - Global-FairCo  2.5255  3.0395         18 -0.5140    -0.6093    -0.4246  Better       0.0013         -0.0030          0.0058   Unresolved            0.0000            0.0000
+    KGSF               all 0.9800     Relative shortfall + KG - xQuAD-Cat  2.2780  2.9373         18 -0.6593    -0.7486    -0.5526  Better      -0.0004         -0.0056          0.0050   Unresolved            0.0000            0.0000
+    KGSF               all 0.9800     Relative shortfall + KG - xQuAD-Pop  2.2780  2.9726         18 -0.6946    -0.7749    -0.5817  Better       0.0004         -0.0047          0.0058   Unresolved            0.0000            0.0000
+    KGSF               all 0.9800 Relative shortfall + KG - Global-FairCo  2.2780  2.9181         18 -0.6401    -0.7341    -0.5246  Better       0.0008         -0.0042          0.0060   Unresolved            0.0000            0.0000
+    KGSF               all 0.9800             Cat-FairCo + KG - xQuAD-Cat  2.5103  2.9373         18 -0.4270    -0.5299    -0.3371  Better       0.0017         -0.0030          0.0068   Unresolved            0.0000            0.0000
+    KGSF               all 0.9800             Cat-FairCo + KG - xQuAD-Pop  2.5103  2.9726         18 -0.4623    -0.5469    -0.3718  Better       0.0025         -0.0021          0.0075   Unresolved            0.0000            0.0000
+    KGSF               all 0.9800         Cat-FairCo + KG - Global-FairCo  2.5103  2.9181         18 -0.4078    -0.4894    -0.3339  Better       0.0030         -0.0009          0.0073   Unresolved            0.0000            0.0000
+    KGSF               all 0.9700     Relative shortfall + KG - xQuAD-Cat  2.2926  2.8115         18 -0.5189    -0.6001    -0.4035  Better       0.0008         -0.0043          0.0059   Unresolved            0.0000            0.0000
+    KGSF               all 0.9700     Relative shortfall + KG - xQuAD-Pop  2.2926  2.7969         18 -0.5043    -0.5982    -0.3755  Better       0.0008         -0.0042          0.0059   Unresolved            0.0000            0.0000
+    KGSF               all 0.9700 Relative shortfall + KG - Global-FairCo  2.2926  2.8550         18 -0.5624    -0.6542    -0.4472  Better       0.0008         -0.0038          0.0062   Unresolved            0.0000            0.0000
+    KGSF               all 0.9700             Cat-FairCo + KG - xQuAD-Cat  2.4163  2.8115         18 -0.3952    -0.4873    -0.2812  Better      -0.0004         -0.0051          0.0042   Unresolved            0.0000            0.0000
+    KGSF               all 0.9700             Cat-FairCo + KG - xQuAD-Pop  2.4163  2.7969         18 -0.3806    -0.4762    -0.2533  Better      -0.0004         -0.0051          0.0038   Unresolved            0.0000            0.0000
+    KGSF               all 0.9700         Cat-FairCo + KG - Global-FairCo  2.4163  2.8550         18 -0.4387    -0.5264    -0.3501  Better      -0.0004         -0.0047          0.0042   Unresolved            0.0000            0.0000
+    KGSF               all 0.9500     Relative shortfall + KG - xQuAD-Cat  1.9636  2.5765         18 -0.6129    -0.7130    -0.4918  Better       0.0055         -0.0017          0.0126   Unresolved            0.0000            0.0000
+    KGSF               all 0.9500     Relative shortfall + KG - xQuAD-Pop  1.9636  2.5823         18 -0.6187    -0.7164    -0.4948  Better       0.0025         -0.0034          0.0087   Unresolved            0.0000            0.0000
+    KGSF               all 0.9500 Relative shortfall + KG - Global-FairCo  1.9636  2.5600         18 -0.5964    -0.6952    -0.4790  Better       0.0038         -0.0025          0.0103   Unresolved            0.0000            0.0000
+    KGSF               all 0.9500             Cat-FairCo + KG - xQuAD-Cat  2.1002  2.5765         18 -0.4763    -0.5674    -0.3443  Better       0.0068          0.0004          0.0133       Better            0.0000            0.0000
+    KGSF               all 0.9500             Cat-FairCo + KG - xQuAD-Pop  2.1002  2.5823         18 -0.4821    -0.5716    -0.3413  Better       0.0038         -0.0017          0.0092   Unresolved            0.0000            0.0000
+    KGSF               all 0.9500         Cat-FairCo + KG - Global-FairCo  2.1002  2.5600         18 -0.4598    -0.5469    -0.3304  Better       0.0051         -0.0004          0.0107   Unresolved            0.0000            0.0000
+    KBRD               all 0.9900     Relative shortfall + KG - xQuAD-Cat  1.8425  3.1678         18 -1.3253    -1.4978    -1.1876  Better      -0.0004         -0.0069          0.0059   Unresolved            0.0000            0.0000
+    KBRD               all 0.9900     Relative shortfall + KG - xQuAD-Pop  1.8425  3.2302         18 -1.3877    -1.5624    -1.2394  Better      -0.0008         -0.0069          0.0050   Unresolved            0.0000            0.0000
+    KBRD               all 0.9900 Relative shortfall + KG - Global-FairCo  1.8425  3.3905         18 -1.5480    -1.7361    -1.3900  Better      -0.0013         -0.0076          0.0047   Unresolved            0.0000            0.0000
+    KBRD               all 0.9900             Cat-FairCo + KG - xQuAD-Cat  2.3560  3.1678         18 -0.8118    -0.9451    -0.6978  Better       0.0008         -0.0043          0.0063   Unresolved            0.0000            0.0000
+    KBRD               all 0.9900             Cat-FairCo + KG - xQuAD-Pop  2.3560  3.2302         18 -0.8742    -1.0155    -0.7431  Better       0.0004         -0.0038          0.0050   Unresolved            0.0000            0.0000
+    KBRD               all 0.9900         Cat-FairCo + KG - Global-FairCo  2.3560  3.3905         18 -1.0346    -1.1766    -0.8910  Better       0.0000         -0.0042          0.0043   Unresolved            0.0000            0.0000
+    KBRD               all 0.9800     Relative shortfall + KG - xQuAD-Cat  1.7117  3.1172         18 -1.4055    -1.5689    -1.2442  Better      -0.0008         -0.0076          0.0059   Unresolved            0.0000            0.0000
+    KBRD               all 0.9800     Relative shortfall + KG - xQuAD-Pop  1.7117  3.1455         18 -1.4338    -1.5980    -1.2742  Better      -0.0013         -0.0076          0.0049   Unresolved            0.0000            0.0000
+    KBRD               all 0.9800 Relative shortfall + KG - Global-FairCo  1.7117  2.9008         18 -1.1891    -1.3418    -1.0532  Better       0.0004         -0.0055          0.0064   Unresolved            0.0000            0.0000
+    KBRD               all 0.9800             Cat-FairCo + KG - xQuAD-Cat  1.9980  3.1172         18 -1.1192    -1.2680    -0.9953  Better      -0.0047         -0.0098          0.0000   Unresolved            0.0000            0.0000
+    KBRD               all 0.9800             Cat-FairCo + KG - xQuAD-Pop  1.9980  3.1455         18 -1.1475    -1.2947    -1.0114  Better      -0.0051         -0.0094         -0.0008        Worse            0.0000            0.0000
+    KBRD               all 0.9800         Cat-FairCo + KG - Global-FairCo  1.9980  2.9008         18 -0.9028    -1.0360    -0.7898  Better      -0.0034         -0.0071          0.0000   Unresolved            0.0000            0.0000
+    KBRD               all 0.9700     Relative shortfall + KG - xQuAD-Cat  1.5538  3.0697         18 -1.5159    -1.6898    -1.3565  Better      -0.0038         -0.0111          0.0034   Unresolved            0.0000            0.0000
+    KBRD               all 0.9700     Relative shortfall + KG - xQuAD-Pop  1.5538  3.0324         18 -1.4786    -1.6234    -1.3071  Better      -0.0021         -0.0089          0.0046   Unresolved            0.0000            0.0000
+    KBRD               all 0.9700 Relative shortfall + KG - Global-FairCo  1.5538  2.6052         18 -1.0515    -1.2070    -0.9226  Better      -0.0004         -0.0061          0.0056   Unresolved            0.0000            0.0000
+    KBRD               all 0.9700             Cat-FairCo + KG - xQuAD-Cat  1.7020  3.0697         18 -1.3677    -1.5361    -1.2251  Better      -0.0042         -0.0108          0.0017   Unresolved            0.0000            0.0000
+    KBRD               all 0.9700             Cat-FairCo + KG - xQuAD-Pop  1.7020  3.0324         18 -1.3304    -1.4733    -1.1884  Better      -0.0025         -0.0082          0.0026   Unresolved            0.0000            0.0000
+    KBRD               all 0.9700         Cat-FairCo + KG - Global-FairCo  1.7020  2.6052         18 -0.9032    -1.0370    -0.8090  Better      -0.0008         -0.0059          0.0039   Unresolved            0.0000            0.0000
+    KBRD               all 0.9500     Relative shortfall + KG - xQuAD-Cat  1.2688  3.0697         18 -1.8009    -1.9810    -1.6370  Better      -0.0089         -0.0169         -0.0008        Worse            0.0000            0.0000
+    KBRD               all 0.9500     Relative shortfall + KG - xQuAD-Pop  1.2688  2.8654         18 -1.5966    -1.7309    -1.4366  Better      -0.0059         -0.0137          0.0017   Unresolved            0.0000            0.0000
+    KBRD               all 0.9500 Relative shortfall + KG - Global-FairCo  1.2688  2.3057         18 -1.0369    -1.1533    -0.9449  Better      -0.0013         -0.0081          0.0052   Unresolved            0.0000            0.0000
+    KBRD               all 0.9500             Cat-FairCo + KG - xQuAD-Cat  1.3461  3.0697         18 -1.7236    -1.8951    -1.5762  Better      -0.0051         -0.0124          0.0022   Unresolved            0.0000            0.0000
+    KBRD               all 0.9500             Cat-FairCo + KG - xQuAD-Pop  1.3461  2.8654         18 -1.5193    -1.6448    -1.3703  Better      -0.0021         -0.0088          0.0043   Unresolved            0.0000            0.0000
+    KBRD               all 0.9500         Cat-FairCo + KG - Global-FairCo  1.3461  2.3057         18 -0.9596    -1.0780    -0.8645  Better       0.0025         -0.0030          0.0080   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9900     Relative shortfall + KG - xQuAD-Cat  2.2804  3.3076         18 -1.0272    -1.1746    -0.8501  Better       0.0020         -0.0051          0.0086   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9900     Relative shortfall + KG - xQuAD-Pop  2.2804  3.2095         18 -0.9291    -1.0531    -0.7378  Better       0.0005         -0.0064          0.0072   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9900 Relative shortfall + KG - Global-FairCo  2.2804  3.0702         18 -0.7898    -0.9206    -0.6047  Better       0.0005         -0.0061          0.0072   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9900             Cat-FairCo + KG - xQuAD-Cat  2.5496  3.3076         18 -0.7579    -0.8754    -0.6509  Better       0.0020         -0.0035          0.0074   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9900             Cat-FairCo + KG - xQuAD-Pop  2.5496  3.2095         18 -0.6598    -0.7648    -0.5371  Better       0.0005         -0.0046          0.0058   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9900         Cat-FairCo + KG - Global-FairCo  2.5496  3.0702         18 -0.5206    -0.6401    -0.3954  Better       0.0005         -0.0046          0.0057   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9800     Relative shortfall + KG - xQuAD-Cat  2.0849  3.2035         18 -1.1186    -1.2591    -0.9957  Better       0.0010         -0.0067          0.0085   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9800     Relative shortfall + KG - xQuAD-Pop  2.0849  3.1198         18 -1.0349    -1.1661    -0.9031  Better      -0.0005         -0.0083          0.0075   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9800 Relative shortfall + KG - Global-FairCo  2.0849  2.8321         18 -0.7472    -0.8919    -0.6328  Better       0.0010         -0.0062          0.0082   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9800             Cat-FairCo + KG - xQuAD-Cat  2.4032  3.2035         18 -0.8003    -0.9328    -0.6848  Better       0.0000         -0.0058          0.0056   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9800             Cat-FairCo + KG - xQuAD-Pop  2.4032  3.1198         18 -0.7167    -0.8225    -0.5972  Better      -0.0015         -0.0073          0.0041   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9800         Cat-FairCo + KG - Global-FairCo  2.4032  2.8321         18 -0.4289    -0.5423    -0.3473  Better       0.0000         -0.0056          0.0056   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9700     Relative shortfall + KG - xQuAD-Cat  1.7650  3.0943         18 -1.3292    -1.4658    -1.1856  Better      -0.0046         -0.0132          0.0040   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9700     Relative shortfall + KG - xQuAD-Pop  1.7650  2.9590         18 -1.1939    -1.3146    -1.0481  Better      -0.0041         -0.0122          0.0041   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9700 Relative shortfall + KG - Global-FairCo  1.7650  2.6661         18 -0.9011    -1.0251    -0.8076  Better      -0.0025         -0.0103          0.0051   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9700             Cat-FairCo + KG - xQuAD-Cat  2.0413  3.0943         18 -1.0530    -1.1923    -0.9149  Better      -0.0031         -0.0099          0.0036   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9700             Cat-FairCo + KG - xQuAD-Pop  2.0413  2.9590         18 -0.9177    -1.0353    -0.7807  Better      -0.0025         -0.0092          0.0042   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9700         Cat-FairCo + KG - Global-FairCo  2.0413  2.6661         18 -0.6249    -0.7509    -0.5417  Better      -0.0010         -0.0066          0.0046   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9500     Relative shortfall + KG - xQuAD-Cat  1.5866  2.8872         18 -1.3006    -1.4561    -1.1323  Better      -0.0071         -0.0172          0.0025   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9500     Relative shortfall + KG - xQuAD-Pop  1.5866  2.8578         18 -1.2712    -1.3914    -1.1124  Better      -0.0071         -0.0161          0.0020   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9500 Relative shortfall + KG - Global-FairCo  1.5866  2.3628         18 -0.7761    -0.8715    -0.6753  Better      -0.0046         -0.0128          0.0032   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9500             Cat-FairCo + KG - xQuAD-Cat  1.6073  2.8872         18 -1.2799    -1.4427    -1.1313  Better      -0.0010         -0.0100          0.0080   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9500             Cat-FairCo + KG - xQuAD-Pop  1.6073  2.8578         18 -1.2505    -1.3770    -1.1013  Better      -0.0010         -0.0088          0.0069   Unresolved            0.0000            0.0000
+    KBRD near_flat_removed 0.9500         Cat-FairCo + KG - Global-FairCo  1.6073  2.3628         18 -0.7555    -0.8520    -0.6861  Better       0.0015         -0.0051          0.0082   Unresolved            0.0000            0.0000
+
+KBRD LABELS WITH AND WITHOUT NEAR-FLAT TURNS
+      r                                contrast  label_F_same_without_near_flat  label_Recall_same_without_near_flat
+0.9500         Cat-FairCo + KG - Global-FairCo                            True                                 True
+0.9500             Cat-FairCo + KG - xQuAD-Cat                            True                                 True
+0.9500             Cat-FairCo + KG - xQuAD-Pop                            True                                 True
+0.9500 Relative shortfall + KG - Global-FairCo                            True                                 True
+0.9500     Relative shortfall + KG - xQuAD-Cat                            True                                False
+0.9500     Relative shortfall + KG - xQuAD-Pop                            True                                 True
+0.9700         Cat-FairCo + KG - Global-FairCo                            True                                 True
+0.9700             Cat-FairCo + KG - xQuAD-Cat                            True                                 True
+0.9700             Cat-FairCo + KG - xQuAD-Pop                            True                                 True
+0.9700 Relative shortfall + KG - Global-FairCo                            True                                 True
+0.9700     Relative shortfall + KG - xQuAD-Cat                            True                                 True
+0.9700     Relative shortfall + KG - xQuAD-Pop                            True                                 True
+0.9800         Cat-FairCo + KG - Global-FairCo                            True                                 True
+0.9800             Cat-FairCo + KG - xQuAD-Cat                            True                                 True
+0.9800             Cat-FairCo + KG - xQuAD-Pop                            True                                False
+0.9800 Relative shortfall + KG - Global-FairCo                            True                                 True
+0.9800     Relative shortfall + KG - xQuAD-Cat                            True                                 True
+0.9800     Relative shortfall + KG - xQuAD-Pop                            True                                 True
+0.9900         Cat-FairCo + KG - Global-FairCo                            True                                 True
+0.9900             Cat-FairCo + KG - xQuAD-Cat                            True                                 True
+0.9900             Cat-FairCo + KG - xQuAD-Pop                            True                                 True
+0.9900 Relative shortfall + KG - Global-FairCo                            True                                 True
+0.9900     Relative shortfall + KG - xQuAD-Cat                            True                                 True
+0.9900     Relative shortfall + KG - xQuAD-Pop                            True                                 True
+runtime 8 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_18_kg_arms_vs_baselines
