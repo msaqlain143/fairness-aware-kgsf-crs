@@ -1,0 +1,41 @@
+controller,analysis,r,status,backbone,1_not_testable,2_supported,3_no_meaningful_benefit,outcome
+Relative shortfall,all,0.99,secondary,KGSF,False,True,False,Supported
+Relative shortfall,all,0.99,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,all,0.98,secondary,KGSF,False,False,False,Unresolved
+Relative shortfall,all,0.98,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,all,0.97,primary,KGSF,False,False,False,Unresolved
+Relative shortfall,all,0.97,primary,KBRD,False,False,False,Unresolved
+Relative shortfall,all,0.95,secondary,KGSF,False,True,False,Supported
+Relative shortfall,all,0.95,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,no KG with dense grid,0.97,secondary,KGSF,False,True,False,Supported
+Relative shortfall,no KG with dense grid,0.97,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,no_kg_turns_removed,0.97,secondary,KGSF,False,True,False,Supported
+Relative shortfall,no_kg_turns_removed,0.97,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,near_flat_removed,0.99,secondary,KGSF,False,True,False,Supported
+Relative shortfall,near_flat_removed,0.99,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,near_flat_removed,0.98,secondary,KGSF,False,False,False,Unresolved
+Relative shortfall,near_flat_removed,0.98,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,near_flat_removed,0.97,secondary,KGSF,False,False,False,Unresolved
+Relative shortfall,near_flat_removed,0.97,secondary,KBRD,False,False,False,Unresolved
+Relative shortfall,near_flat_removed,0.95,secondary,KGSF,False,True,False,Supported
+Relative shortfall,near_flat_removed,0.95,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,all,0.99,secondary,KGSF,False,True,False,Supported
+Cat-FairCo,all,0.99,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,all,0.98,secondary,KGSF,False,False,False,Unresolved
+Cat-FairCo,all,0.98,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,all,0.97,primary,KGSF,False,False,False,Unresolved
+Cat-FairCo,all,0.97,primary,KBRD,False,False,False,Unresolved
+Cat-FairCo,all,0.95,secondary,KGSF,False,True,False,Supported
+Cat-FairCo,all,0.95,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,no KG with dense grid,0.97,secondary,KGSF,False,True,False,Supported
+Cat-FairCo,no KG with dense grid,0.97,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,no_kg_turns_removed,0.97,secondary,KGSF,False,False,False,Unresolved
+Cat-FairCo,no_kg_turns_removed,0.97,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,near_flat_removed,0.99,secondary,KGSF,False,True,False,Supported
+Cat-FairCo,near_flat_removed,0.99,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,near_flat_removed,0.98,secondary,KGSF,False,False,False,Unresolved
+Cat-FairCo,near_flat_removed,0.98,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,near_flat_removed,0.97,secondary,KGSF,False,False,False,Unresolved
+Cat-FairCo,near_flat_removed,0.97,secondary,KBRD,False,False,False,Unresolved
+Cat-FairCo,near_flat_removed,0.95,secondary,KGSF,False,True,False,Supported
+Cat-FairCo,near_flat_removed,0.95,secondary,KBRD,False,True,False,Supported

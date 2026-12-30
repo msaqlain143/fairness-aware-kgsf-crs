@@ -341,6 +341,7 @@ Each script first runs on a small subset.
 - 2026-12-29: the hand check of the MovieLens labels was reduced from 100 to 50 matches after the first 50 answers were known. The reduced rule was set after seeing the answers and is not the original pass rule. It was met (50 of 50). See `docs/GENRE_MATCHING_RULE.md`, change log, and Amendment 2, Section 16.2.
 - 2026-12-29: **final-test scripts renamed.** The original brief called them `23_13_F5_kgsf_test.py` and `23_14_F6_kbrd_test.py`. They are now `23_15_F5_kgsf_test.py` (F5, KGSF) and `23_16_F6_kbrd_test.py` (F6, KBRD), because 23.13 and 23.14 are development runs under Amendment 2. Neither final-test script has been written or run.
 - 2026-12-29: descriptive analysis of bias before reranking added (Amendment 2, Section 16.13), before any `F` with the new labels was computed.
+- 2026-12-29: **unplanned check, run after the 23.13 results were known.** `kappa` was correlated with the backbone rank on the inputs (mean Spearman per turn: KGSF .107, KBRD .118; positive means better-ranked candidates have higher `kappa`). It is descriptive and enters no decision rule. It was first run ad hoc and saved on 2026-12-30 as `23_13b_kappa_rank_check.py`, which reproduces the same values.
 
 ---
 

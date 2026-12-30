@@ -1,0 +1,648 @@
+amendment {'path': 'docs/AMENDMENT_2_NEW_LABELS.md', 'commit': '9e86369e23a6b357a5271ce3a2e26f061744ba51', 'sha256': 'cf1d459c416e4af3e0f7720b52523dce6d0885ca3db14949d485cce2445b21c5'} 
+EXPLORATORY development run, labels: new margin: 0.06
+structures (genres, cells): {'coverage_corrected': (18, 53), 'imdb': (22, 65), 'without Action': (17, 50), 'without Adventure': (17, 50), 'without Animation': (17, 50), 'without Children': (17, 50), 'without Comedy': (17, 50), 'without Crime': (17, 50), 'without Documentary': (17, 50), 'without Drama': (17, 50), 'without Fantasy': (17, 50), 'without Film-Noir': (17, 51), 'without Horror': (17, 50), 'without Musical': (17, 50), 'without Mystery': (17, 50), 'without Romance': (17, 50), 'without Sci-Fi': (17, 50), 'without Thriller': (17, 50), 'without War': (17, 50), 'without Western': (17, 50), 'without set A': (14, 42), 'without set B': (11, 33)}
+KGSF: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 1197, grid 38 s, analysis 17 s
+KBRD: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 2394, grid 69 s, analysis 34 s
+
+MAIN_COMPARISON
+ backbone             turns      r                        contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi    label_F  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi label_Recall  fallback_folds_x  fallback_folds_y
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo  2.9940  2.9082         18  0.0859     0.0427     0.1627      Worse      -0.0004         -0.0018          0.0009   Equivalent                 0                 0
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo  2.8667  2.8670         18 -0.0003    -0.0384     0.0632 Unresolved      -0.0030         -0.0054         -0.0009   Unresolved                 0                 0
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo  2.8127  2.7761         18  0.0366    -0.0219     0.0931 Unresolved       0.0000         -0.0026          0.0026   Equivalent                 0                 0
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo  2.4724  2.6058         18 -0.1334    -0.1852    -0.0465     Better      -0.0013         -0.0039          0.0013   Unresolved                 0                 0
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo  3.1479  3.2142         18 -0.0663    -0.0997    -0.0129     Better       0.0000          0.0000          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo  2.3776  2.3521         18  0.0255    -0.0437     0.1034 Unresolved       0.0000          0.0000          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo  2.2444  2.0545         18  0.1899     0.0772     0.3106      Worse       0.0017          0.0004          0.0034   Unresolved                 0                 0
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo  1.8615  1.8406         18  0.0209    -0.0655     0.1500 Unresolved       0.0000         -0.0030          0.0034   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo  3.1324  2.9530         18  0.1794     0.0815     0.3040      Worse       0.0010         -0.0015          0.0035   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo  2.9941  2.7090         18  0.2851     0.2114     0.4091      Worse       0.0015         -0.0010          0.0041   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo  2.6226  2.5989         18  0.0237    -0.0505     0.0944 Unresolved      -0.0031         -0.0071          0.0010   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo  2.3022  2.1909         18  0.1113     0.0288     0.2687      Worse      -0.0005         -0.0046          0.0036   Unresolved                 0                 0
+
+BASELINE_CONTRASTS
+ backbone             turns      r                           contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi    label_F  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi label_Recall  fallback_folds_x  fallback_folds_y
+    KGSF               all 0.9900      Relative shortfall - Backbone  2.9940  3.1249         18 -0.1309    -0.1570    -0.0925     Better      -0.0017         -0.0038          0.0000   Unresolved                 0                 0
+    KGSF               all 0.9900 Relative shortfall - Global-FairCo  2.9940  3.0395         18 -0.0454    -0.0655    -0.0121 Unresolved      -0.0004         -0.0022          0.0013   Equivalent                 0                 0
+    KGSF               all 0.9900     Relative shortfall - xQuAD-Cat  2.9940  3.0126         18 -0.0186    -0.0393     0.0127 Equivalent       0.0013         -0.0008          0.0034   Unresolved                 0                 0
+    KGSF               all 0.9900     Relative shortfall - xQuAD-Pop  2.9940  3.0411         18 -0.0470    -0.0686    -0.0044 Unresolved       0.0000         -0.0021          0.0021   Equivalent                 0                 0
+    KGSF               all 0.9900              Cat-FairCo - Backbone  2.9082  3.1249         18 -0.2168    -0.2821    -0.1661     Better      -0.0013         -0.0037          0.0009   Unresolved                 0                 0
+    KGSF               all 0.9900         Cat-FairCo - Global-FairCo  2.9082  3.0395         18 -0.1313    -0.2096    -0.0869     Better       0.0000         -0.0021          0.0021   Equivalent                 0                 0
+    KGSF               all 0.9900             Cat-FairCo - xQuAD-Cat  2.9082  3.0126         18 -0.1045    -0.1714    -0.0565     Better       0.0017         -0.0009          0.0043   Unresolved                 0                 0
+    KGSF               all 0.9900             Cat-FairCo - xQuAD-Pop  2.9082  3.0411         18 -0.1329    -0.1993    -0.0844     Better       0.0004         -0.0017          0.0026   Equivalent                 0                 0
+    KGSF               all 0.9800      Relative shortfall - Backbone  2.8667  3.1249         18 -0.2582    -0.3154    -0.1973     Better      -0.0042         -0.0073         -0.0013        Worse                 0                 0
+    KGSF               all 0.9800 Relative shortfall - Global-FairCo  2.8667  2.9181         18 -0.0514    -0.0844     0.0050 Unresolved       0.0000         -0.0026          0.0030   Unresolved                 0                 0
+    KGSF               all 0.9800     Relative shortfall - xQuAD-Cat  2.8667  2.9373         18 -0.0706    -0.1314    -0.0154     Better      -0.0013         -0.0046          0.0021   Unresolved                 0                 0
+    KGSF               all 0.9800     Relative shortfall - xQuAD-Pop  2.8667  2.9726         18 -0.1059    -0.1628    -0.0318     Better      -0.0004         -0.0034          0.0025   Unresolved                 0                 0
+    KGSF               all 0.9800              Cat-FairCo - Backbone  2.8670  3.1249         18 -0.2579    -0.3294    -0.2003     Better      -0.0013         -0.0037          0.0009   Unresolved                 0                 0
+    KGSF               all 0.9800         Cat-FairCo - Global-FairCo  2.8670  2.9181         18 -0.0511    -0.0822    -0.0168 Unresolved       0.0030          0.0008          0.0056   Unresolved                 0                 0
+    KGSF               all 0.9800             Cat-FairCo - xQuAD-Cat  2.8670  2.9373         18 -0.0703    -0.1463    -0.0155     Better       0.0017         -0.0009          0.0047   Unresolved                 0                 0
+    KGSF               all 0.9800             Cat-FairCo - xQuAD-Pop  2.8670  2.9726         18 -0.1056    -0.1729    -0.0435     Better       0.0025         -0.0004          0.0052   Unresolved                 0                 0
+    KGSF               all 0.9700      Relative shortfall - Backbone  2.8127  3.1249         18 -0.3122    -0.3719    -0.2549     Better      -0.0038         -0.0071         -0.0008        Worse                 0                 0
+    KGSF               all 0.9700 Relative shortfall - Global-FairCo  2.8127  2.8550         18 -0.0423    -0.0814     0.0194 Unresolved       0.0008         -0.0021          0.0039   Unresolved                 0                 0
+    KGSF               all 0.9700     Relative shortfall - xQuAD-Cat  2.8127  2.8115         18  0.0012    -0.0701     0.0817 Unresolved       0.0008         -0.0026          0.0043   Unresolved                 0                 0
+    KGSF               all 0.9700     Relative shortfall - xQuAD-Pop  2.8127  2.7969         18  0.0158    -0.0630     0.1146 Unresolved       0.0008         -0.0026          0.0042   Unresolved                 0                 0
+    KGSF               all 0.9700              Cat-FairCo - Backbone  2.7761  3.1249         18 -0.3488    -0.4207    -0.2660     Better      -0.0038         -0.0072         -0.0008        Worse                 0                 0
+    KGSF               all 0.9700         Cat-FairCo - Global-FairCo  2.7761  2.8550         18 -0.0789    -0.1345    -0.0270     Better       0.0008         -0.0021          0.0038   Unresolved                 0                 0
+    KGSF               all 0.9700             Cat-FairCo - xQuAD-Cat  2.7761  2.8115         18 -0.0354    -0.1112     0.0537 Unresolved       0.0008         -0.0026          0.0039   Unresolved                 0                 0
+    KGSF               all 0.9700             Cat-FairCo - xQuAD-Pop  2.7761  2.7969         18 -0.0208    -0.1050     0.0868 Unresolved       0.0008         -0.0025          0.0038   Unresolved                 0                 0
+    KGSF               all 0.9500      Relative shortfall - Backbone  2.4724  3.1249         18 -0.6525    -0.7387    -0.5550     Better      -0.0089         -0.0140         -0.0038        Worse                 0                 0
+    KGSF               all 0.9500 Relative shortfall - Global-FairCo  2.4724  2.5600         18 -0.0876    -0.1698     0.0243 Unresolved      -0.0004         -0.0042          0.0034   Unresolved                 0                 0
+    KGSF               all 0.9500     Relative shortfall - xQuAD-Cat  2.4724  2.5765         18 -0.1041    -0.1869     0.0125 Unresolved       0.0013         -0.0042          0.0069   Unresolved                 0                 0
+    KGSF               all 0.9500     Relative shortfall - xQuAD-Pop  2.4724  2.5823         18 -0.1099    -0.2097     0.0161 Unresolved      -0.0017         -0.0058          0.0026   Unresolved                 0                 0
+    KGSF               all 0.9500              Cat-FairCo - Backbone  2.6058  3.1249         18 -0.5191    -0.6000    -0.4347     Better      -0.0076         -0.0121         -0.0034        Worse                 0                 0
+    KGSF               all 0.9500         Cat-FairCo - Global-FairCo  2.6058  2.5600         18  0.0458    -0.0114     0.1363 Unresolved       0.0008         -0.0017          0.0038   Unresolved                 0                 0
+    KGSF               all 0.9500             Cat-FairCo - xQuAD-Cat  2.6058  2.5765         18  0.0293    -0.0503     0.1305 Unresolved       0.0025         -0.0021          0.0076   Unresolved                 0                 0
+    KGSF               all 0.9500             Cat-FairCo - xQuAD-Pop  2.6058  2.5823         18  0.0235    -0.0664     0.1383 Unresolved      -0.0004         -0.0038          0.0030   Unresolved                 0                 0
+    KBRD               all 0.9900      Relative shortfall - Backbone  3.1479  3.4206         18 -0.2727    -0.3297    -0.2300     Better      -0.0013         -0.0029          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9900 Relative shortfall - Global-FairCo  3.1479  3.3905         18 -0.2426    -0.2908    -0.1883     Better       0.0000          0.0000          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9900     Relative shortfall - xQuAD-Cat  3.1479  3.1678         18 -0.0198    -0.1262     0.0673 Unresolved       0.0008         -0.0026          0.0043   Unresolved                 0                 0
+    KBRD               all 0.9900     Relative shortfall - xQuAD-Pop  3.1479  3.2302         18 -0.0822    -0.1424    -0.0154     Better       0.0004         -0.0017          0.0026   Equivalent                 0                 0
+    KBRD               all 0.9900              Cat-FairCo - Backbone  3.2142  3.4206         18 -0.2064    -0.2774    -0.1627     Better      -0.0013         -0.0029          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9900         Cat-FairCo - Global-FairCo  3.2142  3.3905         18 -0.1763    -0.2316    -0.1332     Better       0.0000          0.0000          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9900             Cat-FairCo - xQuAD-Cat  3.2142  3.1678         18  0.0464    -0.0569     0.1210 Unresolved       0.0008         -0.0026          0.0043   Unresolved                 0                 0
+    KBRD               all 0.9900             Cat-FairCo - xQuAD-Pop  3.2142  3.2302         18 -0.0159    -0.0849     0.0503 Unresolved       0.0004         -0.0017          0.0026   Equivalent                 0                 0
+    KBRD               all 0.9800      Relative shortfall - Backbone  2.3776  3.4206         18 -1.0430    -1.2296    -0.9204     Better      -0.0038         -0.0064         -0.0017        Worse                 0                 0
+    KBRD               all 0.9800 Relative shortfall - Global-FairCo  2.3776  2.9008         18 -0.5232    -0.6786    -0.4034     Better       0.0000         -0.0013          0.0013   Equivalent                 0                 0
+    KBRD               all 0.9800     Relative shortfall - xQuAD-Cat  2.3776  3.1172         18 -0.7396    -0.9349    -0.6124     Better      -0.0013         -0.0056          0.0029   Unresolved                 0                 0
+    KBRD               all 0.9800     Relative shortfall - xQuAD-Pop  2.3776  3.1455         18 -0.7679    -0.9282    -0.6475     Better      -0.0017         -0.0047          0.0012   Unresolved                 0                 0
+    KBRD               all 0.9800              Cat-FairCo - Backbone  2.3521  3.4206         18 -1.0685    -1.2598    -0.9383     Better      -0.0038         -0.0064         -0.0017        Worse                 0                 0
+    KBRD               all 0.9800         Cat-FairCo - Global-FairCo  2.3521  2.9008         18 -0.5487    -0.6993    -0.4347     Better       0.0000         -0.0013          0.0013   Equivalent                 0                 0
+    KBRD               all 0.9800             Cat-FairCo - xQuAD-Cat  2.3521  3.1172         18 -0.7651    -0.9500    -0.6445     Better      -0.0013         -0.0056          0.0029   Unresolved                 0                 0
+    KBRD               all 0.9800             Cat-FairCo - xQuAD-Pop  2.3521  3.1455         18 -0.7934    -0.9551    -0.6762     Better      -0.0017         -0.0047          0.0012   Unresolved                 0                 0
+    KBRD               all 0.9700      Relative shortfall - Backbone  2.2444  3.4206         18 -1.1762    -1.3651    -1.0386     Better      -0.0051         -0.0084         -0.0021        Worse                 0                 0
+    KBRD               all 0.9700 Relative shortfall - Global-FairCo  2.2444  2.6052         18 -0.3609    -0.5322    -0.2186     Better       0.0004         -0.0009          0.0017   Equivalent                 0                 0
+    KBRD               all 0.9700     Relative shortfall - xQuAD-Cat  2.2444  3.0697         18 -0.8253    -1.0073    -0.6773     Better      -0.0030         -0.0075          0.0017   Unresolved                 0                 0
+    KBRD               all 0.9700     Relative shortfall - xQuAD-Pop  2.2444  3.0324         18 -0.7880    -0.9274    -0.6469     Better      -0.0013         -0.0050          0.0025   Unresolved                 0                 0
+    KBRD               all 0.9700              Cat-FairCo - Backbone  2.0545  3.4206         18 -1.3661    -1.5477    -1.2099     Better      -0.0068         -0.0103         -0.0034        Worse                 0                 0
+    KBRD               all 0.9700         Cat-FairCo - Global-FairCo  2.0545  2.6052         18 -0.5507    -0.6649    -0.4476     Better      -0.0013         -0.0033          0.0004   Unresolved                 0                 0
+    KBRD               all 0.9700             Cat-FairCo - xQuAD-Cat  2.0545  3.0697         18 -1.0152    -1.1783    -0.8676     Better      -0.0047         -0.0097          0.0000   Unresolved                 0                 0
+    KBRD               all 0.9700             Cat-FairCo - xQuAD-Pop  2.0545  3.0324         18 -0.9779    -1.1092    -0.8334     Better      -0.0030         -0.0069          0.0008   Unresolved                 0                 0
+    KBRD               all 0.9500      Relative shortfall - Backbone  1.8615  3.4206         18 -1.5591    -1.7439    -1.3802     Better      -0.0093         -0.0142         -0.0046        Worse                 0                 0
+    KBRD               all 0.9500 Relative shortfall - Global-FairCo  1.8615  2.3057         18 -0.4442    -0.5556    -0.3121     Better       0.0004         -0.0034          0.0043   Unresolved                 0                 0
+    KBRD               all 0.9500     Relative shortfall - xQuAD-Cat  1.8615  3.0697         18 -1.2082    -1.3597    -1.0431     Better      -0.0072         -0.0129         -0.0017        Worse                 0                 0
+    KBRD               all 0.9500     Relative shortfall - xQuAD-Pop  1.8615  2.8654         18 -1.0039    -1.1364    -0.8433     Better      -0.0042         -0.0095          0.0008   Unresolved                 0                 0
+    KBRD               all 0.9500              Cat-FairCo - Backbone  1.8406  3.4206         18 -1.5800    -1.7603    -1.4289     Better      -0.0093         -0.0144         -0.0046        Worse                 0                 0
+    KBRD               all 0.9500         Cat-FairCo - Global-FairCo  1.8406  2.3057         18 -0.4651    -0.5856    -0.3628     Better       0.0004         -0.0030          0.0039   Unresolved                 0                 0
+    KBRD               all 0.9500             Cat-FairCo - xQuAD-Cat  1.8406  3.0697         18 -1.2291    -1.3988    -1.0887     Better      -0.0072         -0.0129         -0.0021        Worse                 0                 0
+    KBRD               all 0.9500             Cat-FairCo - xQuAD-Pop  1.8406  2.8654         18 -1.0248    -1.1475    -0.8918     Better      -0.0042         -0.0090          0.0004   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900      Relative shortfall - Backbone  3.1324  3.4058         18 -0.2734    -0.3597    -0.1358     Better      -0.0025         -0.0056          0.0000   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900 Relative shortfall - Global-FairCo  3.1324  3.0702         18  0.0622     0.0092     0.1910      Worse      -0.0005         -0.0021          0.0010   Equivalent                 0                 0
+    KBRD near_flat_removed 0.9900     Relative shortfall - xQuAD-Cat  3.1324  3.3076         18 -0.1752    -0.2659    -0.0596     Better       0.0010         -0.0016          0.0041   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900     Relative shortfall - xQuAD-Pop  3.1324  3.2095         18 -0.0771    -0.1472     0.0483 Unresolved      -0.0005         -0.0026          0.0015   Equivalent                 0                 0
+    KBRD near_flat_removed 0.9900              Cat-FairCo - Backbone  2.9530  3.4058         18 -0.4528    -0.5569    -0.3159     Better      -0.0036         -0.0068         -0.0010        Worse                 0                 0
+    KBRD near_flat_removed 0.9900         Cat-FairCo - Global-FairCo  2.9530  3.0702         18 -0.1172    -0.1780    -0.0301     Better      -0.0015         -0.0042          0.0010   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900             Cat-FairCo - xQuAD-Cat  2.9530  3.3076         18 -0.3546    -0.4504    -0.2446     Better       0.0000         -0.0031          0.0031   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900             Cat-FairCo - xQuAD-Pop  2.9530  3.2095         18 -0.2565    -0.3355    -0.1308     Better      -0.0015         -0.0046          0.0015   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800      Relative shortfall - Backbone  2.9941  3.4058         18 -0.4117    -0.5079    -0.2579     Better      -0.0036         -0.0067         -0.0010        Worse                 0                 0
+    KBRD near_flat_removed 0.9800 Relative shortfall - Global-FairCo  2.9941  2.8321         18  0.1621     0.0849     0.3021      Worse       0.0005         -0.0020          0.0031   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800     Relative shortfall - xQuAD-Cat  2.9941  3.2035         18 -0.2094    -0.2903    -0.0775     Better       0.0005         -0.0032          0.0045   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800     Relative shortfall - xQuAD-Pop  2.9941  3.1198         18 -0.1257    -0.2084     0.0374 Unresolved      -0.0010         -0.0042          0.0021   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800              Cat-FairCo - Backbone  2.7090  3.4058         18 -0.6968    -0.8181    -0.5663     Better      -0.0051         -0.0092         -0.0011        Worse                 0                 0
+    KBRD near_flat_removed 0.9800         Cat-FairCo - Global-FairCo  2.7090  2.8321         18 -0.1231    -0.1724    -0.0696     Better      -0.0010         -0.0045          0.0025   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800             Cat-FairCo - xQuAD-Cat  2.7090  3.2035         18 -0.4945    -0.5951    -0.3895     Better      -0.0010         -0.0056          0.0041   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800             Cat-FairCo - xQuAD-Pop  2.7090  3.1198         18 -0.4108    -0.4994    -0.2936     Better      -0.0025         -0.0067          0.0015   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700      Relative shortfall - Backbone  2.6226  3.4058         18 -0.7832    -0.8956    -0.6628     Better      -0.0081         -0.0130         -0.0036        Worse                 0                 0
+    KBRD near_flat_removed 0.9700 Relative shortfall - Global-FairCo  2.6226  2.6661         18 -0.0435    -0.1327     0.0447 Unresolved      -0.0010         -0.0051          0.0031   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700     Relative shortfall - xQuAD-Cat  2.6226  3.0943         18 -0.4717    -0.5734    -0.3331     Better      -0.0031         -0.0085          0.0025   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700     Relative shortfall - xQuAD-Pop  2.6226  2.9590         18 -0.3364    -0.4198    -0.2050     Better      -0.0025         -0.0076          0.0026   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700              Cat-FairCo - Backbone  2.5989  3.4058         18 -0.8069    -0.9335    -0.6601     Better      -0.0051         -0.0098         -0.0010        Worse                 0                 0
+    KBRD near_flat_removed 0.9700         Cat-FairCo - Global-FairCo  2.5989  2.6661         18 -0.0672    -0.1167    -0.0026     Better       0.0020         -0.0015          0.0056   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700             Cat-FairCo - xQuAD-Cat  2.5989  3.0943         18 -0.4954    -0.5985    -0.3675     Better       0.0000         -0.0055          0.0056   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700             Cat-FairCo - xQuAD-Pop  2.5989  2.9590         18 -0.3601    -0.4547    -0.2198     Better       0.0005         -0.0048          0.0057   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500      Relative shortfall - Backbone  2.3022  3.4058         18 -1.1036    -1.2743    -0.8822     Better      -0.0112         -0.0174         -0.0051        Worse                 0                 0
+    KBRD near_flat_removed 0.9500 Relative shortfall - Global-FairCo  2.3022  2.3628         18 -0.0605    -0.1740     0.1087 Unresolved      -0.0025         -0.0081          0.0031   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500     Relative shortfall - xQuAD-Cat  2.3022  2.8872         18 -0.5850    -0.7348    -0.3598     Better      -0.0051         -0.0119          0.0016   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500     Relative shortfall - xQuAD-Pop  2.3022  2.8578         18 -0.5556    -0.6804    -0.3392     Better      -0.0051         -0.0113          0.0015   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500              Cat-FairCo - Backbone  2.1909  3.4058         18 -1.2149    -1.3794    -1.0562     Better      -0.0107         -0.0165         -0.0046        Worse                 0                 0
+    KBRD near_flat_removed 0.9500         Cat-FairCo - Global-FairCo  2.1909  2.3628         18 -0.1719    -0.2564    -0.0923     Better      -0.0020         -0.0062          0.0024   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500             Cat-FairCo - xQuAD-Cat  2.1909  2.8872         18 -0.6963    -0.8407    -0.5578     Better      -0.0046         -0.0113          0.0021   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500             Cat-FairCo - xQuAD-Pop  2.1909  2.8578         18 -0.6669    -0.7785    -0.5262     Better      -0.0046         -0.0105          0.0015   Unresolved                 0                 0
+
+LABELLED_ONLY_CONTRASTS
+ backbone             turns      r                        contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi    label_F  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi label_Recall  fallback_folds_x  fallback_folds_y
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo  3.0430  2.9793         18  0.0637     0.0270     0.1357      Worse      -0.0004         -0.0018          0.0009   Equivalent                 0                 0
+    KGSF               all 0.9900   Relative shortfall - Backbone  3.0430  3.1249         18 -0.0819    -0.1004    -0.0491     Better      -0.0017         -0.0034         -0.0004   Unresolved                 0                 0
+    KGSF               all 0.9900           Cat-FairCo - Backbone  2.9793  3.1249         18 -0.1457    -0.2100    -0.1064     Better      -0.0013         -0.0033          0.0004   Unresolved                 0                 0
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo  2.9568  2.9479         18  0.0088    -0.0241     0.0685 Unresolved      -0.0025         -0.0051         -0.0004   Unresolved                 0                 0
+    KGSF               all 0.9800   Relative shortfall - Backbone  2.9568  3.1249         18 -0.1682    -0.2178    -0.1207     Better      -0.0038         -0.0069         -0.0008        Worse                 0                 0
+    KGSF               all 0.9800           Cat-FairCo - Backbone  2.9479  3.1249         18 -0.1770    -0.2490    -0.1313     Better      -0.0013         -0.0033          0.0004   Unresolved                 0                 0
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo  2.9152  2.8803         18  0.0350    -0.0121     0.0874 Unresolved       0.0004         -0.0022          0.0030   Unresolved                 0                 0
+    KGSF               all 0.9700   Relative shortfall - Backbone  2.9152  3.1249         18 -0.2097    -0.2625    -0.1638     Better      -0.0034         -0.0067         -0.0004        Worse                 0                 0
+    KGSF               all 0.9700           Cat-FairCo - Backbone  2.8803  3.1249         18 -0.2447    -0.3132    -0.1795     Better      -0.0038         -0.0069         -0.0012        Worse                 0                 0
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo  2.6498  2.7527         18 -0.1030    -0.1469    -0.0498     Better      -0.0013         -0.0039          0.0013   Unresolved                 0                 0
+    KGSF               all 0.9500   Relative shortfall - Backbone  2.6498  3.1249         18 -0.4752    -0.5587    -0.4100     Better      -0.0085         -0.0135         -0.0034        Worse                 0                 0
+    KGSF               all 0.9500           Cat-FairCo - Backbone  2.7527  3.1249         18 -0.3722    -0.4501    -0.3063     Better      -0.0072         -0.0115         -0.0030        Worse                 0                 0
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo  3.2444  3.2961         18 -0.0518    -0.0770    -0.0260 Unresolved       0.0000          0.0000          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9900   Relative shortfall - Backbone  3.2444  3.4206         18 -0.1762    -0.2152    -0.1503     Better      -0.0013         -0.0029          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9900           Cat-FairCo - Backbone  3.2961  3.4206         18 -0.1245    -0.1561    -0.1032     Better      -0.0013         -0.0029          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo  2.7681  2.7316         18  0.0365    -0.0239     0.1032 Unresolved       0.0000          0.0000          0.0000   Equivalent                 0                 0
+    KBRD               all 0.9800   Relative shortfall - Backbone  2.7681  3.4206         18 -0.6525    -0.8139    -0.5672     Better      -0.0038         -0.0064         -0.0017        Worse                 0                 0
+    KBRD               all 0.9800           Cat-FairCo - Backbone  2.7316  3.4206         18 -0.6890    -0.8567    -0.5951     Better      -0.0038         -0.0064         -0.0017        Worse                 0                 0
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo  2.6569  2.4992         18  0.1576     0.0689     0.2483      Worse       0.0017          0.0004          0.0034   Unresolved                 0                 0
+    KBRD               all 0.9700   Relative shortfall - Backbone  2.6569  3.4206         18 -0.7637    -0.9208    -0.6626     Better      -0.0051         -0.0084         -0.0021        Worse                 0                 0
+    KBRD               all 0.9700           Cat-FairCo - Backbone  2.4992  3.4206         18 -0.9214    -1.0722    -0.8011     Better      -0.0068         -0.0103         -0.0034        Worse                 0                 0
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo  2.3523  2.3316         18  0.0207    -0.0588     0.1479 Unresolved       0.0000         -0.0030          0.0034   Unresolved                 0                 0
+    KBRD               all 0.9500   Relative shortfall - Backbone  2.3523  3.4206         18 -1.0683    -1.2289    -0.9282     Better      -0.0097         -0.0144         -0.0052        Worse                 0                 0
+    KBRD               all 0.9500           Cat-FairCo - Backbone  2.3316  3.4206         18 -1.0890    -1.2484    -0.9715     Better      -0.0097         -0.0148         -0.0051        Worse                 0                 0
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo  3.2176  3.1101         18  0.1075     0.0432     0.1802      Worse       0.0010         -0.0015          0.0035   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone  3.2176  3.4058         18 -0.1882    -0.2704    -0.1086     Better      -0.0025         -0.0056          0.0000   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone  3.1101  3.4058         18 -0.2957    -0.3882    -0.1994     Better      -0.0036         -0.0068         -0.0010        Worse                 0                 0
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo  3.1275  2.9553         18  0.1723     0.1117     0.2601      Worse       0.0020          0.0000          0.0046   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone  3.1275  3.4058         18 -0.2783    -0.3618    -0.1857     Better      -0.0036         -0.0067         -0.0010        Worse                 0                 0
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone  2.9553  3.4058         18 -0.4505    -0.5716    -0.3529     Better      -0.0056         -0.0097         -0.0020        Worse                 0                 0
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo  2.8712  2.8697         18  0.0014    -0.0498     0.0674 Unresolved      -0.0015         -0.0056          0.0025   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone  2.8712  3.4058         18 -0.5346    -0.6359    -0.4357     Better      -0.0076         -0.0121         -0.0035        Worse                 0                 0
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone  2.8697  3.4058         18 -0.5361    -0.6572    -0.4332     Better      -0.0061         -0.0107         -0.0020        Worse                 0                 0
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo  2.6250  2.5492         18  0.0757     0.0072     0.2034      Worse       0.0005         -0.0036          0.0049   Unresolved                 0                 0
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone  2.6250  3.4058         18 -0.7808    -0.9250    -0.6322     Better      -0.0097         -0.0158         -0.0036        Worse                 0                 0
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone  2.5492  3.4058         18 -0.8566    -1.0023    -0.7448     Better      -0.0102         -0.0161         -0.0045        Worse                 0                 0
+
+REPLACEMENT
+ backbone             turns      r                  system  fallback_folds  shared_categories  F_backbone  F_step1_L_for_L  F_step2_all_swaps  F_final_order  reduction  share_L_for_L  share_unlabelled_replaced  share_order
+    KGSF               all 0.9900      Relative shortfall               0                 18      3.1249           3.0430             3.0360         2.9940     0.1309         0.6260                     0.0536       0.3204
+    KGSF               all 0.9900 Relative shortfall + KG               0                 18      3.1249           2.7843             2.7611         2.5426     0.5824         0.5850                     0.0398       0.3752
+    KGSF               all 0.9900              Cat-FairCo               0                 18      3.1249           2.9793             2.9671         2.9082     0.2168         0.6720                     0.0560       0.2720
+    KGSF               all 0.9900         Cat-FairCo + KG               0                 18      3.1249           2.7793             2.7559         2.5255     0.5995         0.5765                     0.0390       0.3845
+    KGSF               all 0.9900           Global-FairCo               0                 18      3.1249           3.0729             3.0688         3.0395     0.0855         0.6094                     0.0477       0.3429
+    KGSF               all 0.9900               xQuAD-Cat               0                 18      3.1249           3.0588             3.0528         3.0126     0.1123         0.5889                     0.0537       0.3574
+    KGSF               all 0.9900               xQuAD-Pop               0                 18      3.1249           3.0816             3.0776         3.0411     0.0839         0.5174                     0.0466       0.4361
+    KGSF               all 0.9800      Relative shortfall               0                 18      3.1249           2.9568             2.9406         2.8667     0.2582         0.6512                     0.0627       0.2862
+    KGSF               all 0.9800 Relative shortfall + KG               0                 18      3.1249           2.5872             2.5592         2.2780     0.8469         0.6349                     0.0331       0.3320
+    KGSF               all 0.9800              Cat-FairCo               0                 18      3.1249           2.9479             2.9348         2.8670     0.2579         0.6862                     0.0510       0.2628
+    KGSF               all 0.9800         Cat-FairCo + KG               0                 18      3.1249           2.7484             2.7245         2.5103     0.6147         0.6126                     0.0389       0.3485
+    KGSF               all 0.9800           Global-FairCo               0                 18      3.1249           2.9972             2.9819         2.9181     0.2068         0.6174                     0.0743       0.3083
+    KGSF               all 0.9800               xQuAD-Cat               0                 18      3.1249           3.0072             2.9964         2.9373     0.1877         0.6274                     0.0576       0.3150
+    KGSF               all 0.9800               xQuAD-Pop               0                 18      3.1249           3.0427             3.0350         2.9726     0.1524         0.5400                     0.0505       0.4095
+    KGSF               all 0.9700      Relative shortfall               0                 18      3.1249           2.9152             2.8986         2.8127     0.3122         0.6718                     0.0531       0.2751
+    KGSF               all 0.9700 Relative shortfall + KG               0                 18      3.1249           2.5611             2.5343         2.2926     0.8324         0.6775                     0.0321       0.2904
+    KGSF               all 0.9700              Cat-FairCo               0                 18      3.1249           2.8803             2.8643         2.7761     0.3488         0.7014                     0.0457       0.2528
+    KGSF               all 0.9700         Cat-FairCo + KG               0                 18      3.1249           2.6817             2.6554         2.4163     0.7086         0.6255                     0.0372       0.3373
+    KGSF               all 0.9700           Global-FairCo               0                 18      3.1249           2.9539             2.9365         2.8550     0.2699         0.6337                     0.0643       0.3020
+    KGSF               all 0.9700               xQuAD-Cat               0                 18      3.1249           2.9148             2.9033         2.8115     0.3135         0.6706                     0.0366       0.2928
+    KGSF               all 0.9700               xQuAD-Pop               0                 18      3.1249           2.9397             2.9256         2.7969     0.3281         0.5647                     0.0429       0.3924
+    KGSF               all 0.9500      Relative shortfall               0                 18      3.1249           2.6498             2.6213         2.4724     0.6525         0.7282                     0.0437       0.2281
+    KGSF               all 0.9500 Relative shortfall + KG               0                 18      3.1249           2.4429             2.3996         1.9636     1.1613         0.5873                     0.0373       0.3754
+    KGSF               all 0.9500              Cat-FairCo               0                 18      3.1249           2.7527             2.7368         2.6058     0.5191         0.7170                     0.0306       0.2524
+    KGSF               all 0.9500         Cat-FairCo + KG               0                 18      3.1249           2.5478             2.5110         2.1002     1.0247         0.5632                     0.0358       0.4009
+    KGSF               all 0.9500           Global-FairCo               0                 18      3.1249           2.7161             2.6878         2.5600     0.5649         0.7236                     0.0502       0.2262
+    KGSF               all 0.9500               xQuAD-Cat               0                 18      3.1249           2.7296             2.7038         2.5765     0.5484         0.7209                     0.0469       0.2321
+    KGSF               all 0.9500               xQuAD-Pop               0                 18      3.1249           2.8068             2.7833         2.5823     0.5427         0.5862                     0.0434       0.3704
+    KBRD               all 0.9900      Relative shortfall               0                 18      3.4206           3.2444             3.1908         3.1479     0.2727         0.6463                     0.1965       0.1572
+    KBRD               all 0.9900 Relative shortfall + KG               0                 18      3.4206           2.3867             2.0957         1.8425     1.5781         0.6552                     0.1844       0.1604
+    KBRD               all 0.9900              Cat-FairCo               0                 18      3.4206           3.2961             3.2349         3.2142     0.2064         0.6031                     0.2969       0.1000
+    KBRD               all 0.9900         Cat-FairCo + KG               0                 18      3.4206           2.7898             2.6092         2.3560     1.0646         0.5925                     0.1696       0.2378
+    KBRD               all 0.9900           Global-FairCo               0                 18      3.4206           3.4014             3.3977         3.3905     0.0301         0.6389                     0.1212       0.2399
+    KBRD               all 0.9900               xQuAD-Cat               0                 18      3.4206           3.2636             3.2434         3.1678     0.2528         0.6209                     0.0799       0.2992
+    KBRD               all 0.9900               xQuAD-Pop               0                 18      3.4206           3.3244             3.3176         3.2302     0.1904         0.5053                     0.0353       0.4594
+    KBRD               all 0.9800      Relative shortfall               0                 18      3.4206           2.7681             2.3847         2.3776     1.0430         0.6256                     0.3676       0.0068
+    KBRD               all 0.9800 Relative shortfall + KG               0                 18      3.4206           2.2854             1.9560         1.7117     1.7089         0.6643                     0.1927       0.1430
+    KBRD               all 0.9800              Cat-FairCo               0                 18      3.4206           2.7316             2.3907         2.3521     1.0685         0.6448                     0.3190       0.0361
+    KBRD               all 0.9800         Cat-FairCo + KG               0                 18      3.4206           2.4984             2.1912         1.9980     1.4226         0.6483                     0.2159       0.1358
+    KBRD               all 0.9800           Global-FairCo               0                 18      3.4206           2.9616             2.9520         2.9008     0.5198         0.8830                     0.0185       0.0985
+    KBRD               all 0.9800               xQuAD-Cat               0                 18      3.4206           3.2200             3.1987         3.1172     0.3034         0.6613                     0.0699       0.2688
+    KBRD               all 0.9800               xQuAD-Pop               0                 18      3.4206           3.2801             3.2693         3.1455     0.2751         0.5105                     0.0395       0.4499
+    KBRD               all 0.9700      Relative shortfall               0                 18      3.4206           2.6569             2.2807         2.2444     1.1762         0.6493                     0.3198       0.0309
+    KBRD               all 0.9700 Relative shortfall + KG               0                 18      3.4206           2.1529             1.8316         1.5538     1.8668         0.6791                     0.1721       0.1488
+    KBRD               all 0.9700              Cat-FairCo               0                 18      3.4206           2.4992             2.2044         2.0545     1.3661         0.6744                     0.2158       0.1097
+    KBRD               all 0.9700         Cat-FairCo + KG               0                 18      3.4206           2.2698             1.9880         1.7020     1.7186         0.6696                     0.1640       0.1664
+    KBRD               all 0.9700           Global-FairCo               0                 18      3.4206           2.7393             2.7213         2.6052     0.8154         0.8355                     0.0221       0.1424
+    KBRD               all 0.9700               xQuAD-Cat               0                 18      3.4206           3.1735             3.1552         3.0697     0.3509         0.7042                     0.0521       0.2438
+    KBRD               all 0.9700               xQuAD-Pop               0                 18      3.4206           3.2151             3.1994         3.0324     0.3882         0.5295                     0.0405       0.4301
+    KBRD               all 0.9500      Relative shortfall               0                 18      3.4206           2.3523             2.0315         1.8615     1.5591         0.6852                     0.2058       0.1090
+    KBRD               all 0.9500 Relative shortfall + KG               0                 18      3.4206           1.8775             1.6010         1.2688     2.1518         0.7171                     0.1285       0.1544
+    KBRD               all 0.9500              Cat-FairCo               0                 18      3.4206           2.3316             2.0522         1.8406     1.5800         0.6893                     0.1768       0.1339
+    KBRD               all 0.9500         Cat-FairCo + KG               0                 18      3.4206           1.9420             1.6861         1.3461     2.0745         0.7127                     0.1234       0.1639
+    KBRD               all 0.9500           Global-FairCo               0                 18      3.4206           2.5069             2.4692         2.3057     1.1149         0.8196                     0.0338       0.1467
+    KBRD               all 0.9500               xQuAD-Cat               0                 18      3.4206           3.1735             3.1552         3.0697     0.3509         0.7042                     0.0521       0.2438
+    KBRD               all 0.9500               xQuAD-Pop               0                 18      3.4206           3.1184             3.0959         2.8654     0.5552         0.5444                     0.0405       0.4151
+    KBRD near_flat_removed 0.9900      Relative shortfall               0                 18      3.4058           3.2176             3.1961         3.1324     0.2734         0.6883                     0.0786       0.2331
+    KBRD near_flat_removed 0.9900 Relative shortfall + KG               0                 18      3.4058           2.6793             2.6121         2.2804     1.1254         0.6456                     0.0597       0.2947
+    KBRD near_flat_removed 0.9900              Cat-FairCo               0                 18      3.4058           3.1101             3.0799         2.9530     0.4528         0.6530                     0.0667       0.2802
+    KBRD near_flat_removed 0.9900         Cat-FairCo + KG               0                 18      3.4058           2.9031             2.8494         2.5496     0.8562         0.5871                     0.0627       0.3501
+    KBRD near_flat_removed 0.9900           Global-FairCo               0                 18      3.4058           3.1733             3.1622         3.0702     0.3356         0.6928                     0.0331       0.2741
+    KBRD near_flat_removed 0.9900               xQuAD-Cat               0                 18      3.4058           3.3429             3.3385         3.3076     0.0982         0.6405                     0.0444       0.3151
+    KBRD near_flat_removed 0.9900               xQuAD-Pop               0                 18      3.4058           3.3057             3.2987         3.2095     0.1963         0.5098                     0.0359       0.4542
+    KBRD near_flat_removed 0.9800      Relative shortfall               0                 18      3.4058           3.1275             3.0993         2.9941     0.4117         0.6760                     0.0685       0.2555
+    KBRD near_flat_removed 0.9800 Relative shortfall + KG               0                 18      3.4058           2.5681             2.4790         2.0849     1.3209         0.6342                     0.0674       0.2983
+    KBRD near_flat_removed 0.9800              Cat-FairCo               0                 18      3.4058           2.9553             2.9089         2.7090     0.6968         0.6466                     0.0665       0.2869
+    KBRD near_flat_removed 0.9800         Cat-FairCo + KG               0                 18      3.4058           2.7707             2.7231         2.4032     1.0026         0.6334                     0.0475       0.3191
+    KBRD near_flat_removed 0.9800           Global-FairCo               0                 18      3.4058           2.9979             2.9740         2.8321     0.5737         0.7110                     0.0416       0.2474
+    KBRD near_flat_removed 0.9800               xQuAD-Cat               0                 18      3.4058           3.2846             3.2681         3.2035     0.2023         0.5991                     0.0814       0.3194
+    KBRD near_flat_removed 0.9800               xQuAD-Pop               0                 18      3.4058           3.2582             3.2468         3.1198     0.2860         0.5162                     0.0399       0.4438
+    KBRD near_flat_removed 0.9700      Relative shortfall               0                 18      3.4058           2.8712             2.8209         2.6226     0.7832         0.6826                     0.0641       0.2532
+    KBRD near_flat_removed 0.9700 Relative shortfall + KG               0                 18      3.4058           2.3028             2.2170         1.7650     1.6408         0.6722                     0.0523       0.2754
+    KBRD near_flat_removed 0.9700              Cat-FairCo               0                 18      3.4058           2.8697             2.8166         2.5989     0.8069         0.6644                     0.0658       0.2698
+    KBRD near_flat_removed 0.9700         Cat-FairCo + KG               0                 18      3.4058           2.4933             2.4281         2.0413     1.3645         0.6687                     0.0478       0.2835
+    KBRD near_flat_removed 0.9700           Global-FairCo               0                 18      3.4058           2.8499             2.8216         2.6661     0.7397         0.7515                     0.0383       0.2102
+    KBRD near_flat_removed 0.9700               xQuAD-Cat               0                 18      3.4058           3.2035             3.1839         3.0943     0.3115         0.6495                     0.0629       0.2877
+    KBRD near_flat_removed 0.9700               xQuAD-Pop               0                 18      3.4058           3.1728             3.1535         2.9590     0.4468         0.5215                     0.0432       0.4353
+    KBRD near_flat_removed 0.9500      Relative shortfall               0                 18      3.4058           2.6250             2.5555         2.3022     1.1036         0.7076                     0.0630       0.2295
+    KBRD near_flat_removed 0.9500 Relative shortfall + KG               0                 18      3.4058           2.1280             2.0380         1.5866     1.8192         0.7024                     0.0495       0.2481
+    KBRD near_flat_removed 0.9500              Cat-FairCo               0                 18      3.4058           2.5492             2.4776         2.1909     1.2149         0.7051                     0.0590       0.2360
+    KBRD near_flat_removed 0.9500         Cat-FairCo + KG               0                 18      3.4058           2.1518             2.0574         1.6073     1.7985         0.6973                     0.0525       0.2503
+    KBRD near_flat_removed 0.9500           Global-FairCo               0                 18      3.4058           2.5914             2.5448         2.3628     1.0430         0.7808                     0.0447       0.1745
+    KBRD near_flat_removed 0.9500               xQuAD-Cat               0                 18      3.4058           3.0454             3.0219         2.8872     0.5186         0.6950                     0.0452       0.2598
+    KBRD near_flat_removed 0.9500               xQuAD-Pop               0                 18      3.4058           3.1105             3.0865         2.8578     0.5480         0.5389                     0.0437       0.4174
+
+THETA_MIN
+ backbone             turns      r                        contrast              metric      x      y  difference      lo      hi
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo      mean_theta_min 0.0605 0.0813     -0.0208 -0.0379 -0.0089
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo     worst_theta_min 0.0033 0.0055     -0.0022 -0.0069  0.0004
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell 4.4538 4.3811      0.0727  0.0298  0.1768
+    KGSF               all 0.9900   Relative shortfall - Backbone      mean_theta_min 0.0605 0.0505      0.0100  0.0021  0.0138
+    KGSF               all 0.9900   Relative shortfall - Backbone     worst_theta_min 0.0033 0.0018      0.0016  0.0000  0.0037
+    KGSF               all 0.9900   Relative shortfall - Backbone theta_smallest_cell 4.4538 4.5304     -0.0766 -0.1133 -0.0179
+    KGSF               all 0.9900           Cat-FairCo - Backbone      mean_theta_min 0.0813 0.0505      0.0307  0.0176  0.0467
+    KGSF               all 0.9900           Cat-FairCo - Backbone     worst_theta_min 0.0055 0.0018      0.0037  0.0000  0.0075
+    KGSF               all 0.9900           Cat-FairCo - Backbone theta_smallest_cell 4.3811 4.5304     -0.1493 -0.2213 -0.1061
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo      mean_theta_min 0.0701 0.0875     -0.0175 -0.0384 -0.0041
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo     worst_theta_min 0.0055 0.0070     -0.0015 -0.0037  0.0003
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell 4.3675 4.3526      0.0149 -0.0332  0.1505
+    KGSF               all 0.9800   Relative shortfall - Backbone      mean_theta_min 0.0701 0.0505      0.0195  0.0061  0.0319
+    KGSF               all 0.9800   Relative shortfall - Backbone     worst_theta_min 0.0055 0.0018      0.0037  0.0000  0.0063
+    KGSF               all 0.9800   Relative shortfall - Backbone theta_smallest_cell 4.3675 4.5304     -0.1629 -0.2262 -0.0748
+    KGSF               all 0.9800           Cat-FairCo - Backbone      mean_theta_min 0.0875 0.0505      0.0370  0.0194  0.0586
+    KGSF               all 0.9800           Cat-FairCo - Backbone     worst_theta_min 0.0070 0.0018      0.0052  0.0000  0.0087
+    KGSF               all 0.9800           Cat-FairCo - Backbone theta_smallest_cell 4.3526 4.5304     -0.1778 -0.2708 -0.1323
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo      mean_theta_min 0.0748 0.1036     -0.0287 -0.0448  0.0123
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo     worst_theta_min 0.0067 0.0070     -0.0003 -0.0074  0.0046
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell 4.3308 4.2781      0.0528 -0.0083  0.1970
+    KGSF               all 0.9700   Relative shortfall - Backbone      mean_theta_min 0.0748 0.0505      0.0243  0.0110  0.0368
+    KGSF               all 0.9700   Relative shortfall - Backbone     worst_theta_min 0.0067 0.0018      0.0049  0.0000  0.0073
+    KGSF               all 0.9700   Relative shortfall - Backbone theta_smallest_cell 4.3308 4.5304     -0.1996 -0.2677 -0.1137
+    KGSF               all 0.9700           Cat-FairCo - Backbone      mean_theta_min 0.1036 0.0505      0.0530  0.0151  0.0736
+    KGSF               all 0.9700           Cat-FairCo - Backbone     worst_theta_min 0.0070 0.0018      0.0052  0.0000  0.0107
+    KGSF               all 0.9700           Cat-FairCo - Backbone theta_smallest_cell 4.2781 4.5304     -0.2524 -0.3691 -0.1875
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo      mean_theta_min 0.1009 0.1196     -0.0187 -0.0334 -0.0053
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo     worst_theta_min 0.0102 0.0118     -0.0016 -0.0134  0.0000
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell 4.1100 4.1620     -0.0519 -0.1302  0.1118
+    KGSF               all 0.9500   Relative shortfall - Backbone      mean_theta_min 0.1009 0.0505      0.0504  0.0332  0.0726
+    KGSF               all 0.9500   Relative shortfall - Backbone     worst_theta_min 0.0102 0.0018      0.0084  0.0000  0.0144
+    KGSF               all 0.9500   Relative shortfall - Backbone theta_smallest_cell 4.1100 4.5304     -0.4204 -0.5313 -0.2749
+    KGSF               all 0.9500           Cat-FairCo - Backbone      mean_theta_min 0.1196 0.0505      0.0691  0.0446  0.0925
+    KGSF               all 0.9500           Cat-FairCo - Backbone     worst_theta_min 0.0118 0.0018      0.0100  0.0000  0.0190
+    KGSF               all 0.9500           Cat-FairCo - Backbone theta_smallest_cell 4.1620 4.5304     -0.3685 -0.4765 -0.2978
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo      mean_theta_min 0.0678 0.0883     -0.0205 -0.0289 -0.0115
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo     worst_theta_min 0.0068 0.0071     -0.0004 -0.0049  0.0044
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell 4.7088 4.7487     -0.0398 -0.0912  0.0161
+    KBRD               all 0.9900   Relative shortfall - Backbone      mean_theta_min 0.0678 0.0583      0.0095  0.0049  0.0144
+    KBRD               all 0.9900   Relative shortfall - Backbone     worst_theta_min 0.0068 0.0044      0.0024  0.0000  0.0063
+    KBRD               all 0.9900   Relative shortfall - Backbone theta_smallest_cell 4.7088 4.8734     -0.1646 -0.2262 -0.1319
+    KBRD               all 0.9900           Cat-FairCo - Backbone      mean_theta_min 0.0883 0.0583      0.0300  0.0222  0.0374
+    KBRD               all 0.9900           Cat-FairCo - Backbone     worst_theta_min 0.0071 0.0044      0.0028  0.0000  0.0069
+    KBRD               all 0.9900           Cat-FairCo - Backbone theta_smallest_cell 4.7487 4.8734     -0.1247 -0.1931 -0.0922
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo      mean_theta_min 0.1947 0.1760      0.0186 -0.0017  0.0596
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo     worst_theta_min 0.1027 0.0237      0.0789 -0.0414  0.1057
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell 4.1868 4.1702      0.0166 -0.0611  0.1083
+    KBRD               all 0.9800   Relative shortfall - Backbone      mean_theta_min 0.1947 0.0583      0.1364  0.1167  0.1611
+    KBRD               all 0.9800   Relative shortfall - Backbone     worst_theta_min 0.1027 0.0044      0.0983  0.0000  0.1159
+    KBRD               all 0.9800   Relative shortfall - Backbone theta_smallest_cell 4.1868 4.8734     -0.6866 -0.8766 -0.5756
+    KBRD               all 0.9800           Cat-FairCo - Backbone      mean_theta_min 0.1760 0.0583      0.1178  0.0891  0.1336
+    KBRD               all 0.9800           Cat-FairCo - Backbone     worst_theta_min 0.0237 0.0044      0.0194  0.0000  0.0504
+    KBRD               all 0.9800           Cat-FairCo - Backbone theta_smallest_cell 4.1702 4.8734     -0.7032 -0.9177 -0.5950
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo      mean_theta_min 0.2264 0.2326     -0.0062 -0.0278  0.0542
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo     worst_theta_min 0.1378 0.0335      0.1043 -0.0549  0.1618
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell 4.1196 3.9475      0.1721  0.0526  0.3405
+    KBRD               all 0.9700   Relative shortfall - Backbone      mean_theta_min 0.2264 0.0583      0.1681  0.1461  0.2123
+    KBRD               all 0.9700   Relative shortfall - Backbone     worst_theta_min 0.1378 0.0044      0.1334  0.0000  0.1766
+    KBRD               all 0.9700   Relative shortfall - Backbone theta_smallest_cell 4.1196 4.8734     -0.7538 -0.9370 -0.5716
+    KBRD               all 0.9700           Cat-FairCo - Backbone      mean_theta_min 0.2326 0.0583      0.1744  0.1200  0.2020
+    KBRD               all 0.9700           Cat-FairCo - Backbone     worst_theta_min 0.0335 0.0044      0.0291  0.0000  0.0667
+    KBRD               all 0.9700           Cat-FairCo - Backbone theta_smallest_cell 3.9475 4.8734     -0.9259 -1.0995 -0.7747
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo      mean_theta_min 0.2822 0.2738      0.0084 -0.0240  0.0590
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo     worst_theta_min 0.2284 0.0418      0.1866 -0.0459  0.2144
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell 3.8361 3.8002      0.0359 -0.0796  0.2712
+    KBRD               all 0.9500   Relative shortfall - Backbone      mean_theta_min 0.2822 0.0583      0.2239  0.1890  0.2550
+    KBRD               all 0.9500   Relative shortfall - Backbone     worst_theta_min 0.2284 0.0044      0.2240  0.0000  0.2356
+    KBRD               all 0.9500   Relative shortfall - Backbone theta_smallest_cell 3.8361 4.8734     -1.0373 -1.2182 -0.7941
+    KBRD               all 0.9500           Cat-FairCo - Backbone      mean_theta_min 0.2738 0.0583      0.2155  0.1613  0.2416
+    KBRD               all 0.9500           Cat-FairCo - Backbone     worst_theta_min 0.0418 0.0044      0.0374  0.0000  0.0819
+    KBRD               all 0.9500           Cat-FairCo - Backbone theta_smallest_cell 3.8002 4.8734     -1.0732 -1.2598 -0.9215
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo      mean_theta_min 0.0788 0.1228     -0.0441 -0.0558 -0.0150
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo     worst_theta_min 0.0089 0.0206     -0.0117 -0.0189  0.0044
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell 4.6884 4.5264      0.1619  0.0612  0.3823
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone      mean_theta_min 0.0788 0.0586      0.0202  0.0043  0.0302
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone     worst_theta_min 0.0089 0.0020      0.0068  0.0000  0.0106
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone theta_smallest_cell 4.6884 4.8655     -0.1771 -0.3203 -0.0004
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone      mean_theta_min 0.1228 0.0586      0.0642  0.0273  0.0771
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone     worst_theta_min 0.0206 0.0020      0.0186  0.0000  0.0248
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone theta_smallest_cell 4.5264 4.8655     -0.3391 -0.4905 -0.2279
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo      mean_theta_min 0.0915 0.1578     -0.0662 -0.0792 -0.0174
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo     worst_theta_min 0.0159 0.0369     -0.0210 -0.0378  0.0149
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell 4.6063 4.3926      0.2137  0.1227  0.4722
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone      mean_theta_min 0.0915 0.0586      0.0329  0.0095  0.0618
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone     worst_theta_min 0.0159 0.0020      0.0139  0.0000  0.0183
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone theta_smallest_cell 4.6063 4.8655     -0.2592 -0.3911 -0.0548
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone      mean_theta_min 0.1578 0.0586      0.0992  0.0603  0.1138
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone     worst_theta_min 0.0369 0.0020      0.0348  0.0000  0.0512
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone theta_smallest_cell 4.3926 4.8655     -0.4729 -0.6466 -0.3573
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo      mean_theta_min 0.1256 0.1764     -0.0508 -0.0599  0.0053
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo     worst_theta_min 0.0377 0.0393     -0.0016 -0.0263  0.0368
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell 4.3550 4.3055      0.0495 -0.0382  0.1702
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone      mean_theta_min 0.1256 0.0586      0.0670  0.0421  0.0960
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone     worst_theta_min 0.0377 0.0020      0.0357  0.0000  0.0447
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone theta_smallest_cell 4.3550 4.8655     -0.5105 -0.6603 -0.3396
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone      mean_theta_min 0.1764 0.0586      0.1178  0.0750  0.1331
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone     worst_theta_min 0.0393 0.0020      0.0373  0.0000  0.0592
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone theta_smallest_cell 4.3055 4.8655     -0.5600 -0.7208 -0.4308
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo      mean_theta_min 0.1710 0.2434     -0.0723 -0.0941 -0.0286
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo     worst_theta_min 0.0638 0.0452      0.0187 -0.0520  0.0638
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell 4.1628 4.0438      0.1191  0.0010  0.4058
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone      mean_theta_min 0.1710 0.0586      0.1124  0.0817  0.1386
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone     worst_theta_min 0.0638 0.0020      0.0618  0.0000  0.0780
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone theta_smallest_cell 4.1628 4.8655     -0.7027 -0.9054 -0.3745
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone      mean_theta_min 0.2434 0.0586      0.1848  0.1362  0.2073
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone     worst_theta_min 0.0452 0.0020      0.0431  0.0000  0.0894
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone theta_smallest_cell 4.0438 4.8655     -0.8217 -1.0016 -0.6535
+
+BY_LEVEL
+ backbone             turns      r                        contrast                 metric      x      y  difference      lo      hi
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo               theta_L1 0.0605 0.0813     -0.0208 -0.0406 -0.0116
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo           shortfall_L1 0.9395 0.9187      0.0208  0.0116  0.0398
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo               theta_L2 0.6640 0.6286      0.0354  0.0065  0.0849
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo           shortfall_L2 0.6285 0.6344     -0.0059 -0.0099 -0.0027
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo               theta_L3 4.5236 4.4649      0.0588  0.0226  0.1486
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 3.2670 2.9568      0.3102  0.0000  1.1852
+    KGSF               all 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.5236 4.4649      0.0588  0.0226  0.1486
+    KGSF               all 0.9900   Relative shortfall - Backbone               theta_L1 0.0605 0.0505      0.0100  0.0013  0.0136
+    KGSF               all 0.9900   Relative shortfall - Backbone           shortfall_L1 0.9395 0.9495     -0.0100 -0.0136 -0.0013
+    KGSF               all 0.9900   Relative shortfall - Backbone               theta_L2 0.6640 0.6361      0.0279  0.0148  0.0568
+    KGSF               all 0.9900   Relative shortfall - Backbone           shortfall_L2 0.6285 0.6643     -0.0358 -0.0429 -0.0299
+    KGSF               all 0.9900   Relative shortfall - Backbone               theta_L3 4.5236 4.6035     -0.0799 -0.1178 -0.0203
+    KGSF               all 0.9900   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9900   Relative shortfall - Backbone theta_smallest_cell_L2 3.2670 3.2874     -0.0204 -0.1049  0.2379
+    KGSF               all 0.9900   Relative shortfall - Backbone theta_smallest_cell_L3 4.5236 4.6035     -0.0799 -0.1178 -0.0203
+    KGSF               all 0.9900           Cat-FairCo - Backbone               theta_L1 0.0813 0.0505      0.0307  0.0200  0.0476
+    KGSF               all 0.9900           Cat-FairCo - Backbone           shortfall_L1 0.9187 0.9495     -0.0307 -0.0476 -0.0200
+    KGSF               all 0.9900           Cat-FairCo - Backbone               theta_L2 0.6286 0.6361     -0.0075 -0.0488  0.0313
+    KGSF               all 0.9900           Cat-FairCo - Backbone           shortfall_L2 0.6344 0.6643     -0.0299 -0.0367 -0.0234
+    KGSF               all 0.9900           Cat-FairCo - Backbone               theta_L3 4.4649 4.6035     -0.1387 -0.2050 -0.1031
+    KGSF               all 0.9900           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9900           Cat-FairCo - Backbone theta_smallest_cell_L2 2.9568 3.2874     -0.3307 -1.1064  0.0000
+    KGSF               all 0.9900           Cat-FairCo - Backbone theta_smallest_cell_L3 4.4649 4.6035     -0.1387 -0.2050 -0.1031
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo               theta_L1 0.0701 0.0887     -0.0186 -0.0487 -0.0102
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo           shortfall_L1 0.9299 0.9113      0.0186  0.0102  0.0444
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo               theta_L2 0.6964 0.6268      0.0696  0.0358  0.1451
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo           shortfall_L2 0.5937 0.6311     -0.0373 -0.0497 -0.0315
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo               theta_L3 4.4396 4.4409     -0.0014 -0.0457  0.1135
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 3.1431 2.8511      0.2920  0.0000  1.6821
+    KGSF               all 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.4396 4.4409     -0.0014 -0.0457  0.1135
+    KGSF               all 0.9800   Relative shortfall - Backbone               theta_L1 0.0701 0.0505      0.0195  0.0060  0.0312
+    KGSF               all 0.9800   Relative shortfall - Backbone           shortfall_L1 0.9299 0.9495     -0.0195 -0.0312 -0.0061
+    KGSF               all 0.9800   Relative shortfall - Backbone               theta_L2 0.6964 0.6361      0.0603  0.0260  0.1024
+    KGSF               all 0.9800   Relative shortfall - Backbone           shortfall_L2 0.5937 0.6643     -0.0706 -0.0807 -0.0616
+    KGSF               all 0.9800   Relative shortfall - Backbone               theta_L3 4.4396 4.6035     -0.1640 -0.2234 -0.0769
+    KGSF               all 0.9800   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9800   Relative shortfall - Backbone theta_smallest_cell_L2 3.1431 3.2874     -0.1443 -0.6697  0.3782
+    KGSF               all 0.9800   Relative shortfall - Backbone theta_smallest_cell_L3 4.4396 4.6035     -0.1640 -0.2234 -0.0769
+    KGSF               all 0.9800           Cat-FairCo - Backbone               theta_L1 0.0887 0.0505      0.0381  0.0251  0.0643
+    KGSF               all 0.9800           Cat-FairCo - Backbone           shortfall_L1 0.9113 0.9495     -0.0381 -0.0623 -0.0250
+    KGSF               all 0.9800           Cat-FairCo - Backbone               theta_L2 0.6268 0.6361     -0.0093 -0.0757  0.0319
+    KGSF               all 0.9800           Cat-FairCo - Backbone           shortfall_L2 0.6311 0.6643     -0.0332 -0.0406 -0.0238
+    KGSF               all 0.9800           Cat-FairCo - Backbone               theta_L3 4.4409 4.6035     -0.1626 -0.2289 -0.1268
+    KGSF               all 0.9800           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9800           Cat-FairCo - Backbone theta_smallest_cell_L2 2.8511 3.2874     -0.4364 -1.6779  0.0000
+    KGSF               all 0.9800           Cat-FairCo - Backbone theta_smallest_cell_L3 4.4409 4.6035     -0.1626 -0.2289 -0.1268
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo               theta_L1 0.0748 0.1061     -0.0312 -0.0693 -0.0170
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo           shortfall_L1 0.9252 0.8939      0.0312  0.0169  0.0535
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo               theta_L2 0.7109 0.6077      0.1032  0.0608  0.2046
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo           shortfall_L2 0.5791 0.6223     -0.0432 -0.0986 -0.0370
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo               theta_L3 4.4032 4.3840      0.0193 -0.0369  0.1389
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 3.1002 2.4778      0.6224  0.0000  2.4306
+    KGSF               all 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.4032 4.3840      0.0193 -0.0369  0.1389
+    KGSF               all 0.9700   Relative shortfall - Backbone               theta_L1 0.0748 0.0505      0.0243  0.0116  0.0361
+    KGSF               all 0.9700   Relative shortfall - Backbone           shortfall_L1 0.9252 0.9495     -0.0243 -0.0361 -0.0118
+    KGSF               all 0.9700   Relative shortfall - Backbone               theta_L2 0.7109 0.6361      0.0748  0.0410  0.1151
+    KGSF               all 0.9700   Relative shortfall - Backbone           shortfall_L2 0.5791 0.6643     -0.0852 -0.0962 -0.0759
+    KGSF               all 0.9700   Relative shortfall - Backbone               theta_L3 4.4032 4.6035     -0.2003 -0.2620 -0.1111
+    KGSF               all 0.9700   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9700   Relative shortfall - Backbone theta_smallest_cell_L2 3.1002 3.2874     -0.1872 -0.7348  0.2495
+    KGSF               all 0.9700   Relative shortfall - Backbone theta_smallest_cell_L3 4.4032 4.6035     -0.2003 -0.2620 -0.1111
+    KGSF               all 0.9700           Cat-FairCo - Backbone               theta_L1 0.1061 0.0505      0.0556  0.0360  0.0931
+    KGSF               all 0.9700           Cat-FairCo - Backbone           shortfall_L1 0.8939 0.9495     -0.0556 -0.0806 -0.0359
+    KGSF               all 0.9700           Cat-FairCo - Backbone               theta_L2 0.6077 0.6361     -0.0284 -0.1261  0.0261
+    KGSF               all 0.9700           Cat-FairCo - Backbone           shortfall_L2 0.6223 0.6643     -0.0420 -0.0501  0.0120
+    KGSF               all 0.9700           Cat-FairCo - Backbone               theta_L3 4.3840 4.6035     -0.2196 -0.2930 -0.1674
+    KGSF               all 0.9700           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9700           Cat-FairCo - Backbone theta_smallest_cell_L2 2.4778 3.2874     -0.8096 -2.6271  0.0000
+    KGSF               all 0.9700           Cat-FairCo - Backbone theta_smallest_cell_L3 4.3840 4.6035     -0.2196 -0.2930 -0.1674
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo               theta_L1 0.1009 0.1263     -0.0254 -0.0420 -0.0159
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo           shortfall_L1 0.8991 0.8737      0.0254  0.0159  0.0404
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo               theta_L2 0.8066 0.6467      0.1599  0.1195  0.2069
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo           shortfall_L2 0.4667 0.5903     -0.1235 -0.1468 -0.1088
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo               theta_L3 4.1831 4.2570     -0.0739 -0.1509  0.0989
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 2.8685 2.5467      0.3218  0.0000  0.8690
+    KGSF               all 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.1831 4.2570     -0.0739 -0.1509  0.0989
+    KGSF               all 0.9500   Relative shortfall - Backbone               theta_L1 0.1009 0.0505      0.0504  0.0343  0.0747
+    KGSF               all 0.9500   Relative shortfall - Backbone           shortfall_L1 0.8991 0.9495     -0.0504 -0.0744 -0.0345
+    KGSF               all 0.9500   Relative shortfall - Backbone               theta_L2 0.8066 0.6361      0.1705  0.1048  0.2255
+    KGSF               all 0.9500   Relative shortfall - Backbone           shortfall_L2 0.4667 0.6643     -0.1976 -0.2223 -0.1763
+    KGSF               all 0.9500   Relative shortfall - Backbone               theta_L3 4.1831 4.6035     -0.4205 -0.5172 -0.2638
+    KGSF               all 0.9500   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9500   Relative shortfall - Backbone theta_smallest_cell_L2 2.8685 3.2874     -0.4190 -1.4992  0.0152
+    KGSF               all 0.9500   Relative shortfall - Backbone theta_smallest_cell_L3 4.1831 4.6035     -0.4205 -0.5172 -0.2638
+    KGSF               all 0.9500           Cat-FairCo - Backbone               theta_L1 0.1263 0.0505      0.0758  0.0555  0.1045
+    KGSF               all 0.9500           Cat-FairCo - Backbone           shortfall_L1 0.8737 0.9495     -0.0758 -0.1010 -0.0555
+    KGSF               all 0.9500           Cat-FairCo - Backbone               theta_L2 0.6467 0.6361      0.0106 -0.0623  0.0669
+    KGSF               all 0.9500           Cat-FairCo - Backbone           shortfall_L2 0.5903 0.6643     -0.0740 -0.0849 -0.0521
+    KGSF               all 0.9500           Cat-FairCo - Backbone               theta_L3 4.2570 4.6035     -0.3466 -0.4318 -0.2912
+    KGSF               all 0.9500           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KGSF               all 0.9500           Cat-FairCo - Backbone theta_smallest_cell_L2 2.5467 3.2874     -0.7407 -1.9258  0.0000
+    KGSF               all 0.9500           Cat-FairCo - Backbone theta_smallest_cell_L3 4.2570 4.6035     -0.3466 -0.4318 -0.2912
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo               theta_L1 0.0678 0.0888     -0.0210 -0.0328 -0.0156
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo           shortfall_L1 0.9322 0.9112      0.0210  0.0156  0.0328
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo               theta_L2 0.5090 0.4119      0.0971  0.0779  0.1503
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo           shortfall_L2 0.6684 0.7535     -0.0850 -0.1025 -0.0731
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo               theta_L3 4.7990 4.8412     -0.0422 -0.0958  0.0170
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 3.1758 3.1758      0.0000  0.0000  0.0000
+    KBRD               all 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.7990 4.8412     -0.0422 -0.0958  0.0170
+    KBRD               all 0.9900   Relative shortfall - Backbone               theta_L1 0.0678 0.0586      0.0091  0.0039  0.0125
+    KBRD               all 0.9900   Relative shortfall - Backbone           shortfall_L1 0.9322 0.9414     -0.0091 -0.0125 -0.0039
+    KBRD               all 0.9900   Relative shortfall - Backbone               theta_L2 0.5090 0.4048      0.1042  0.0854  0.1479
+    KBRD               all 0.9900   Relative shortfall - Backbone           shortfall_L2 0.6684 0.7643     -0.0959 -0.1134 -0.0831
+    KBRD               all 0.9900   Relative shortfall - Backbone               theta_L3 4.7990 4.9733     -0.1743 -0.2384 -0.1393
+    KBRD               all 0.9900   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD               all 0.9900   Relative shortfall - Backbone theta_smallest_cell_L2 3.1758 3.1743      0.0015  0.0000  0.0044
+    KBRD               all 0.9900   Relative shortfall - Backbone theta_smallest_cell_L3 4.7990 4.9733     -0.1743 -0.2384 -0.1393
+    KBRD               all 0.9900           Cat-FairCo - Backbone               theta_L1 0.0888 0.0586      0.0302  0.0233  0.0412
+    KBRD               all 0.9900           Cat-FairCo - Backbone           shortfall_L1 0.9112 0.9414     -0.0302 -0.0412 -0.0233
+    KBRD               all 0.9900           Cat-FairCo - Backbone               theta_L2 0.4119 0.4048      0.0071 -0.0088  0.0131
+    KBRD               all 0.9900           Cat-FairCo - Backbone           shortfall_L2 0.7535 0.7643     -0.0109 -0.0140 -0.0077
+    KBRD               all 0.9900           Cat-FairCo - Backbone               theta_L3 4.8412 4.9733     -0.1322 -0.2043 -0.0976
+    KBRD               all 0.9900           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD               all 0.9900           Cat-FairCo - Backbone theta_smallest_cell_L2 3.1758 3.1743      0.0015  0.0000  0.0044
+    KBRD               all 0.9900           Cat-FairCo - Backbone theta_smallest_cell_L3 4.8412 4.9733     -0.1322 -0.2043 -0.0976
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo               theta_L1 0.1951 0.2549     -0.0598 -0.0820 -0.0426
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo           shortfall_L1 0.8049 0.7451      0.0598  0.0426  0.0813
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo               theta_L2 0.5699 0.3965      0.1734  0.1202  0.2493
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo           shortfall_L2 0.6083 0.7422     -0.1339 -0.1663 -0.1115
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo               theta_L3 4.2483 4.2460      0.0023 -0.0708  0.0999
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0125  0.0000
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 3.1407 2.8821      0.2585  0.0000  0.4711
+    KBRD               all 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.2483 4.2460      0.0023 -0.0708  0.0999
+    KBRD               all 0.9800   Relative shortfall - Backbone               theta_L1 0.1951 0.0586      0.1365  0.1164  0.1623
+    KBRD               all 0.9800   Relative shortfall - Backbone           shortfall_L1 0.8049 0.9414     -0.1365 -0.1617 -0.1164
+    KBRD               all 0.9800   Relative shortfall - Backbone               theta_L2 0.5699 0.4048      0.1651  0.1173  0.2415
+    KBRD               all 0.9800   Relative shortfall - Backbone           shortfall_L2 0.6083 0.7643     -0.1561 -0.1892 -0.1340
+    KBRD               all 0.9800   Relative shortfall - Backbone               theta_L3 4.2483 4.9733     -0.7250 -0.9224 -0.6061
+    KBRD               all 0.9800   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD               all 0.9800   Relative shortfall - Backbone theta_smallest_cell_L2 3.1407 3.1743     -0.0336 -0.0994  0.0000
+    KBRD               all 0.9800   Relative shortfall - Backbone theta_smallest_cell_L3 4.2483 4.9733     -0.7250 -0.9224 -0.6061
+    KBRD               all 0.9800           Cat-FairCo - Backbone               theta_L1 0.2549 0.0586      0.1963  0.1730  0.2270
+    KBRD               all 0.9800           Cat-FairCo - Backbone           shortfall_L1 0.7451 0.9414     -0.1963 -0.2258 -0.1730
+    KBRD               all 0.9800           Cat-FairCo - Backbone               theta_L2 0.3965 0.4048     -0.0084 -0.0409  0.0213
+    KBRD               all 0.9800           Cat-FairCo - Backbone           shortfall_L2 0.7422 0.7643     -0.0221 -0.0316 -0.0121
+    KBRD               all 0.9800           Cat-FairCo - Backbone               theta_L3 4.2460 4.9733     -0.7274 -0.9555 -0.6195
+    KBRD               all 0.9800           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0175
+    KBRD               all 0.9800           Cat-FairCo - Backbone theta_smallest_cell_L2 2.8821 3.1743     -0.2922 -0.4711  0.0000
+    KBRD               all 0.9800           Cat-FairCo - Backbone theta_smallest_cell_L3 4.2460 4.9733     -0.7274 -0.9555 -0.6195
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo               theta_L1 0.2309 0.3054     -0.0745 -0.1016 -0.0470
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo           shortfall_L1 0.7691 0.6946      0.0745  0.0469  0.0980
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo               theta_L2 0.5624 0.4074      0.1550  0.0817  0.2303
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo           shortfall_L2 0.6134 0.6947     -0.0813 -0.1229 -0.0602
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo               theta_L3 4.1735 4.0310      0.1425  0.0312  0.3247
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0588  0.0000
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 3.2034 2.5281      0.6753  0.0000  1.1384
+    KBRD               all 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.1735 4.0310      0.1425  0.0312  0.3247
+    KBRD               all 0.9700   Relative shortfall - Backbone               theta_L1 0.2309 0.0586      0.1722  0.1242  0.1990
+    KBRD               all 0.9700   Relative shortfall - Backbone           shortfall_L1 0.7691 0.9414     -0.1722 -0.1990 -0.1424
+    KBRD               all 0.9700   Relative shortfall - Backbone               theta_L2 0.5624 0.4048      0.1576  0.1057  0.2891
+    KBRD               all 0.9700   Relative shortfall - Backbone           shortfall_L2 0.6134 0.7643     -0.1509 -0.2108 -0.1289
+    KBRD               all 0.9700   Relative shortfall - Backbone               theta_L3 4.1735 4.9733     -0.7998 -0.9910 -0.6294
+    KBRD               all 0.9700   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD               all 0.9700   Relative shortfall - Backbone theta_smallest_cell_L2 3.2034 3.1743      0.0291 -0.0457  2.1476
+    KBRD               all 0.9700   Relative shortfall - Backbone theta_smallest_cell_L3 4.1735 4.9733     -0.7998 -0.9910 -0.6294
+    KBRD               all 0.9700           Cat-FairCo - Backbone               theta_L1 0.3054 0.0586      0.2468  0.1995  0.2776
+    KBRD               all 0.9700           Cat-FairCo - Backbone           shortfall_L1 0.6946 0.9414     -0.2468 -0.2770 -0.2090
+    KBRD               all 0.9700           Cat-FairCo - Backbone               theta_L2 0.4074 0.4048      0.0026 -0.0398  0.1305
+    KBRD               all 0.9700           Cat-FairCo - Backbone           shortfall_L2 0.6947 0.7643     -0.0697 -0.1279 -0.0540
+    KBRD               all 0.9700           Cat-FairCo - Backbone               theta_L3 4.0310 4.9733     -0.9423 -1.1327 -0.8373
+    KBRD               all 0.9700           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0588
+    KBRD               all 0.9700           Cat-FairCo - Backbone theta_smallest_cell_L2 2.5281 3.1743     -0.6462 -1.1384  1.5206
+    KBRD               all 0.9700           Cat-FairCo - Backbone theta_smallest_cell_L3 4.0310 4.9733     -0.9423 -1.1327 -0.8373
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo               theta_L1 0.2840 0.3437     -0.0597 -0.1182 -0.0389
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo           shortfall_L1 0.7160 0.6563      0.0597  0.0386  0.1029
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo               theta_L2 0.6174 0.4324      0.1849  0.1240  0.3371
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo           shortfall_L2 0.5222 0.6530     -0.1308 -0.1933 -0.1069
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo               theta_L3 3.8966 3.8845      0.0121 -0.1025  0.2251
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0588  0.0000
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 2.8069 2.3667      0.4402  0.0000  2.8898
+    KBRD               all 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 3.8966 3.8845      0.0121 -0.1025  0.2251
+    KBRD               all 0.9500   Relative shortfall - Backbone               theta_L1 0.2840 0.0586      0.2253  0.1519  0.2556
+    KBRD               all 0.9500   Relative shortfall - Backbone           shortfall_L1 0.7160 0.9414     -0.2253 -0.2556 -0.1728
+    KBRD               all 0.9500   Relative shortfall - Backbone               theta_L2 0.6174 0.4048      0.2125  0.1505  0.4054
+    KBRD               all 0.9500   Relative shortfall - Backbone           shortfall_L2 0.5222 0.7643     -0.2421 -0.3038 -0.2093
+    KBRD               all 0.9500   Relative shortfall - Backbone               theta_L3 3.8966 4.9733     -1.0767 -1.2578 -0.8904
+    KBRD               all 0.9500   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD               all 0.9500   Relative shortfall - Backbone theta_smallest_cell_L2 2.8069 3.1743     -0.3675 -0.8385  2.9365
+    KBRD               all 0.9500   Relative shortfall - Backbone theta_smallest_cell_L3 3.8966 4.9733     -1.0767 -1.2578 -0.8904
+    KBRD               all 0.9500           Cat-FairCo - Backbone               theta_L1 0.3437 0.0586      0.2851  0.2390  0.3199
+    KBRD               all 0.9500           Cat-FairCo - Backbone           shortfall_L1 0.6563 0.9414     -0.2851 -0.3175 -0.2484
+    KBRD               all 0.9500           Cat-FairCo - Backbone               theta_L2 0.4324 0.4048      0.0276 -0.0383  0.1488
+    KBRD               all 0.9500           Cat-FairCo - Backbone           shortfall_L2 0.6530 0.7643     -0.1113 -0.1659 -0.0588
+    KBRD               all 0.9500           Cat-FairCo - Backbone               theta_L3 3.8845 4.9733     -1.0888 -1.2814 -0.9739
+    KBRD               all 0.9500           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0588
+    KBRD               all 0.9500           Cat-FairCo - Backbone theta_smallest_cell_L2 2.3667 3.1743     -0.8077 -1.4133  1.2525
+    KBRD               all 0.9500           Cat-FairCo - Backbone theta_smallest_cell_L3 3.8845 4.9733     -1.0888 -1.2814 -0.9739
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo               theta_L1 0.0788 0.1240     -0.0453 -0.0610 -0.0266
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo           shortfall_L1 0.9212 0.8760      0.0453  0.0266  0.0607
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo               theta_L2 0.4638 0.3975      0.0663  0.0248  0.0846
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo           shortfall_L2 0.6901 0.7191     -0.0291 -0.0374 -0.0179
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo               theta_L3 4.7942 4.6485      0.1457  0.0526  0.3847
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0588  0.0000
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 2.8888 2.4515      0.4373  0.0000  0.6912
+    KBRD near_flat_removed 0.9900 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.7942 4.6485      0.1457  0.0526  0.3847
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone               theta_L1 0.0788 0.0591      0.0197  0.0046  0.0296
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone           shortfall_L1 0.9212 0.9409     -0.0197 -0.0294 -0.0046
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone               theta_L2 0.4638 0.4100      0.0538  0.0315  0.0872
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone           shortfall_L2 0.6901 0.7591     -0.0691 -0.0799 -0.0555
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone               theta_L3 4.7942 4.9650     -0.1708 -0.3243  0.0154
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone theta_smallest_cell_L2 2.8888 3.1743     -0.2855 -0.4635  0.0000
+    KBRD near_flat_removed 0.9900   Relative shortfall - Backbone theta_smallest_cell_L3 4.7942 4.9650     -0.1708 -0.3243  0.0154
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone               theta_L1 0.1240 0.0591      0.0650  0.0388  0.0826
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone           shortfall_L1 0.8760 0.9409     -0.0650 -0.0813 -0.0388
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone               theta_L2 0.3975 0.4100     -0.0126 -0.0432  0.0472
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone           shortfall_L2 0.7191 0.7591     -0.0400 -0.0490 -0.0314
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone               theta_L3 4.6485 4.9650     -0.3165 -0.4827 -0.2202
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0588
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone theta_smallest_cell_L2 2.4515 3.1743     -0.7228 -1.1546  0.0000
+    KBRD near_flat_removed 0.9900           Cat-FairCo - Backbone theta_smallest_cell_L3 4.6485 4.9650     -0.3165 -0.4827 -0.2202
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo               theta_L1 0.0915 0.1600     -0.0684 -0.1144 -0.0546
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo           shortfall_L1 0.9085 0.8400      0.0684  0.0546  0.0942
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo               theta_L2 0.4873 0.4171      0.0702  0.0360  0.1806
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo           shortfall_L2 0.6537 0.6844     -0.0308 -0.0912 -0.0180
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo               theta_L3 4.7185 4.5068      0.2118  0.1194  0.4617
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0588  0.0000
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 2.6983 2.4515      0.2468  0.0000  2.1476
+    KBRD near_flat_removed 0.9800 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.7185 4.5068      0.2118  0.1194  0.4617
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone               theta_L1 0.0915 0.0591      0.0325 -0.0248  0.0468
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone           shortfall_L1 0.9085 0.9409     -0.0325 -0.0467  0.0045
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone               theta_L2 0.4873 0.4100      0.0773  0.0437  0.2218
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone           shortfall_L2 0.6537 0.7591     -0.1054 -0.1633 -0.0890
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone               theta_L3 4.7185 4.9650     -0.2465 -0.3936 -0.0685
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone theta_smallest_cell_L2 2.6983 3.1743     -0.4760 -0.9187  2.1476
+    KBRD near_flat_removed 0.9800   Relative shortfall - Backbone theta_smallest_cell_L3 4.7185 4.9650     -0.2465 -0.3936 -0.0685
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone               theta_L1 0.1600 0.0591      0.1009  0.0739  0.1237
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone           shortfall_L1 0.8400 0.9409     -0.1009 -0.1207 -0.0739
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone               theta_L2 0.4171 0.4100      0.0071 -0.0485  0.0741
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone           shortfall_L2 0.6844 0.7591     -0.0747 -0.0880 -0.0306
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone               theta_L3 4.5068 4.9650     -0.4582 -0.6424 -0.3533
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0588
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone theta_smallest_cell_L2 2.4515 3.1743     -0.7228 -1.1546  0.0000
+    KBRD near_flat_removed 0.9800           Cat-FairCo - Backbone theta_smallest_cell_L3 4.5068 4.9650     -0.4582 -0.6424 -0.3533
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo               theta_L1 0.1256 0.1799     -0.0542 -0.0986 -0.0411
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo           shortfall_L1 0.8744 0.8201      0.0542  0.0407  0.0765
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo               theta_L2 0.5767 0.4131      0.1636  0.1280  0.2817
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo           shortfall_L2 0.5614 0.6762     -0.1148 -0.1752 -0.0939
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo               theta_L3 4.4494 4.4200      0.0294 -0.0557  0.1049
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0370  0.0000
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 2.7508 2.3590      0.3918  0.0000  2.4846
+    KBRD near_flat_removed 0.9700 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.4494 4.4200      0.0294 -0.0557  0.1049
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone               theta_L1 0.1256 0.0591      0.0665  0.0055  0.0840
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone           shortfall_L1 0.8744 0.9409     -0.0665 -0.0836 -0.0271
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone               theta_L2 0.5767 0.4100      0.1667  0.1212  0.3265
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone           shortfall_L2 0.5614 0.7591     -0.1977 -0.2531 -0.1702
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone               theta_L3 4.4494 4.9650     -0.5156 -0.6853 -0.4234
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone theta_smallest_cell_L2 2.7508 3.1743     -0.4235 -0.8794  2.4846
+    KBRD near_flat_removed 0.9700   Relative shortfall - Backbone theta_smallest_cell_L3 4.4494 4.9650     -0.5156 -0.6853 -0.4234
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone               theta_L1 0.1799 0.0591      0.1208  0.0907  0.1434
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone           shortfall_L1 0.8201 0.9409     -0.1208 -0.1418 -0.0905
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone               theta_L2 0.4131 0.4100      0.0031 -0.0486  0.0791
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone           shortfall_L2 0.6762 0.7591     -0.0829 -0.0967 -0.0392
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone               theta_L3 4.4200 4.9650     -0.5449 -0.7161 -0.4286
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0588
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone theta_smallest_cell_L2 2.3590 3.1743     -0.8153 -1.2875  0.0000
+    KBRD near_flat_removed 0.9700           Cat-FairCo - Backbone theta_smallest_cell_L3 4.4200 4.9650     -0.5449 -0.7161 -0.4286
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo               theta_L1 0.1710 0.2578     -0.0868 -0.1346 -0.0667
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo           shortfall_L1 0.8290 0.7422      0.0868  0.0672  0.1221
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo               theta_L2 0.6257 0.4400      0.1858  0.1289  0.2992
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo           shortfall_L2 0.4903 0.6470     -0.1568 -0.2091 -0.1228
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo               theta_L3 4.2520 4.1491      0.1028 -0.0137  0.3818
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo           shortfall_L3 0.0000 0.0000      0.0000 -0.0588  0.0000
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell_L2 2.6477 2.2527      0.3949 -0.0285  2.1283
+    KBRD near_flat_removed 0.9500 Relative shortfall - Cat-FairCo theta_smallest_cell_L3 4.2520 4.1491      0.1028 -0.0137  0.3818
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone               theta_L1 0.1710 0.0591      0.1119  0.0505  0.1311
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone           shortfall_L1 0.8290 0.9409     -0.1119 -0.1311 -0.0703
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone               theta_L2 0.6257 0.4100      0.2157  0.1576  0.3737
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone           shortfall_L2 0.4903 0.7591     -0.2688 -0.3207 -0.2307
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone               theta_L3 4.2520 4.9650     -0.7130 -0.9323 -0.4073
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0000
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone theta_smallest_cell_L2 2.6477 3.1743     -0.5267 -1.0121  2.2613
+    KBRD near_flat_removed 0.9500   Relative shortfall - Backbone theta_smallest_cell_L3 4.2520 4.9650     -0.7130 -0.9323 -0.4073
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone               theta_L1 0.2578 0.0591      0.1987  0.1514  0.2267
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone           shortfall_L1 0.7422 0.9409     -0.1987 -0.2247 -0.1618
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone               theta_L2 0.4400 0.4100      0.0299 -0.0250  0.1501
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone           shortfall_L2 0.6470 0.7591     -0.1121 -0.1604 -0.0854
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone               theta_L3 4.1491 4.9650     -0.8158 -1.0046 -0.6758
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone           shortfall_L3 0.0000 0.0000      0.0000  0.0000  0.0588
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone theta_smallest_cell_L2 2.2527 3.1743     -0.9216 -1.5510  1.1627
+    KBRD near_flat_removed 0.9500           Cat-FairCo - Backbone theta_smallest_cell_L3 4.1491 4.9650     -0.8158 -1.0046 -0.6758
+runtime 171 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_14_tradeoff_ml

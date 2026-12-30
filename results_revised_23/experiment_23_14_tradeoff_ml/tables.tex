@@ -1,0 +1,54 @@
+\begin{table}[t]\centering
+\caption{Cross-fitted results at $r=.97$ with MovieLens labels (exploratory, development data).}\label{tab:2314main}
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Backbone & System & Turns & $F$ & Cat. & mean $\theta_{\min}$ & worst $\theta_{\min}$ & R@10 & N@10 & MRR@10 & R ret. & Lab. share \\
+\midrule
+KGSF & Backbone & all & 3.125 & 18.000 & 0.051 & 0.002 & 0.200 & 0.107 & 0.079 & 1.000 & 0.915 \\
+KGSF & Relative shortfall & all & 2.813 & 18.000 & 0.075 & 0.007 & 0.197 & 0.106 & 0.079 & 0.981 & 0.917 \\
+KGSF & Relative shortfall + KG & all & 2.293 & 18.000 & 0.130 & 0.020 & 0.197 & 0.106 & 0.079 & 0.981 & 0.922 \\
+KGSF & Cat-FairCo & all & 2.776 & 18.000 & 0.104 & 0.007 & 0.197 & 0.106 & 0.079 & 0.981 & 0.917 \\
+KGSF & Cat-FairCo + KG & all & 2.416 & 18.000 & 0.160 & 0.030 & 0.195 & 0.105 & 0.078 & 0.975 & 0.920 \\
+KGSF & Global-FairCo & all & 2.855 & 18.000 & 0.092 & 0.008 & 0.196 & 0.106 & 0.079 & 0.977 & 0.913 \\
+KGSF & xQuAD-Cat & all & 2.811 & 18.000 & 0.091 & 0.011 & 0.196 & 0.105 & 0.077 & 0.977 & 0.921 \\
+KGSF & xQuAD-Pop & all & 2.797 & 18.000 & 0.102 & 0.006 & 0.196 & 0.106 & 0.078 & 0.977 & 0.910 \\
+KBRD & Backbone & all & 3.421 & 18.000 & 0.058 & 0.004 & 0.183 & 0.097 & 0.071 & 1.000 & 0.867 \\
+KBRD & Relative shortfall & all & 2.244 & 18.000 & 0.226 & 0.138 & 0.178 & 0.096 & 0.071 & 0.972 & 0.932 \\
+KBRD & Relative shortfall + KG & all & 1.554 & 18.000 & 0.331 & 0.271 & 0.177 & 0.094 & 0.069 & 0.968 & 0.942 \\
+KBRD & Cat-FairCo & all & 2.055 & 18.000 & 0.233 & 0.034 & 0.176 & 0.095 & 0.071 & 0.963 & 0.935 \\
+KBRD & Cat-FairCo + KG & all & 1.702 & 18.000 & 0.305 & 0.113 & 0.177 & 0.095 & 0.070 & 0.965 & 0.939 \\
+KBRD & Global-FairCo & all & 2.605 & 18.000 & 0.136 & 0.021 & 0.178 & 0.096 & 0.071 & 0.970 & 0.869 \\
+KBRD & xQuAD-Cat & all & 3.070 & 18.000 & 0.119 & 0.019 & 0.181 & 0.097 & 0.072 & 0.988 & 0.894 \\
+KBRD & xQuAD-Pop & all & 3.032 & 18.000 & 0.110 & 0.021 & 0.179 & 0.096 & 0.070 & 0.979 & 0.860 \\
+KBRD & Backbone & near\_flat\_removed & 3.406 & 18.000 & 0.059 & 0.002 & 0.216 & 0.116 & 0.085 & 1.000 & 0.918 \\
+KBRD & Relative shortfall & near\_flat\_removed & 2.623 & 18.000 & 0.126 & 0.038 & 0.208 & 0.112 & 0.083 & 0.962 & 0.927 \\
+KBRD & Relative shortfall + KG & near\_flat\_removed & 1.765 & 18.000 & 0.260 & 0.135 & 0.206 & 0.111 & 0.082 & 0.955 & 0.937 \\
+KBRD & Cat-FairCo & near\_flat\_removed & 2.599 & 18.000 & 0.176 & 0.039 & 0.211 & 0.114 & 0.085 & 0.976 & 0.928 \\
+KBRD & Cat-FairCo + KG & near\_flat\_removed & 2.041 & 18.000 & 0.262 & 0.083 & 0.208 & 0.112 & 0.083 & 0.962 & 0.932 \\
+KBRD & Global-FairCo & near\_flat\_removed & 2.666 & 18.000 & 0.176 & 0.029 & 0.209 & 0.113 & 0.083 & 0.967 & 0.909 \\
+KBRD & xQuAD-Cat & near\_flat\_removed & 3.094 & 18.000 & 0.107 & 0.021 & 0.211 & 0.114 & 0.085 & 0.976 & 0.927 \\
+KBRD & xQuAD-Pop & near\_flat\_removed & 2.959 & 18.000 & 0.121 & 0.028 & 0.210 & 0.113 & 0.084 & 0.974 & 0.908 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[t]\centering
+\caption{Relative shortfall minus Cat-FairCo with MovieLens labels (exploratory). Negative $\Delta F$ favours Relative shortfall.}\label{tab:2314cmp}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Backbone & Turns & $r$ & $\Delta F$ & low & high & $F$ label & $\Delta$R@10 & low & high & R@10 label \\
+\midrule
+KGSF & all & 0.990 & 0.086 & 0.043 & 0.163 & Worse & -0.000 & -0.002 & 0.001 & Equivalent \\
+KGSF & all & 0.980 & -0.000 & -0.038 & 0.063 & Unresolved & -0.003 & -0.005 & -0.001 & Unresolved \\
+KGSF & all & 0.970 & 0.037 & -0.022 & 0.093 & Unresolved & 0.000 & -0.003 & 0.003 & Equivalent \\
+KGSF & all & 0.950 & -0.133 & -0.185 & -0.046 & Better & -0.001 & -0.004 & 0.001 & Unresolved \\
+KBRD & all & 0.990 & -0.066 & -0.100 & -0.013 & Better & 0.000 & 0.000 & 0.000 & Equivalent \\
+KBRD & all & 0.980 & 0.026 & -0.044 & 0.103 & Unresolved & 0.000 & 0.000 & 0.000 & Equivalent \\
+KBRD & all & 0.970 & 0.190 & 0.077 & 0.311 & Worse & 0.002 & 0.000 & 0.003 & Unresolved \\
+KBRD & all & 0.950 & 0.021 & -0.066 & 0.150 & Unresolved & 0.000 & -0.003 & 0.003 & Unresolved \\
+KBRD & near\_flat\_removed & 0.990 & 0.179 & 0.081 & 0.304 & Worse & 0.001 & -0.002 & 0.004 & Unresolved \\
+KBRD & near\_flat\_removed & 0.980 & 0.285 & 0.211 & 0.409 & Worse & 0.002 & -0.001 & 0.004 & Unresolved \\
+KBRD & near\_flat\_removed & 0.970 & 0.024 & -0.050 & 0.094 & Unresolved & -0.003 & -0.007 & 0.001 & Unresolved \\
+KBRD & near\_flat\_removed & 0.950 & 0.111 & 0.029 & 0.269 & Worse & -0.001 & -0.005 & 0.004 & Unresolved \\
+\bottomrule
+\end{tabular}
+\end{table}

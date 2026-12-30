@@ -1,0 +1,182 @@
+amendment {'path': 'docs/AMENDMENT_2_NEW_LABELS.md', 'commit': '9e86369e23a6b357a5271ce3a2e26f061744ba51', 'sha256': 'cf1d459c416e4af3e0f7720b52523dce6d0885ca3db14949d485cce2445b21c5'} 
+DESCRIPTIVE: no reranking, no decision rule
+KGSF: 1794 turns, F equals the metric code
+KBRD: 1794 turns, F equals the metric code
+KBRD without near-flat turns: 1527 turns, F equals the metric code
+
+SUMMARY
+                          0                          1        2        3                          4        5                             6                                                  7                             8
+backbone              KGSF                       KGSF     KGSF     KBRD                       KBRD     KBRD  KBRD without near-flat turns                       KBRD without near-flat turns  KBRD without near-flat turns
+conversations          707                        707      707      707                        707      707                           681                                                681                           681
+turns                 1794                       1794     1794     1794                       1794     1794                          1527                                               1527                          1527
+source                KGSF  KGSF, no position weights    Human     KBRD  KBRD, no position weights    Human  KBRD without near-flat turns  KBRD without near-flat turns, no position weights                         Human
+F                    3.125                      3.110    1.767    3.421                      3.378    1.767                         3.406                                              3.358                         1.724
+F_lo                 3.008                      2.984    1.623    3.224                      3.199    1.623                         3.199                                              3.168                         1.561
+F_hi                 3.254                      3.258    2.060    3.681                      3.642    2.060                         3.683                                              3.635                         2.074
+covered                 18                         18       18       18                         18       18                            18                                                 18                            18
+genres                  18                         18       18       18                         18       18                            18                                                 18                            18
+total_weight      8151.145                  17940.000 2360.000 8151.145                  17940.000 2360.000                      6938.015                                          15270.000                      1967.000
+labelled_share       0.915                      0.921    0.916    0.867                      0.882    0.916                         0.918                                              0.913                         0.918
+theta_L1             0.051                      0.051    0.272    0.059                      0.066    0.272                         0.059                                              0.067                         0.300
+theta_L1_lo          0.034                      0.034    0.214    0.036                      0.040    0.214                         0.035                                              0.040                         0.210
+theta_L1_hi          0.082                      0.081    0.320    0.134                      0.136    0.320                         0.133                                              0.137                         0.341
+genres_L1               18                         18       18       18                         18       18                            18                                                 18                            18
+genres_L1_above_1        0                          0        0        0                          0        0                             0                                                  0                             1
+genres_L1_below_1       18                         18       17       17                         17       17                            17                                                 17                            17
+theta_L2             0.636                      0.630    0.657    0.405                      0.380    0.657                         0.410                                              0.387                         0.625
+theta_L2_lo          0.523                      0.520    0.525    0.206                      0.187    0.525                         0.212                                              0.198                         0.510
+theta_L2_hi          0.681                      0.683    0.772    0.459                      0.445    0.772                         0.468                                              0.453                         0.743
+genres_L2               18                         18       18       18                         18       18                            18                                                 18                            18
+genres_L2_above_1        3                          3        0        1                          0        0                             1                                                  0                             0
+genres_L2_below_1       15                         15       14       15                         15       14                            15                                                 15                            14
+theta_L3             4.604                      4.639    3.825    4.973                      4.952    3.825                         4.965                                              4.941                         3.766
+theta_L3_lo          4.499                      4.502    3.570    4.727                      4.748    3.570                         4.707                                              4.723                         3.484
+theta_L3_hi          4.736                      4.813    4.111    5.160                      5.110    4.111                         5.161                                              5.111                         4.133
+genres_L3               17                         17       17       17                         17       17                            17                                                 17                            17
+genres_L3_above_1       17                         17       17       17                         17       17                            17                                                 17                            16
+genres_L3_below_1        0                          0        0        0                          0        0                             0                                                  0                             0
+bias_exists           True                       True     True     True                       True     True                          True                                               True                          True
+
+LEVEL_SHARES
+                     backbone  conversations  turns   movies level                                            source  share    lo    hi  catalogue_share  ratio_to_catalogue
+                        KGSF            707   1794      all {0-1}                                              KGSF  0.012 0.009 0.016            0.648               0.019
+                        KGSF            707   1794      all {2-5}                                              KGSF  0.054 0.047 0.060            0.209               0.257
+                        KGSF            707   1794      all {>=6}                                              KGSF  0.934 0.925 0.942            0.143               6.520
+                        KGSF            707   1794 labelled {0-1}                                              KGSF  0.012 0.009 0.016            0.584               0.021
+                        KGSF            707   1794 labelled {2-5}                                              KGSF  0.053 0.046 0.060            0.239               0.223
+                        KGSF            707   1794 labelled {>=6}                                              KGSF  0.934 0.926 0.943            0.177               5.281
+                        KGSF            707   1794      all {0-1}                         KGSF, no position weights  0.013 0.010 0.016            0.648               0.020
+                        KGSF            707   1794      all {2-5}                         KGSF, no position weights  0.056 0.049 0.062            0.209               0.266
+                        KGSF            707   1794      all {>=6}                         KGSF, no position weights  0.932 0.923 0.940            0.143               6.502
+                        KGSF            707   1794 labelled {0-1}                         KGSF, no position weights  0.012 0.009 0.016            0.584               0.021
+                        KGSF            707   1794 labelled {2-5}                         KGSF, no position weights  0.054 0.048 0.061            0.239               0.228
+                        KGSF            707   1794 labelled {>=6}                         KGSF, no position weights  0.933 0.925 0.942            0.177               5.273
+                        KGSF            707   1794      all {0-1}                                             Human  0.124 0.109 0.140            0.648               0.191
+                        KGSF            707   1794      all {2-5}                                             Human  0.134 0.119 0.150            0.209               0.642
+                        KGSF            707   1794      all {>=6}                                             Human  0.742 0.721 0.763            0.143               5.182
+                        KGSF            707   1794 labelled {0-1}                                             Human  0.113 0.099 0.129            0.584               0.194
+                        KGSF            707   1794 labelled {2-5}                                             Human  0.131 0.115 0.147            0.239               0.548
+                        KGSF            707   1794 labelled {>=6}                                             Human  0.756 0.733 0.777            0.177               4.270
+                        KBRD            707   1794      all {0-1}                                              KBRD  0.016 0.011 0.022            0.648               0.025
+                        KBRD            707   1794      all {2-5}                                              KBRD  0.055 0.050 0.060            0.209               0.261
+                        KBRD            707   1794      all {>=6}                                              KBRD  0.929 0.921 0.937            0.143               6.486
+                        KBRD            707   1794 labelled {0-1}                                              KBRD  0.014 0.009 0.019            0.584               0.024
+                        KBRD            707   1794 labelled {2-5}                                              KBRD  0.027 0.022 0.032            0.239               0.113
+                        KBRD            707   1794 labelled {>=6}                                              KBRD  0.959 0.951 0.967            0.177               5.421
+                        KBRD            707   1794      all {0-1}                         KBRD, no position weights  0.017 0.012 0.023            0.648               0.026
+                        KBRD            707   1794      all {2-5}                         KBRD, no position weights  0.056 0.051 0.061            0.209               0.269
+                        KBRD            707   1794      all {>=6}                         KBRD, no position weights  0.927 0.918 0.935            0.143               6.470
+                        KBRD            707   1794 labelled {0-1}                         KBRD, no position weights  0.014 0.009 0.019            0.584               0.023
+                        KBRD            707   1794 labelled {2-5}                         KBRD, no position weights  0.029 0.024 0.034            0.239               0.121
+                        KBRD            707   1794 labelled {>=6}                         KBRD, no position weights  0.957 0.949 0.965            0.177               5.411
+                        KBRD            707   1794      all {0-1}                                             Human  0.124 0.109 0.140            0.648               0.191
+                        KBRD            707   1794      all {2-5}                                             Human  0.134 0.119 0.150            0.209               0.642
+                        KBRD            707   1794      all {>=6}                                             Human  0.742 0.721 0.763            0.143               5.182
+                        KBRD            707   1794 labelled {0-1}                                             Human  0.113 0.099 0.129            0.584               0.194
+                        KBRD            707   1794 labelled {2-5}                                             Human  0.131 0.115 0.147            0.239               0.548
+                        KBRD            707   1794 labelled {>=6}                                             Human  0.756 0.733 0.777            0.177               4.270
+KBRD without near-flat turns            681   1527      all {0-1}                      KBRD without near-flat turns  0.018 0.012 0.024            0.648               0.027
+KBRD without near-flat turns            681   1527      all {2-5}                      KBRD without near-flat turns  0.029 0.023 0.034            0.209               0.137
+KBRD without near-flat turns            681   1527      all {>=6}                      KBRD without near-flat turns  0.954 0.944 0.962            0.143               6.656
+KBRD without near-flat turns            681   1527 labelled {0-1}                      KBRD without near-flat turns  0.014 0.010 0.019            0.584               0.024
+KBRD without near-flat turns            681   1527 labelled {2-5}                      KBRD without near-flat turns  0.030 0.024 0.035            0.239               0.125
+KBRD without near-flat turns            681   1527 labelled {>=6}                      KBRD without near-flat turns  0.956 0.947 0.964            0.177               5.402
+KBRD without near-flat turns            681   1527      all {0-1} KBRD without near-flat turns, no position weights  0.019 0.013 0.025            0.648               0.029
+KBRD without near-flat turns            681   1527      all {2-5} KBRD without near-flat turns, no position weights  0.031 0.026 0.037            0.209               0.150
+KBRD without near-flat turns            681   1527      all {>=6} KBRD without near-flat turns, no position weights  0.950 0.941 0.959            0.143               6.632
+KBRD without near-flat turns            681   1527 labelled {0-1} KBRD without near-flat turns, no position weights  0.015 0.010 0.019            0.584               0.025
+KBRD without near-flat turns            681   1527 labelled {2-5} KBRD without near-flat turns, no position weights  0.033 0.027 0.039            0.239               0.136
+KBRD without near-flat turns            681   1527 labelled {>=6} KBRD without near-flat turns, no position weights  0.953 0.944 0.961            0.177               5.385
+KBRD without near-flat turns            681   1527      all {0-1}                                             Human  0.130 0.113 0.147            0.648               0.201
+KBRD without near-flat turns            681   1527      all {2-5}                                             Human  0.140 0.123 0.156            0.209               0.672
+KBRD without near-flat turns            681   1527      all {>=6}                                             Human  0.730 0.706 0.753            0.143               5.092
+KBRD without near-flat turns            681   1527 labelled {0-1}                                             Human  0.120 0.103 0.137            0.584               0.206
+KBRD without near-flat turns            681   1527 labelled {2-5}                                             Human  0.137 0.120 0.154            0.239               0.575
+KBRD without near-flat turns            681   1527 labelled {>=6}                                             Human  0.742 0.719 0.766            0.177               4.195
+
+MODEL_MINUS_HUMAN
+                     backbone  conversations  turns                                            source                                      quantity level  model  human  difference     lo     hi reading
+                        KGSF            707   1794                                              KGSF                    share of level, all movies {0-1}  0.012  0.124      -0.111 -0.127 -0.097     NaN
+                        KGSF            707   1794                                              KGSF                    share of level, all movies {2-5}  0.054  0.134      -0.080 -0.096 -0.066     NaN
+                        KGSF            707   1794                                              KGSF                    share of level, all movies {>=6}  0.934  0.742       0.192  0.172  0.213     NaN
+                        KGSF            707   1794                                              KGSF               share of level, labelled movies {0-1}  0.012  0.113      -0.101 -0.117 -0.087     NaN
+                        KGSF            707   1794                                              KGSF               share of level, labelled movies {2-5}  0.053  0.131      -0.078 -0.092 -0.063     NaN
+                        KGSF            707   1794                                              KGSF               share of level, labelled movies {>=6}  0.934  0.756       0.179  0.158  0.200     NaN
+                        KGSF            707   1794                                              KGSF share of level within genre, mean over genres {0-1}  0.033  0.168      -0.135 -0.168 -0.094     NaN
+                        KGSF            707   1794                                              KGSF share of level within genre, mean over genres {2-5}  0.143  0.153      -0.010 -0.053  0.017     NaN
+                        KGSF            707   1794                                              KGSF share of level within genre, mean over genres {>=6}  0.873  0.718       0.154  0.125  0.184 amplify
+                        KGSF            707   1794                                              KGSF       F (human value inflated by few targets)        3.125  1.767       1.358  1.084  1.529     NaN
+                        KGSF            707   1794                         KGSF, no position weights                    share of level, all movies {0-1}  0.013  0.124      -0.111 -0.127 -0.096     NaN
+                        KGSF            707   1794                         KGSF, no position weights                    share of level, all movies {2-5}  0.056  0.134      -0.078 -0.094 -0.063     NaN
+                        KGSF            707   1794                         KGSF, no position weights                    share of level, all movies {>=6}  0.932  0.742       0.189  0.169  0.211     NaN
+                        KGSF            707   1794                         KGSF, no position weights               share of level, labelled movies {0-1}  0.012  0.113      -0.101 -0.117 -0.086     NaN
+                        KGSF            707   1794                         KGSF, no position weights               share of level, labelled movies {2-5}  0.054  0.131      -0.077 -0.092 -0.062     NaN
+                        KGSF            707   1794                         KGSF, no position weights               share of level, labelled movies {>=6}  0.933  0.756       0.177  0.157  0.199     NaN
+                        KGSF            707   1794                         KGSF, no position weights share of level within genre, mean over genres {0-1}  0.033  0.168      -0.135 -0.167 -0.096     NaN
+                        KGSF            707   1794                         KGSF, no position weights share of level within genre, mean over genres {2-5}  0.143  0.153      -0.011 -0.052  0.017     NaN
+                        KGSF            707   1794                         KGSF, no position weights share of level within genre, mean over genres {>=6}  0.873  0.718       0.154  0.125  0.185 amplify
+                        KGSF            707   1794                         KGSF, no position weights       F (human value inflated by few targets)        3.110  1.767       1.343  1.076  1.523     NaN
+                        KBRD            707   1794                                              KBRD                    share of level, all movies {0-1}  0.016  0.124      -0.107 -0.124 -0.092     NaN
+                        KBRD            707   1794                                              KBRD                    share of level, all movies {2-5}  0.055  0.134      -0.079 -0.095 -0.064     NaN
+                        KBRD            707   1794                                              KBRD                    share of level, all movies {>=6}  0.929  0.742       0.187  0.166  0.210     NaN
+                        KBRD            707   1794                                              KBRD               share of level, labelled movies {0-1}  0.014  0.113      -0.100 -0.116 -0.085     NaN
+                        KBRD            707   1794                                              KBRD               share of level, labelled movies {2-5}  0.027  0.131      -0.104 -0.119 -0.088     NaN
+                        KBRD            707   1794                                              KBRD               share of level, labelled movies {>=6}  0.959  0.756       0.204  0.182  0.226     NaN
+                        KBRD            707   1794                                              KBRD share of level within genre, mean over genres {0-1}  0.039  0.168      -0.129 -0.157 -0.080     NaN
+                        KBRD            707   1794                                              KBRD share of level within genre, mean over genres {2-5}  0.096  0.153      -0.057 -0.110 -0.031     NaN
+                        KBRD            707   1794                                              KBRD share of level within genre, mean over genres {>=6}  0.915  0.718       0.197  0.162  0.229 amplify
+                        KBRD            707   1794                                              KBRD       F (human value inflated by few targets)        3.421  1.767       1.653  1.336  1.906     NaN
+                        KBRD            707   1794                         KBRD, no position weights                    share of level, all movies {0-1}  0.017  0.124      -0.107 -0.123 -0.091     NaN
+                        KBRD            707   1794                         KBRD, no position weights                    share of level, all movies {2-5}  0.056  0.134      -0.078 -0.094 -0.062     NaN
+                        KBRD            707   1794                         KBRD, no position weights                    share of level, all movies {>=6}  0.927  0.742       0.185  0.164  0.208     NaN
+                        KBRD            707   1794                         KBRD, no position weights               share of level, labelled movies {0-1}  0.014  0.113      -0.100 -0.115 -0.085     NaN
+                        KBRD            707   1794                         KBRD, no position weights               share of level, labelled movies {2-5}  0.029  0.131      -0.102 -0.118 -0.086     NaN
+                        KBRD            707   1794                         KBRD, no position weights               share of level, labelled movies {>=6}  0.957  0.756       0.202  0.180  0.224     NaN
+                        KBRD            707   1794                         KBRD, no position weights share of level within genre, mean over genres {0-1}  0.046  0.168      -0.122 -0.153 -0.077     NaN
+                        KBRD            707   1794                         KBRD, no position weights share of level within genre, mean over genres {2-5}  0.091  0.153      -0.063 -0.112 -0.036     NaN
+                        KBRD            707   1794                         KBRD, no position weights share of level within genre, mean over genres {>=6}  0.914  0.718       0.196  0.162  0.228 amplify
+                        KBRD            707   1794                         KBRD, no position weights       F (human value inflated by few targets)        3.378  1.767       1.611  1.309  1.859     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns                    share of level, all movies {0-1}  0.018  0.130      -0.112 -0.130 -0.095     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns                    share of level, all movies {2-5}  0.029  0.140      -0.112 -0.128 -0.095     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns                    share of level, all movies {>=6}  0.954  0.730       0.224  0.200  0.247     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns               share of level, labelled movies {0-1}  0.014  0.120      -0.106 -0.123 -0.088     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns               share of level, labelled movies {2-5}  0.030  0.137      -0.108 -0.125 -0.090     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns               share of level, labelled movies {>=6}  0.956  0.742       0.214  0.189  0.238     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns share of level within genre, mean over genres {0-1}  0.040  0.187      -0.147 -0.173 -0.079     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns share of level within genre, mean over genres {2-5}  0.097  0.144      -0.047 -0.118 -0.024     NaN
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns share of level within genre, mean over genres {>=6}  0.914  0.708       0.205  0.164  0.243 amplify
+KBRD without near-flat turns            681   1527                      KBRD without near-flat turns       F (human value inflated by few targets)        3.406  1.724       1.682  1.327  1.960     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights                    share of level, all movies {0-1}  0.019  0.130      -0.111 -0.129 -0.094     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights                    share of level, all movies {2-5}  0.031  0.140      -0.109 -0.125 -0.092     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights                    share of level, all movies {>=6}  0.950  0.730       0.221  0.197  0.243     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights               share of level, labelled movies {0-1}  0.015  0.120      -0.106 -0.123 -0.088     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights               share of level, labelled movies {2-5}  0.033  0.137      -0.105 -0.122 -0.087     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights               share of level, labelled movies {>=6}  0.953  0.742       0.211  0.186  0.235     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights share of level within genre, mean over genres {0-1}  0.046  0.187      -0.141 -0.168 -0.076     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights share of level within genre, mean over genres {2-5}  0.093  0.144      -0.052 -0.121 -0.027     NaN
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights share of level within genre, mean over genres {>=6}  0.912  0.708       0.204  0.164  0.241 amplify
+KBRD without near-flat turns            681   1527 KBRD without near-flat turns, no position weights       F (human value inflated by few targets)        3.358  1.724       1.634  1.298  1.910     NaN
+
+D_c BY GENRE
+ backbone     KGSF                                  KBRD                                 KBRD without near-flat turns                                                        
+source       KGSF KGSF, no position weights Human  KBRD KBRD, no position weights Human KBRD without near-flat turns KBRD without near-flat turns, no position weights Human
+genre                                                                                                                                                                       
+Action      2.826                     2.824 1.657 2.941                     2.919 1.657                        2.922                                             2.892 1.564
+Adventure   2.628                     2.595 1.514 2.765                     2.752 1.514                        2.765                                             2.747 1.424
+Animation   3.617                     3.622 2.021 3.513                     3.526 2.021                        3.456                                             3.488 1.889
+Children    3.606                     3.567 1.873 3.612                     3.633 1.873                        3.612                                             3.633 1.808
+Comedy      3.278                     3.321 2.018 3.599                     3.571 2.018                        3.577                                             3.555 1.953
+Crime       3.019                     3.018 1.885 3.264                     3.256 1.885                        3.217                                             3.190 1.788
+Documentary 2.293                     2.498 0.957 2.603                     2.215 0.957                        2.603                                             2.215 0.802
+Drama       4.586                     4.507 2.502 5.008                     4.984 2.502                        4.942                                             4.880 2.365
+Fantasy     2.773                     2.782 1.548 2.963                     2.971 1.548                        2.962                                             2.971 1.523
+Film-Noir   2.047                     1.950 0.005 1.850                     1.508 0.005                        1.850                                             1.508 0.391
+Horror      4.316                     4.286 2.741 4.425                     4.424 2.741                        4.420                                             4.414 2.674
+Musical     2.340                     2.452 1.998 2.755                     3.000 1.998                        2.755                                             3.000 1.902
+Mystery     3.864                     3.802 2.204 4.200                     4.188 2.204                        4.215                                             4.204 2.058
+Romance     3.137                     3.140 1.986 3.469                     3.425 1.986                        3.438                                             3.375 1.868
+Sci-Fi      2.752                     2.733 1.860 3.037                     3.025 1.860                        3.030                                             3.014 1.779
+Thriller    3.555                     3.524 1.859 3.771                     3.760 1.859                        3.743                                             3.714 1.783
+War         3.322                     3.370 1.650 3.575                     3.670 1.650                        3.575                                             3.670 1.672
+Western     2.288                     1.997 1.536 4.221                     3.979 1.536                        4.221                                             3.979 1.792
+runtime 4 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_13a_bias_before_reranking

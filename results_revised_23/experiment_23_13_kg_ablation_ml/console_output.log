@@ -1,0 +1,139 @@
+amendment {'path': 'docs/AMENDMENT_2_NEW_LABELS.md', 'commit': '9e86369e23a6b357a5271ce3a2e26f061744ba51', 'sha256': 'cf1d459c416e4af3e0f7720b52523dce6d0885ca3db14949d485cce2445b21c5'} 
+EXPLORATORY development run, labels: new margin: 0.06
+KGSF: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 11130, grid 423 s, analysis 29 s
+KBRD: turns 1794, targets {'turns': 1794, 'pairs_listed': 2386, 'pairs_distinct': 2360, 'repeated_pairs': 26, 'turns_with_repeats': 17}, passes 15551, grid 573 s, analysis 40 s
+
+DECISION
+         controller              analysis      r    status backbone  1_not_testable  2_supported  3_no_meaningful_benefit    outcome
+Relative shortfall                   all 0.9900 secondary     KGSF           False         True                    False  Supported
+Relative shortfall                   all 0.9900 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall                   all 0.9800 secondary     KGSF           False        False                    False Unresolved
+Relative shortfall                   all 0.9800 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall                   all 0.9700   primary     KGSF           False        False                    False Unresolved
+Relative shortfall                   all 0.9700   primary     KBRD           False        False                    False Unresolved
+Relative shortfall                   all 0.9500 secondary     KGSF           False         True                    False  Supported
+Relative shortfall                   all 0.9500 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall no KG with dense grid 0.9700 secondary     KGSF           False         True                    False  Supported
+Relative shortfall no KG with dense grid 0.9700 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall   no_kg_turns_removed 0.9700 secondary     KGSF           False         True                    False  Supported
+Relative shortfall   no_kg_turns_removed 0.9700 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall     near_flat_removed 0.9900 secondary     KGSF           False         True                    False  Supported
+Relative shortfall     near_flat_removed 0.9900 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall     near_flat_removed 0.9800 secondary     KGSF           False        False                    False Unresolved
+Relative shortfall     near_flat_removed 0.9800 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall     near_flat_removed 0.9700 secondary     KGSF           False        False                    False Unresolved
+Relative shortfall     near_flat_removed 0.9700 secondary     KBRD           False        False                    False Unresolved
+Relative shortfall     near_flat_removed 0.9500 secondary     KGSF           False         True                    False  Supported
+Relative shortfall     near_flat_removed 0.9500 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo                   all 0.9900 secondary     KGSF           False         True                    False  Supported
+        Cat-FairCo                   all 0.9900 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo                   all 0.9800 secondary     KGSF           False        False                    False Unresolved
+        Cat-FairCo                   all 0.9800 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo                   all 0.9700   primary     KGSF           False        False                    False Unresolved
+        Cat-FairCo                   all 0.9700   primary     KBRD           False        False                    False Unresolved
+        Cat-FairCo                   all 0.9500 secondary     KGSF           False         True                    False  Supported
+        Cat-FairCo                   all 0.9500 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo no KG with dense grid 0.9700 secondary     KGSF           False         True                    False  Supported
+        Cat-FairCo no KG with dense grid 0.9700 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo   no_kg_turns_removed 0.9700 secondary     KGSF           False        False                    False Unresolved
+        Cat-FairCo   no_kg_turns_removed 0.9700 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo     near_flat_removed 0.9900 secondary     KGSF           False         True                    False  Supported
+        Cat-FairCo     near_flat_removed 0.9900 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo     near_flat_removed 0.9800 secondary     KGSF           False        False                    False Unresolved
+        Cat-FairCo     near_flat_removed 0.9800 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo     near_flat_removed 0.9700 secondary     KGSF           False        False                    False Unresolved
+        Cat-FairCo     near_flat_removed 0.9700 secondary     KBRD           False        False                    False Unresolved
+        Cat-FairCo     near_flat_removed 0.9500 secondary     KGSF           False         True                    False  Supported
+        Cat-FairCo     near_flat_removed 0.9500 secondary     KBRD           False         True                    False  Supported
+
+PRIMARY
+ backbone turns      r                                                   contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_raw  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi label_F label_Recall  p_holm
+    KGSF   all 0.9700               Relative shortfall + KG - Relative shortfall  2.2926  2.8127         18 -0.5201    -0.5984    -0.4272 0.0010       0.0000         -0.0043          0.0043  Better   Unresolved  0.0040
+    KGSF   all 0.9700 Relative shortfall + KG - Relative shortfall + KG-shuffled  2.2926  2.6600         18 -0.3674    -0.4296    -0.2901 0.0010       0.0026         -0.0013          0.0065  Better   Unresolved  0.0040
+    KBRD   all 0.9700               Relative shortfall + KG - Relative shortfall  1.5538  2.2444         18 -0.6906    -0.7911    -0.5776 0.0010      -0.0008         -0.0063          0.0047  Better   Unresolved  0.0040
+    KBRD   all 0.9700 Relative shortfall + KG - Relative shortfall + KG-shuffled  1.5538  2.0678         18 -0.5140    -0.5909    -0.4300 0.0010       0.0010         -0.0043          0.0060  Better   Unresolved  0.0040
+    KGSF   all 0.9700                               Cat-FairCo + KG - Cat-FairCo  2.4163  2.7761         18 -0.3598    -0.4189    -0.2900 0.0030      -0.0013         -0.0055          0.0030  Better   Unresolved  0.0060
+    KGSF   all 0.9700                 Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.4163  2.6379         18 -0.2216    -0.2852    -0.1211 0.0030       0.0016         -0.0023          0.0057  Better   Unresolved  0.0060
+    KBRD   all 0.9700                               Cat-FairCo + KG - Cat-FairCo  1.7020  2.0545         18 -0.3525    -0.4726    -0.2729 0.0010       0.0004         -0.0040          0.0051  Better   Unresolved  0.0040
+    KBRD   all 0.9700                 Cat-FairCo + KG - Cat-FairCo + KG-shuffled  1.7020  2.0614         18 -0.3594    -0.4452    -0.2874 0.0010       0.0001         -0.0041          0.0043  Better   Unresolved  0.0040
+
+ALL CONTRASTS
+ backbone               turns      r                                                       contrast  F_x_n5  F_y_n5  shared_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_raw  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi label_F label_Recall
+    KGSF                 all 0.9900                   Relative shortfall + KG - Relative shortfall  2.5426  2.9940         18 -0.4515    -0.5417    -0.3739 0.0040       0.0034         -0.0013          0.0077  Better   Unresolved
+    KGSF                 all 0.9900     Relative shortfall + KG - Relative shortfall + KG-shuffled  2.5426  2.9495         18 -0.4069    -0.4933    -0.3305 0.0040       0.0037         -0.0006          0.0079  Better   Unresolved
+    KGSF                 all 0.9900 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  2.5426  2.9516         18 -0.4090    -0.4940    -0.3316 0.0040       0.0035         -0.0009          0.0077  Better   Unresolved
+    KGSF                 all 0.9900                                   Cat-FairCo + KG - Cat-FairCo  2.5255  2.9082         18 -0.3827    -0.4732    -0.2837 0.0040       0.0013         -0.0026          0.0055  Better   Unresolved
+    KGSF                 all 0.9900                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.5255  2.8868         18 -0.3614    -0.4443    -0.2736 0.0040       0.0022         -0.0017          0.0064  Better   Unresolved
+    KGSF                 all 0.9800                   Relative shortfall + KG - Relative shortfall  2.2780  2.8667         18 -0.5887    -0.6816    -0.4847 0.0010       0.0008         -0.0038          0.0058  Better   Unresolved
+    KGSF                 all 0.9800     Relative shortfall + KG - Relative shortfall + KG-shuffled  2.2780  2.8213         18 -0.5433    -0.6298    -0.4499 0.0010       0.0008         -0.0038          0.0055  Better   Unresolved
+    KGSF                 all 0.9800 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  2.2780  2.8170         18 -0.5390    -0.6214    -0.4439 0.0010       0.0010         -0.0036          0.0057  Better   Unresolved
+    KGSF                 all 0.9800                                   Cat-FairCo + KG - Cat-FairCo  2.5103  2.8670         18 -0.3567    -0.4469    -0.2836 0.0020       0.0000         -0.0040          0.0042  Better   Unresolved
+    KGSF                 all 0.9800                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.5103  2.7824         18 -0.2721    -0.3503    -0.2028 0.0030       0.0031         -0.0010          0.0073  Better   Unresolved
+    KGSF                 all 0.9700                   Relative shortfall + KG - Relative shortfall  2.2926  2.8127         18 -0.5201    -0.5984    -0.4272 0.0010       0.0000         -0.0043          0.0043  Better   Unresolved
+    KGSF                 all 0.9700     Relative shortfall + KG - Relative shortfall + KG-shuffled  2.2926  2.6600         18 -0.3674    -0.4296    -0.2901 0.0010       0.0026         -0.0013          0.0065  Better   Unresolved
+    KGSF                 all 0.9700 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  2.2926  2.6607         18 -0.3681    -0.4307    -0.2898 0.0010       0.0021         -0.0019          0.0062  Better   Unresolved
+    KGSF                 all 0.9700      Relative shortfall + KG - Relative shortfall (dense grid)  2.2926  2.6288         18 -0.3362    -0.4153    -0.2377 0.0010       0.0038          0.0000          0.0076  Better   Unresolved
+    KGSF                 all 0.9700                                   Cat-FairCo + KG - Cat-FairCo  2.4163  2.7761         18 -0.3598    -0.4189    -0.2900 0.0030      -0.0013         -0.0055          0.0030  Better   Unresolved
+    KGSF                 all 0.9700                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.4163  2.6379         18 -0.2216    -0.2852    -0.1211 0.0030       0.0016         -0.0023          0.0057  Better   Unresolved
+    KGSF                 all 0.9700                      Cat-FairCo + KG - Cat-FairCo (dense grid)  2.4163  2.6908         18 -0.2744    -0.3382    -0.1774 0.0030       0.0008         -0.0030          0.0047  Better   Unresolved
+    KGSF                 all 0.9500                   Relative shortfall + KG - Relative shortfall  1.9636  2.4724         18 -0.5088    -0.6467    -0.3797 0.0010       0.0042         -0.0013          0.0101  Better   Unresolved
+    KGSF                 all 0.9500     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.9636  2.3928         18 -0.4292    -0.5454    -0.3112 0.0010       0.0054         -0.0003          0.0111  Better   Unresolved
+    KGSF                 all 0.9500 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  1.9636  2.3851         18 -0.4215    -0.5401    -0.3004 0.0010       0.0053         -0.0005          0.0111  Better   Unresolved
+    KGSF                 all 0.9500                                   Cat-FairCo + KG - Cat-FairCo  2.1002  2.6058         18 -0.5056    -0.6104    -0.3780 0.0060       0.0042         -0.0008          0.0094  Better   Unresolved
+    KGSF                 all 0.9500                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.1002  2.4302         18 -0.3300    -0.4192    -0.2028 0.0050       0.0061          0.0012          0.0110  Better       Better
+    KGSF no_kg_turns_removed 0.9700                   Relative shortfall + KG - Relative shortfall  2.1817  2.6689         18 -0.4871    -0.5925    -0.3847 0.0010       0.0047         -0.0016          0.0111  Better   Unresolved
+    KGSF no_kg_turns_removed 0.9700     Relative shortfall + KG - Relative shortfall + KG-shuffled  2.1817  2.6227         18 -0.4409    -0.5286    -0.3550 0.0010       0.0046         -0.0014          0.0104  Better   Unresolved
+    KGSF no_kg_turns_removed 0.9700                                   Cat-FairCo + KG - Cat-FairCo  2.2371  2.7162         18 -0.4791    -0.5538    -0.3725 0.0010      -0.0021         -0.0080          0.0036  Better   Unresolved
+    KGSF no_kg_turns_removed 0.9700                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.2371  2.6033         18 -0.3662    -0.4388    -0.2629 0.0010       0.0007         -0.0049          0.0061  Better   Unresolved
+    KBRD                 all 0.9900                   Relative shortfall + KG - Relative shortfall  1.8425  3.1479         18 -1.3055    -1.4753    -1.1479 0.0010      -0.0013         -0.0070          0.0046  Better   Unresolved
+    KBRD                 all 0.9900     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.8425  3.0233         18 -1.1808    -1.3324    -1.0456 0.0010      -0.0003         -0.0058          0.0053  Better   Unresolved
+    KBRD                 all 0.9900 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  1.8425  3.0254         18 -1.1829    -1.3379    -1.0424 0.0010      -0.0004         -0.0058          0.0052  Better   Unresolved
+    KBRD                 all 0.9900                                   Cat-FairCo + KG - Cat-FairCo  2.3560  3.2142         18 -0.8583    -0.9842    -0.7233 0.0010       0.0000         -0.0046          0.0042  Better   Unresolved
+    KBRD                 all 0.9900                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.3560  2.9776         18 -0.6217    -0.7158    -0.5173 0.0010       0.0006         -0.0036          0.0046  Better   Unresolved
+    KBRD                 all 0.9800                   Relative shortfall + KG - Relative shortfall  1.7117  2.3776         18 -0.6659    -0.7638    -0.5428 0.0010       0.0004         -0.0052          0.0060  Better   Unresolved
+    KBRD                 all 0.9800     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.7117  2.2682         18 -0.5565    -0.6405    -0.4428 0.0010       0.0017         -0.0036          0.0072  Better   Unresolved
+    KBRD                 all 0.9800 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  1.7117  2.2700         18 -0.5584    -0.6432    -0.4442 0.0010       0.0013         -0.0040          0.0067  Better   Unresolved
+    KBRD                 all 0.9800                                   Cat-FairCo + KG - Cat-FairCo  1.9980  2.3521         18 -0.3541    -0.4254    -0.2680 0.0010      -0.0034         -0.0069          0.0000  Better   Unresolved
+    KBRD                 all 0.9800                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  1.9980  2.2522         18 -0.2542    -0.3202    -0.1796 0.0010      -0.0033         -0.0068         -0.0002  Better        Worse
+    KBRD                 all 0.9700                   Relative shortfall + KG - Relative shortfall  1.5538  2.2444         18 -0.6906    -0.7911    -0.5776 0.0010      -0.0008         -0.0063          0.0047  Better   Unresolved
+    KBRD                 all 0.9700     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.5538  2.0678         18 -0.5140    -0.5909    -0.4300 0.0010       0.0010         -0.0043          0.0060  Better   Unresolved
+    KBRD                 all 0.9700 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  1.5538  2.0633         18 -0.5096    -0.5880    -0.4223 0.0010       0.0011         -0.0043          0.0062  Better   Unresolved
+    KBRD                 all 0.9700      Relative shortfall + KG - Relative shortfall (dense grid)  1.5538  2.0304         18 -0.4766    -0.5725    -0.4010 0.0010       0.0008         -0.0044          0.0060  Better   Unresolved
+    KBRD                 all 0.9700                                   Cat-FairCo + KG - Cat-FairCo  1.7020  2.0545         18 -0.3525    -0.4726    -0.2729 0.0010       0.0004         -0.0040          0.0051  Better   Unresolved
+    KBRD                 all 0.9700                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  1.7020  2.0614         18 -0.3594    -0.4452    -0.2874 0.0010       0.0001         -0.0041          0.0043  Better   Unresolved
+    KBRD                 all 0.9700                      Cat-FairCo + KG - Cat-FairCo (dense grid)  1.7020  1.9972         18 -0.2952    -0.4149    -0.2188 0.0010       0.0013         -0.0026          0.0055  Better   Unresolved
+    KBRD                 all 0.9500                   Relative shortfall + KG - Relative shortfall  1.2688  1.8615         18 -0.5927    -0.7147    -0.5009 0.0010      -0.0017         -0.0080          0.0043  Better   Unresolved
+    KBRD                 all 0.9500     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.2688  1.7922         18 -0.5234    -0.6060    -0.4464 0.0010      -0.0022         -0.0082          0.0034  Better   Unresolved
+    KBRD                 all 0.9500 Relative shortfall + KG - Relative shortfall + KG-shuffled-all  1.2688  1.7805         18 -0.5117    -0.5935    -0.4328 0.0010      -0.0020         -0.0080          0.0038  Better   Unresolved
+    KBRD                 all 0.9500                                   Cat-FairCo + KG - Cat-FairCo  1.3461  1.8406         18 -0.4945    -0.5951    -0.3976 0.0010       0.0021         -0.0034          0.0072  Better   Unresolved
+    KBRD                 all 0.9500                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  1.3461  1.7884         18 -0.4423    -0.5173    -0.3705 0.0010       0.0032         -0.0018          0.0078  Better   Unresolved
+    KBRD no_kg_turns_removed 0.9700                   Relative shortfall + KG - Relative shortfall  1.9197  2.6346         18 -0.7149    -0.8806    -0.5746 0.0010       0.0042         -0.0031          0.0117  Better   Unresolved
+    KBRD no_kg_turns_removed 0.9700     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.9197  2.4771         18 -0.5574    -0.6759    -0.4503 0.0010       0.0056         -0.0013          0.0126  Better   Unresolved
+    KBRD no_kg_turns_removed 0.9700                                   Cat-FairCo + KG - Cat-FairCo  2.0642  2.6223         18 -0.5580    -0.6813    -0.4748 0.0010       0.0016         -0.0042          0.0075  Better   Unresolved
+    KBRD no_kg_turns_removed 0.9700                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.0642  2.5125         18 -0.4483    -0.5417    -0.3753 0.0010       0.0040         -0.0012          0.0094  Better   Unresolved
+    KBRD   near_flat_removed 0.9900                   Relative shortfall + KG - Relative shortfall  2.2804  3.1324         18 -0.8520    -0.9822    -0.7292 0.0010       0.0010         -0.0052          0.0076  Better   Unresolved
+    KBRD   near_flat_removed 0.9900     Relative shortfall + KG - Relative shortfall + KG-shuffled  2.2804  2.9869         18 -0.7065    -0.8245    -0.5648 0.0010       0.0024         -0.0032          0.0085  Better   Unresolved
+    KBRD   near_flat_removed 0.9900                                   Cat-FairCo + KG - Cat-FairCo  2.5496  2.9530         18 -0.4034    -0.5560    -0.2786 0.0020       0.0020         -0.0031          0.0076  Better   Unresolved
+    KBRD   near_flat_removed 0.9900                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.5496  2.8697         18 -0.3201    -0.4348    -0.2094 0.0020       0.0018         -0.0030          0.0067  Better   Unresolved
+    KBRD   near_flat_removed 0.9800                   Relative shortfall + KG - Relative shortfall  2.0849  2.9941         18 -0.9092    -1.0948    -0.7803 0.0010       0.0005         -0.0065          0.0077  Better   Unresolved
+    KBRD   near_flat_removed 0.9800     Relative shortfall + KG - Relative shortfall + KG-shuffled  2.0849  2.7231         18 -0.6382    -0.7601    -0.5390 0.0010       0.0034         -0.0029          0.0097  Better   Unresolved
+    KBRD   near_flat_removed 0.9800                                   Cat-FairCo + KG - Cat-FairCo  2.4032  2.7090         18 -0.3058    -0.4152    -0.2231 0.0010       0.0010         -0.0040          0.0062  Better   Unresolved
+    KBRD   near_flat_removed 0.9800                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.4032  2.6741         18 -0.2709    -0.3658    -0.1940 0.0010       0.0012         -0.0036          0.0063  Better   Unresolved
+    KBRD   near_flat_removed 0.9700                   Relative shortfall + KG - Relative shortfall  1.7650  2.6226         18 -0.8576    -0.9908    -0.7553 0.0010      -0.0015         -0.0085          0.0052  Better   Unresolved
+    KBRD   near_flat_removed 0.9700     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.7650  2.5105         18 -0.7455    -0.8500    -0.6634 0.0010      -0.0008         -0.0072          0.0055  Better   Unresolved
+    KBRD   near_flat_removed 0.9700                                   Cat-FairCo + KG - Cat-FairCo  2.0413  2.5989         18 -0.5576    -0.6773    -0.4762 0.0010      -0.0031         -0.0086          0.0026  Better   Unresolved
+    KBRD   near_flat_removed 0.9700                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  2.0413  2.4461         18 -0.4049    -0.5038    -0.3309 0.0010      -0.0011         -0.0061          0.0044  Better   Unresolved
+    KBRD   near_flat_removed 0.9500                   Relative shortfall + KG - Relative shortfall  1.5866  2.3022         18 -0.7156    -0.8730    -0.6138 0.0010      -0.0020         -0.0091          0.0051  Better   Unresolved
+    KBRD   near_flat_removed 0.9500     Relative shortfall + KG - Relative shortfall + KG-shuffled  1.5866  2.1892         18 -0.6025    -0.7236    -0.5151 0.0010      -0.0013         -0.0075          0.0050  Better   Unresolved
+    KBRD   near_flat_removed 0.9500                                   Cat-FairCo + KG - Cat-FairCo  1.6073  2.1909         18 -0.5836    -0.6819    -0.4991 0.0010       0.0036         -0.0021          0.0097  Better   Unresolved
+    KBRD   near_flat_removed 0.9500                     Cat-FairCo + KG - Cat-FairCo + KG-shuffled  1.6073  2.1598         18 -0.5525    -0.6429    -0.4775 0.0010       0.0028         -0.0029          0.0087  Better   Unresolved
+
+PLACEBO CHANGE
+ backbone         controller                              placebo  candidates_changed_L1  candidates_changed_L2  candidates_changed_L3  candidates_changed_all  turns_changed  display_change_at_KG_settings  too_weak_if_interval_includes_0
+    KGSF Relative shortfall     Relative shortfall + KG-shuffled                 0.3348                 0.4105                 0.3417                  0.3595         0.8113                         0.1256                            False
+    KGSF Relative shortfall Relative shortfall + KG-shuffled-all                 0.3690                 0.4073                 0.3423                  0.3614         0.8115                         0.1310                            False
+    KGSF         Cat-FairCo             Cat-FairCo + KG-shuffled                 0.3348                 0.4105                 0.3417                  0.3595         0.8113                         0.1126                            False
+    KBRD Relative shortfall     Relative shortfall + KG-shuffled                 0.2324                 0.3495                 0.3737                  0.3518         0.8094                         0.2379                            False
+    KBRD Relative shortfall Relative shortfall + KG-shuffled-all                 0.2572                 0.3519                 0.3715                  0.3537         0.8093                         0.2506                            False
+    KBRD         Cat-FairCo             Cat-FairCo + KG-shuffled                 0.2324                 0.3495                 0.3737                  0.3518         0.8094                         0.2037                            False
+runtime 1069 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_13_kg_ablation_ml

@@ -1,0 +1,53 @@
+\begin{table}[t]\centering
+\caption{Graph ablation with MovieLens labels at $r=.97$ (exploratory, development data).}\label{tab:2313main}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Backbone & System & Turns & $F$ shared & $F$ own & Cat. & R@10 & N@10 & MRR@10 & R ret. & N ret. \\
+\midrule
+KGSF & Backbone & all & 3.125 & 3.125 & 18.000 & 0.200 & 0.107 & 0.079 & 1.000 & 1.000 \\
+KGSF & Relative shortfall & all & 2.813 & 2.813 & 18.000 & 0.197 & 0.106 & 0.079 & 0.981 & 0.989 \\
+KGSF & Relative shortfall + KG & all & 2.293 & 2.293 & 18.000 & 0.197 & 0.106 & 0.079 & 0.981 & 0.988 \\
+KGSF & Cat-FairCo & all & 2.776 & 2.776 & 18.000 & 0.197 & 0.106 & 0.079 & 0.981 & 0.989 \\
+KGSF & Cat-FairCo + KG & all & 2.416 & 2.416 & 18.000 & 0.195 & 0.105 & 0.078 & 0.975 & 0.979 \\
+KGSF & Relative shortfall + KG-shuffled & all & 2.660 & 2.660 & 18.000 & 0.194 & 0.105 & 0.078 & 0.968 & 0.978 \\
+KGSF & Cat-FairCo + KG-shuffled & all & 2.638 & 2.638 & 18.000 & 0.194 & 0.105 & 0.078 & 0.967 & 0.974 \\
+KGSF & Relative shortfall + KG-shuffled-all & all & 2.661 & 2.661 & 18.000 & 0.194 & 0.105 & 0.078 & 0.970 & 0.978 \\
+KGSF & Relative shortfall (dense grid) & all & 2.629 & 2.629 & 18.000 & 0.193 & 0.105 & 0.078 & 0.962 & 0.978 \\
+KGSF & Cat-FairCo (dense grid) & all & 2.691 & 2.691 & 18.000 & 0.194 & 0.106 & 0.079 & 0.970 & 0.983 \\
+KBRD & Backbone & all & 3.421 & 3.421 & 18.000 & 0.183 & 0.097 & 0.071 & 1.000 & 1.000 \\
+KBRD & Relative shortfall & all & 2.244 & 2.244 & 18.000 & 0.178 & 0.096 & 0.071 & 0.972 & 0.983 \\
+KBRD & Relative shortfall + KG & all & 1.554 & 1.554 & 18.000 & 0.177 & 0.094 & 0.069 & 0.968 & 0.969 \\
+KBRD & Cat-FairCo & all & 2.055 & 2.055 & 18.000 & 0.176 & 0.095 & 0.071 & 0.963 & 0.978 \\
+KBRD & Cat-FairCo + KG & all & 1.702 & 1.702 & 18.000 & 0.177 & 0.095 & 0.070 & 0.965 & 0.976 \\
+KBRD & Relative shortfall + KG-shuffled & all & 2.068 & 2.068 & 18.000 & 0.176 & 0.095 & 0.070 & 0.962 & 0.975 \\
+KBRD & Cat-FairCo + KG-shuffled & all & 2.061 & 2.061 & 18.000 & 0.177 & 0.095 & 0.071 & 0.965 & 0.978 \\
+KBRD & Relative shortfall + KG-shuffled-all & all & 2.063 & 2.063 & 18.000 & 0.176 & 0.095 & 0.070 & 0.962 & 0.975 \\
+KBRD & Relative shortfall (dense grid) & all & 2.030 & 2.030 & 18.000 & 0.176 & 0.095 & 0.071 & 0.963 & 0.977 \\
+KBRD & Cat-FairCo (dense grid) & all & 1.997 & 1.997 & 18.000 & 0.175 & 0.095 & 0.070 & 0.958 & 0.974 \\
+KBRD & Backbone & near\_flat\_removed & 3.406 & 3.406 & 18.000 & 0.216 & 0.116 & 0.085 & 1.000 & 1.000 \\
+KBRD & Relative shortfall & near\_flat\_removed & 2.623 & 2.623 & 18.000 & 0.208 & 0.112 & 0.083 & 0.962 & 0.971 \\
+KBRD & Relative shortfall + KG & near\_flat\_removed & 1.765 & 1.765 & 18.000 & 0.206 & 0.111 & 0.082 & 0.955 & 0.958 \\
+KBRD & Cat-FairCo & near\_flat\_removed & 2.599 & 2.599 & 18.000 & 0.211 & 0.114 & 0.085 & 0.976 & 0.988 \\
+KBRD & Cat-FairCo + KG & near\_flat\_removed & 2.041 & 2.041 & 18.000 & 0.208 & 0.112 & 0.083 & 0.962 & 0.973 \\
+KBRD & Relative shortfall + KG-shuffled & near\_flat\_removed & 2.511 & 2.511 & 18.000 & 0.207 & 0.112 & 0.083 & 0.959 & 0.971 \\
+KBRD & Cat-FairCo + KG-shuffled & near\_flat\_removed & 2.446 & 2.446 & 18.000 & 0.209 & 0.113 & 0.084 & 0.967 & 0.982 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[t]\centering
+\caption{Graph contrasts, Holm within each controller; negative $\Delta F$ favours the graph.}\label{tab:2313prim}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Backbone & Contrast & $\Delta F$ & low & high & $p$ & $p$ Holm & $\Delta$R@10 & low & high \\
+\midrule
+KGSF & Relative shortfall + KG - Relative shortfall & -0.520 & -0.598 & -0.427 & 0.001 & 0.004 & 0.000 & -0.004 & 0.004 \\
+KGSF & Relative shortfall + KG - Relative shortfall + KG-shuffled & -0.367 & -0.430 & -0.290 & 0.001 & 0.004 & 0.003 & -0.001 & 0.006 \\
+KBRD & Relative shortfall + KG - Relative shortfall & -0.691 & -0.791 & -0.578 & 0.001 & 0.004 & -0.001 & -0.006 & 0.005 \\
+KBRD & Relative shortfall + KG - Relative shortfall + KG-shuffled & -0.514 & -0.591 & -0.430 & 0.001 & 0.004 & 0.001 & -0.004 & 0.006 \\
+KGSF & Cat-FairCo + KG - Cat-FairCo & -0.360 & -0.419 & -0.290 & 0.003 & 0.006 & -0.001 & -0.006 & 0.003 \\
+KGSF & Cat-FairCo + KG - Cat-FairCo + KG-shuffled & -0.222 & -0.285 & -0.121 & 0.003 & 0.006 & 0.002 & -0.002 & 0.006 \\
+KBRD & Cat-FairCo + KG - Cat-FairCo & -0.353 & -0.473 & -0.273 & 0.001 & 0.004 & 0.000 & -0.004 & 0.005 \\
+KBRD & Cat-FairCo + KG - Cat-FairCo + KG-shuffled & -0.359 & -0.445 & -0.287 & 0.001 & 0.004 & 0.000 & -0.004 & 0.004 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,4 @@
+UNPLANNED descriptive check, inputs only; equal to the ad hoc run of 2026-12-29
+ backbone  turns  spearman_kappa_rank  median_rank_kappa_pos  median_rank_kappa_zero  share_kappa_pos  within_level_median_rank_kappa_pos  within_level_median_rank_all
+    KGSF   1417                0.107                217.795                 260.121            0.275                             253.859                       277.584
+    KBRD   1419                0.118                208.213                 258.925            0.264                             253.391                       281.710
