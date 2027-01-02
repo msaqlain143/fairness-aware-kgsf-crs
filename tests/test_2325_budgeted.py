@@ -19,6 +19,18 @@ from revised_faircrs import ablation_2310 as A, budgeted_2325 as Q, movielens_23
 from revised_faircrs.metrics import W  # noqa: E402
 from test_2310_ablation import make  # noqa: E402
 
+GRID, INIT = Q.grid, Q.init                                                                       # the originals, also inside a worker
+
+
+def small_grid(system, smoke=False):
+    return GRID(system, True)
+
+
+def small_init(*args):
+    """Q.init for workers that use the small grid: on Windows they import Q afresh and miss a patch of the main process."""
+    Q.grid = small_grid
+    INIT(*args)
+
 
 @pytest.fixture(scope="module")
 def D():
@@ -150,8 +162,8 @@ def test_whole_analysis_on_synthetic_pools(D, smoke, monkeypatch):
     for f, j in ((f, j) for j, f in enumerate(sets) for f in f):
         assert turns[f].conv % 5 == j
     if not smoke:
-        small = {s: Q.grid(s, True) for s in Q.NEW}                                               # the full path, with few settings
-        monkeypatch.setattr(Q, "grid", lambda s, k=False: small[s])
+        monkeypatch.setattr(Q, "grid", small_grid)                                                # the full path, with few settings
+        monkeypatch.setattr(Q, "init", small_init)
     T = object.__new__(E.Test)
     T.b, T.L, T.cfg, T.smoke, T.workers, T.st = "KBRD", SimpleNamespace(S=S, S3=S3), cfg, True, 2, st
     T.pool, T.named = R.reduced_turns(turns, S), np.zeros((len(turns), len(S.catalog)), bool)
