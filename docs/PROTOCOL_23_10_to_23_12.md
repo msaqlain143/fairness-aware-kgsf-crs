@@ -349,6 +349,7 @@ Each script first runs on a small subset.
 - 2026-12-30: **result of 23.20 (exploratory).** Reading "The gain depends on the current dialogue" in all four primary contrasts, and KG beats the static order in all four. The Recall@10 condition is met on KGSF and **not met on KBRD**. Part of the gain may come from movies already mentioned in the dialogue; 23.20 cannot tell.
 - 2026-12-30: Amendment 5 (`docs/AMENDMENT_5_REPEATED_MOVIES.md`), **designed after seeing 23.20**: check whether the gain depends on movies already mentioned in the dialogue (23.23). A validity check, not a new placebo. Committed before anything in it was run.
 - 2026-12-30: 23.23 run once: "Not shown to survive the removal of repeated movies" in all four readings. Closing check 23.24 (23.13a without repeated movies, post hoc) run once: amplification holds on KGSF and KBRD. **ReDial development is closed**; see `docs/REDIAL_EVIDENCE_SUMMARY.md`.
+- 2027-01-02: Amendment 6 (`docs/AMENDMENT_6_BUDGETED_CORRECTION.md`), 23.25 run once, no deviations; exploratory. **Decision "Positive on both backbones"; reading "Lower F, accuracy not settled"** on KGSF, on KBRD and on KBRD without near-flat turns. Recall@10 kept on the evaluation folds was below 97 % of the backbone (96.8 %, 96.0 %, 95.6 %). No shown benefit of the budget over a tuned fixed price; on KBRD with all turns it was worse. Before the run, one test was fixed for Windows worker processes (`d524c55`, test only). **ReDial development is closed again.**
 
 ---
 

@@ -1,0 +1,106 @@
+backbone,turns,r,system,fold,strength,fallback_backbone,at_edge,estimated_utility_given_up
+KGSF,all,0.97,Relative shortfall,0,0.5,False,False,
+KGSF,all,0.97,Relative shortfall,1,0.5,False,False,
+KGSF,all,0.97,Relative shortfall,2,0.5,False,False,
+KGSF,all,0.97,Relative shortfall,3,0.5,False,False,
+KGSF,all,0.97,Relative shortfall,4,0.3,False,False,
+KGSF,all,0.97,Cat-FairCo,0,1.0,False,False,
+KGSF,all,0.97,Cat-FairCo,1,1.0,False,False,
+KGSF,all,0.97,Cat-FairCo,2,1.0,False,False,
+KGSF,all,0.97,Cat-FairCo,3,1.0,False,False,
+KGSF,all,0.97,Cat-FairCo,4,1.0,False,False,
+KGSF,all,0.97,Gradient + budget,0,0.003156455682125942,False,False,0.0031231133857273115
+KGSF,all,0.97,Gradient + budget,1,0.006258269289063798,False,False,0.006124708519729451
+KGSF,all,0.97,Gradient + budget,2,0.002512550768492427,False,False,0.0024896495896729164
+KGSF,all,0.97,Gradient + budget,3,0.003965377574918911,False,False,0.0038960753746043824
+KGSF,all,0.97,Gradient + budget,4,0.003156455682125942,False,False,0.0030555896147250986
+KGSF,all,0.97,"Gradient, fixed price",0,0.001584893192461114,False,False,0.0028712643104787674
+KGSF,all,0.97,"Gradient, fixed price",1,0.001584893192461114,False,False,0.003128121027985545
+KGSF,all,0.97,"Gradient, fixed price",2,0.001584893192461114,False,False,0.0030945355978379235
+KGSF,all,0.97,"Gradient, fixed price",3,0.001584893192461114,False,False,0.0032901890162331526
+KGSF,all,0.97,"Gradient, fixed price",4,0.001,False,False,0.0011712866077247482
+KGSF,all,0.97,Cat-FairCo on calibrated relevance,0,0.01,False,False,0.0010677347615288956
+KGSF,all,0.97,Cat-FairCo on calibrated relevance,1,0.01,False,False,0.0013147458835348264
+KGSF,all,0.97,Cat-FairCo on calibrated relevance,2,0.01,False,False,0.0011332475879738293
+KGSF,all,0.97,Cat-FairCo on calibrated relevance,3,0.01,False,False,0.0009883174688420275
+KGSF,all,0.97,Cat-FairCo on calibrated relevance,4,0.01,False,False,0.0011130820752055684
+KGSF,all,0.97,Gradient + budget + KG,0,0.0078621096558349,False,False,0.0077349470740148574
+KGSF,all,0.97,Gradient + budget + KG,1,0.0078621096558349,False,False,0.0076600971221274265
+KGSF,all,0.97,Gradient + budget + KG,2,0.01240820034832865,False,False,0.011942374413452627
+KGSF,all,0.97,Gradient + budget + KG,3,0.015588116660400574,False,False,0.014926970827741911
+KGSF,all,0.97,Gradient + budget + KG,4,0.006258269289063798,False,False,0.005967706901858307
+KGSF,all,0.97,Calibrated relevance + KG,0,0.0,False,False,0.0
+KGSF,all,0.97,Calibrated relevance + KG,1,0.0,False,False,0.0
+KGSF,all,0.97,Calibrated relevance + KG,2,0.0,False,False,0.0
+KGSF,all,0.97,Calibrated relevance + KG,3,0.0,False,False,0.0
+KGSF,all,0.97,Calibrated relevance + KG,4,0.0,False,False,0.0
+KBRD,all,0.97,Relative shortfall,0,0.5,False,False,
+KBRD,all,0.97,Relative shortfall,1,0.5,False,False,
+KBRD,all,0.97,Relative shortfall,2,1.0,False,False,
+KBRD,all,0.97,Relative shortfall,3,1.0,False,False,
+KBRD,all,0.97,Relative shortfall,4,0.5,False,False,
+KBRD,all,0.97,Cat-FairCo,0,2.0,False,False,
+KBRD,all,0.97,Cat-FairCo,1,2.0,False,False,
+KBRD,all,0.97,Cat-FairCo,2,4.0,False,False,
+KBRD,all,0.97,Cat-FairCo,3,4.0,False,False,
+KBRD,all,0.97,Cat-FairCo,4,2.0,False,False,
+KBRD,all,0.97,Gradient + budget,0,0.03090638412018616,False,False,0.029369428292999444
+KBRD,all,0.97,Gradient + budget,1,0.01240820034832865,False,False,0.011939617198211674
+KBRD,all,0.97,Gradient + budget,2,0.01958296724721953,False,False,0.01858439984168486
+KBRD,all,0.97,Gradient + budget,3,0.015588116660400574,False,False,0.015176620608172611
+KBRD,all,0.97,Gradient + budget,4,0.01240820034832865,False,False,0.011824716713552137
+KBRD,all,0.97,"Gradient, fixed price",0,0.003981071705534973,False,False,0.017728379027263205
+KBRD,all,0.97,"Gradient, fixed price",1,0.003981071705534973,False,False,0.02075284832797955
+KBRD,all,0.97,"Gradient, fixed price",2,0.003981071705534973,False,False,0.020170125124271465
+KBRD,all,0.97,"Gradient, fixed price",3,0.003981071705534973,False,False,0.021176134621236957
+KBRD,all,0.97,"Gradient, fixed price",4,0.002511886431509582,False,False,0.011916337975655613
+KBRD,all,0.97,Cat-FairCo on calibrated relevance,0,0.01584893192461114,False,False,0.017628778010687542
+KBRD,all,0.97,Cat-FairCo on calibrated relevance,1,0.01584893192461114,False,False,0.018950880619746674
+KBRD,all,0.97,Cat-FairCo on calibrated relevance,2,0.01584893192461114,False,False,0.022256245759046098
+KBRD,all,0.97,Cat-FairCo on calibrated relevance,3,0.01584893192461114,False,False,0.02257146412637402
+KBRD,all,0.97,Cat-FairCo on calibrated relevance,4,0.01584893192461114,False,False,0.01849026379092211
+KBRD,all,0.97,Gradient + budget + KG,0,0.038826929586247935,False,False,0.03665241996809959
+KBRD,all,0.97,Gradient + budget + KG,1,0.03090638412018616,False,False,0.029118065954054185
+KBRD,all,0.97,Gradient + budget + KG,2,0.03090638412018616,False,False,0.028664654777455528
+KBRD,all,0.97,Gradient + budget + KG,3,0.024601599703181737,False,False,0.023519934492444983
+KBRD,all,0.97,Gradient + budget + KG,4,0.01958296724721953,False,False,0.018411837758454425
+KBRD,all,0.97,Calibrated relevance + KG,0,0.0,False,False,0.0
+KBRD,all,0.97,Calibrated relevance + KG,1,0.0,False,False,0.0
+KBRD,all,0.97,Calibrated relevance + KG,2,0.0,False,False,0.0
+KBRD,all,0.97,Calibrated relevance + KG,3,0.0,False,False,0.0
+KBRD,all,0.97,Calibrated relevance + KG,4,0.0,False,False,0.0
+KBRD,near_flat_removed,0.97,Relative shortfall,0,1.0,False,False,
+KBRD,near_flat_removed,0.97,Relative shortfall,1,1.0,False,False,
+KBRD,near_flat_removed,0.97,Relative shortfall,2,1.0,False,False,
+KBRD,near_flat_removed,0.97,Relative shortfall,3,1.0,False,False,
+KBRD,near_flat_removed,0.97,Relative shortfall,4,1.0,False,False,
+KBRD,near_flat_removed,0.97,Cat-FairCo,0,4.0,False,False,
+KBRD,near_flat_removed,0.97,Cat-FairCo,1,4.0,False,False,
+KBRD,near_flat_removed,0.97,Cat-FairCo,2,4.0,False,False,
+KBRD,near_flat_removed,0.97,Cat-FairCo,3,4.0,False,False,
+KBRD,near_flat_removed,0.97,Cat-FairCo,4,3.0,False,False,
+KBRD,near_flat_removed,0.97,Gradient + budget,0,0.01958296724721953,False,False,0.01890075707213377
+KBRD,near_flat_removed,0.97,Gradient + budget,1,0.015588116660400574,False,False,0.014986542776732132
+KBRD,near_flat_removed,0.97,Gradient + budget,2,0.01958296724721953,False,False,0.01841377880481528
+KBRD,near_flat_removed,0.97,Gradient + budget,3,0.01958296724721953,False,False,0.018694653854904777
+KBRD,near_flat_removed,0.97,Gradient + budget,4,0.0078621096558349,False,False,0.007350033574927315
+KBRD,near_flat_removed,0.97,"Gradient, fixed price",0,0.003981071705534973,False,False,0.017153929212691835
+KBRD,near_flat_removed,0.97,"Gradient, fixed price",1,0.003981071705534973,False,False,0.01585482622425142
+KBRD,near_flat_removed,0.97,"Gradient, fixed price",2,0.003981071705534973,False,False,0.01926107289097875
+KBRD,near_flat_removed,0.97,"Gradient, fixed price",3,0.002511886431509582,False,False,0.008750542815294417
+KBRD,near_flat_removed,0.97,"Gradient, fixed price",4,0.002511886431509582,False,False,0.006817245573368918
+KBRD,near_flat_removed,0.97,Cat-FairCo on calibrated relevance,0,0.01584893192461114,False,False,0.003572885611223816
+KBRD,near_flat_removed,0.97,Cat-FairCo on calibrated relevance,1,0.01584893192461114,False,False,0.005279418748256133
+KBRD,near_flat_removed,0.97,Cat-FairCo on calibrated relevance,2,0.01584893192461114,False,False,0.005746270017540549
+KBRD,near_flat_removed,0.97,Cat-FairCo on calibrated relevance,3,0.01584893192461114,False,False,0.007839157693112029
+KBRD,near_flat_removed,0.97,Cat-FairCo on calibrated relevance,4,0.01584893192461114,False,False,0.006021772428097481
+KBRD,near_flat_removed,0.97,Gradient + budget + KG,0,0.03090638412018616,False,False,0.029425014161827103
+KBRD,near_flat_removed,0.97,Gradient + budget + KG,1,0.01958296724721953,False,False,0.01870537923830501
+KBRD,near_flat_removed,0.97,Gradient + budget + KG,2,0.015588116660400574,False,False,0.014590932443897212
+KBRD,near_flat_removed,0.97,Gradient + budget + KG,3,0.01958296724721953,False,False,0.0187087438469635
+KBRD,near_flat_removed,0.97,Gradient + budget + KG,4,0.015588116660400574,False,False,0.014834997709228276
+KBRD,near_flat_removed,0.97,Calibrated relevance + KG,0,0.0,False,False,0.0
+KBRD,near_flat_removed,0.97,Calibrated relevance + KG,1,0.0,False,False,0.0
+KBRD,near_flat_removed,0.97,Calibrated relevance + KG,2,0.0,False,False,0.0
+KBRD,near_flat_removed,0.97,Calibrated relevance + KG,3,0.0,False,False,0.0
+KBRD,near_flat_removed,0.97,Calibrated relevance + KG,4,0.0,False,False,0.0

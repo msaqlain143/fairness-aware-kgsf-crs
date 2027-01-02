@@ -1,0 +1,213 @@
+amendment {'path': 'docs/AMENDMENT_6_BUDGETED_CORRECTION.md', 'commit': 'a51c91e4b8c08f6d998067be6232976626210f58', 'sha256': 'ce6ed5068f1643da42f7b44fee19585e43b60155bdd205840cb130bf866e106e'} 
+EXPLORATORY; margin: 0.06
+KGSF: 1794 pools rebuilt without removal equal the frozen pools; inputs 19 s
+KGSF: backbone, relative shortfall and Cat-FairCo equal the saved 23.23 values
+KGSF: 30 fits converged in 12 s, 2605 sequences in 108 s, method equals its reference
+KBRD: 1794 pools rebuilt without removal equal the frozen pools; inputs 21 s
+KBRD: backbone, relative shortfall and Cat-FairCo equal the saved 23.23 values
+KBRD: 60 fits converged in 14 s, 5210 sequences in 189 s, method equals its reference
+
+READINGS
+          analysis backbone             turns                       reading  F_x_n5  F_y_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  p_holm  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi
+              all     KGSF               all Lower F, accuracy not settled  2.5277  2.7680 -0.2403    -0.4428    -0.1814  0.0020      -0.0023         -0.0055          0.0005
+              all     KBRD               all Lower F, accuracy not settled  1.5175  2.0400 -0.5224    -0.7146    -0.4264  0.0020      -0.0005         -0.0041          0.0033
+near_flat_removed     KGSF               all Lower F, accuracy not settled  2.5277  2.7680 -0.2403    -0.4428    -0.1814  0.0020      -0.0023         -0.0055          0.0005
+near_flat_removed     KBRD near_flat_removed Lower F, accuracy not settled  2.1343  2.4954 -0.3610    -0.5573    -0.2683  0.0020      -0.0029         -0.0082          0.0023
+
+CONTRASTS
+ backbone             turns                                  x                                  y  F_x_n5  F_y_n5  d_F_n5  d_F_n5_lo  d_F_n5_hi  d_Recall@10  d_Recall@10_lo  d_Recall@10_hi  display_change
+    KGSF               all                  Gradient + budget                         Cat-FairCo  2.5277  2.7680 -0.2403    -0.4428    -0.1814      -0.0023         -0.0055          0.0005          0.0735
+    KGSF               all                  Gradient + budget              Gradient, fixed price  2.5277  2.5574 -0.0296    -0.0969     0.0268       0.0005         -0.0027          0.0034          0.0568
+    KGSF               all                  Gradient + budget Cat-FairCo on calibrated relevance  2.5277  2.8242 -0.2964    -0.4682    -0.2418      -0.0014         -0.0047          0.0019          0.0742
+    KGSF               all             Gradient + budget + KG                  Gradient + budget  2.1133  2.5277 -0.4144    -0.4896    -0.3591      -0.0005         -0.0075          0.0072          0.2235
+    KGSF               all          Calibrated relevance + KG                           Backbone  3.0339  3.0630 -0.0291    -0.0750     0.0479       0.0037         -0.0033          0.0108          0.1572
+    KGSF               all                  Gradient + budget                 Relative shortfall  2.5277  2.7512 -0.2235    -0.4164    -0.1336      -0.0009         -0.0041          0.0019          0.0808
+    KGSF               all                  Gradient + budget                           Backbone  2.5277  3.0630 -0.5353    -0.8131    -0.4340      -0.0056         -0.0098         -0.0019          0.0776
+    KGSF               all Cat-FairCo on calibrated relevance                         Cat-FairCo  2.8242  2.7680  0.0562    -0.0572     0.1026      -0.0009         -0.0023          0.0000          0.0148
+    KBRD               all                  Gradient + budget                         Cat-FairCo  1.5175  2.0400 -0.5224    -0.7146    -0.4264      -0.0005         -0.0041          0.0033          0.3316
+    KBRD               all                  Gradient + budget              Gradient, fixed price  1.5175  1.3883  0.1292     0.0722     0.1806      -0.0005         -0.0036          0.0024          0.1303
+    KBRD               all                  Gradient + budget Cat-FairCo on calibrated relevance  1.5175  2.2762 -0.7586    -0.9384    -0.6460      -0.0033         -0.0066          0.0000          0.3043
+    KBRD               all             Gradient + budget + KG                  Gradient + budget  1.1475  1.5175 -0.3701    -0.4047    -0.3339       0.0009         -0.0046          0.0065          0.2099
+    KBRD               all          Calibrated relevance + KG                           Backbone  3.2802  3.3548 -0.0746    -0.1734    -0.0395       0.0042         -0.0005          0.0088          0.1172
+    KBRD               all                  Gradient + budget                 Relative shortfall  1.5175  2.1490 -0.6315    -0.8302    -0.5155      -0.0019         -0.0054          0.0014          0.3108
+    KBRD               all                  Gradient + budget                           Backbone  1.5175  3.3548 -1.8372    -2.1644    -1.6565      -0.0065         -0.0111         -0.0024          0.2695
+    KBRD               all Cat-FairCo on calibrated relevance                         Cat-FairCo  2.2762  2.0400  0.2362     0.1503     0.3235       0.0028          0.0005          0.0056          0.1628
+    KBRD near_flat_removed                  Gradient + budget                         Cat-FairCo  2.1343  2.4954 -0.3610    -0.5573    -0.2683      -0.0029         -0.0082          0.0023          0.2119
+    KBRD near_flat_removed                  Gradient + budget              Gradient, fixed price  2.1343  2.1519 -0.0175    -0.0810     0.0459      -0.0017         -0.0053          0.0022          0.1193
+    KBRD near_flat_removed                  Gradient + budget Cat-FairCo on calibrated relevance  2.1343  2.9504 -0.8161    -0.9858    -0.7093      -0.0074         -0.0127         -0.0024          0.1799
+    KBRD near_flat_removed             Gradient + budget + KG                  Gradient + budget  1.9354  2.1343 -0.1990    -0.2503    -0.1567       0.0040         -0.0030          0.0110          0.1940
+    KBRD near_flat_removed          Calibrated relevance + KG                           Backbone  3.2649  3.3403 -0.0754    -0.1775    -0.0428       0.0057         -0.0006          0.0119          0.1410
+    KBRD near_flat_removed                  Gradient + budget                 Relative shortfall  2.1343  2.8557 -0.7213    -0.9649    -0.5949      -0.0057         -0.0110         -0.0011          0.1746
+    KBRD near_flat_removed                  Gradient + budget                           Backbone  2.1343  3.3403 -1.2060    -1.5029    -1.0548      -0.0086         -0.0135         -0.0035          0.1762
+    KBRD near_flat_removed Cat-FairCo on calibrated relevance                         Cat-FairCo  2.9504  2.4954  0.4550     0.3882     0.5370       0.0046          0.0011          0.0085          0.1116
+
+MAIN_TABLE
+ backbone             turns                             system   F_n5  mean_theta_min_n5  covered_n5  Recall@10  NDCG@10  MRR@10  Recall@10_retention  NDCG@10_retention  labelled_exposure_share  hits_L1  hits_L2  hits_L3  fallback_folds
+    KGSF               all                           Backbone 3.0630             0.0618     18.0000     0.1765   0.0935  0.0687               1.0000             1.0000                   0.9134   0.0000  10.0000 369.0000          0.0000
+    KGSF               all                 Relative shortfall 2.7512             0.0842     18.0000     0.1719   0.0917  0.0677               0.9736             0.9809                   0.9156   0.0000  12.0000 357.0000          0.0000
+    KGSF               all                         Cat-FairCo 2.7680             0.1091     18.0000     0.1733   0.0923  0.0681               0.9815             0.9872                   0.9148   0.0000  12.0000 360.0000          0.0000
+    KGSF               all                  Gradient + budget 2.5277             0.1296     18.0000     0.1709   0.0918  0.0681               0.9683             0.9819                   0.9139   0.0000  12.0000 355.0000          0.0000
+    KGSF               all              Gradient, fixed price 2.5574             0.1339     18.0000     0.1705   0.0917  0.0680               0.9657             0.9805                   0.9138   0.0000  12.0000 354.0000          0.0000
+    KGSF               all Cat-FairCo on calibrated relevance 2.8242             0.1090     18.0000     0.1723   0.0923  0.0682               0.9763             0.9864                   0.9143   0.0000  10.0000 360.0000          0.0000
+    KGSF               all             Gradient + budget + KG 2.1133             0.1702     18.0000     0.1705   0.0935  0.0702               0.9657             1.0003                   0.9188   0.0000  15.0000 351.0000          0.0000
+    KGSF               all          Calibrated relevance + KG 3.0339             0.0612     18.0000     0.1803   0.0966  0.0714               1.0211             1.0334                   0.9183   0.0000  13.0000 374.0000          0.0000
+    KBRD               all                           Backbone 3.3548             0.0823     18.0000     0.1616   0.0856  0.0628               1.0000             1.0000                   0.8663   1.0000   6.0000 340.0000          0.0000
+    KBRD               all                 Relative shortfall 2.1490             0.2479     18.0000     0.1570   0.0838  0.0619               0.9712             0.9790                   0.9325   1.0000   7.0000 329.0000          0.0000
+    KBRD               all                         Cat-FairCo 2.0400             0.2399     18.0000     0.1556   0.0834  0.0617               0.9625             0.9734                   0.9342   1.0000   7.0000 326.0000          0.0000
+    KBRD               all                  Gradient + budget 1.5175             0.3291     18.0000     0.1551   0.0832  0.0616               0.9597             0.9715                   0.8947   1.0000   7.0000 325.0000          0.0000
+    KBRD               all              Gradient, fixed price 1.3883             0.3513     18.0000     0.1556   0.0834  0.0617               0.9625             0.9742                   0.9004   1.0000   7.0000 326.0000          0.0000
+    KBRD               all Cat-FairCo on calibrated relevance 2.2762             0.1829     18.0000     0.1584   0.0844  0.0622               0.9798             0.9857                   0.9255   2.0000   7.0000 331.0000          0.0000
+    KBRD               all             Gradient + budget + KG 1.1475             0.4154     18.0000     0.1560   0.0837  0.0618               0.9654             0.9773                   0.9066   2.0000   9.0000 324.0000          0.0000
+    KBRD               all          Calibrated relevance + KG 3.2802             0.0923     18.0000     0.1658   0.0871  0.0635               1.0259             1.0172                   0.8687   1.0000   7.0000 348.0000          0.0000
+    KBRD near_flat_removed                           Backbone 3.3403             0.0825     18.0000     0.1938   0.1033  0.0761               1.0000             1.0000                   0.9168   1.0000   6.0000 333.0000          0.0000
+    KBRD near_flat_removed                 Relative shortfall 2.8557             0.1136     18.0000     0.1910   0.1019  0.0751               0.9853             0.9859                   0.9235   1.0000   9.0000 325.0000          0.0000
+    KBRD near_flat_removed                         Cat-FairCo 2.4954             0.2056     18.0000     0.1881   0.1014  0.0753               0.9706             0.9812                   0.9271   5.0000   8.0000 317.0000          0.0000
+    KBRD near_flat_removed                  Gradient + budget 2.1343             0.2121     18.0000     0.1853   0.1001  0.0745               0.9559             0.9690                   0.9206   1.0000   7.0000 317.0000          0.0000
+    KBRD near_flat_removed              Gradient, fixed price 2.1519             0.2078     18.0000     0.1870   0.1008  0.0748               0.9647             0.9754                   0.9203   1.0000   8.0000 319.0000          0.0000
+    KBRD near_flat_removed Cat-FairCo on calibrated relevance 2.9504             0.1438     18.0000     0.1927   0.1028  0.0757               0.9941             0.9944                   0.9229   3.0000   7.0000 328.0000          0.0000
+    KBRD near_flat_removed             Gradient + budget + KG 1.9354             0.2311     18.0000     0.1893   0.1019  0.0754               0.9765             0.9859                   0.9224   2.0000  10.0000 320.0000          0.0000
+    KBRD near_flat_removed          Calibrated relevance + KG 3.2649             0.0908     18.0000     0.1995   0.1058  0.0775               1.0294             1.0235                   0.9201   1.0000   7.0000 342.0000          0.0000
+
+SELECTED_SETTINGS
+ backbone             turns      r                             system  fold  strength  fallback_backbone  at_edge  estimated_utility_given_up
+    KGSF               all 0.9700                 Relative shortfall     0    0.5000              False    False                         NaN
+    KGSF               all 0.9700                 Relative shortfall     1    0.5000              False    False                         NaN
+    KGSF               all 0.9700                 Relative shortfall     2    0.5000              False    False                         NaN
+    KGSF               all 0.9700                 Relative shortfall     3    0.5000              False    False                         NaN
+    KGSF               all 0.9700                 Relative shortfall     4    0.3000              False    False                         NaN
+    KGSF               all 0.9700                         Cat-FairCo     0    1.0000              False    False                         NaN
+    KGSF               all 0.9700                         Cat-FairCo     1    1.0000              False    False                         NaN
+    KGSF               all 0.9700                         Cat-FairCo     2    1.0000              False    False                         NaN
+    KGSF               all 0.9700                         Cat-FairCo     3    1.0000              False    False                         NaN
+    KGSF               all 0.9700                         Cat-FairCo     4    1.0000              False    False                         NaN
+    KGSF               all 0.9700                  Gradient + budget     0    0.0032              False    False                      0.0031
+    KGSF               all 0.9700                  Gradient + budget     1    0.0063              False    False                      0.0061
+    KGSF               all 0.9700                  Gradient + budget     2    0.0025              False    False                      0.0025
+    KGSF               all 0.9700                  Gradient + budget     3    0.0040              False    False                      0.0039
+    KGSF               all 0.9700                  Gradient + budget     4    0.0032              False    False                      0.0031
+    KGSF               all 0.9700              Gradient, fixed price     0    0.0016              False    False                      0.0029
+    KGSF               all 0.9700              Gradient, fixed price     1    0.0016              False    False                      0.0031
+    KGSF               all 0.9700              Gradient, fixed price     2    0.0016              False    False                      0.0031
+    KGSF               all 0.9700              Gradient, fixed price     3    0.0016              False    False                      0.0033
+    KGSF               all 0.9700              Gradient, fixed price     4    0.0010              False    False                      0.0012
+    KGSF               all 0.9700 Cat-FairCo on calibrated relevance     0    0.0100              False    False                      0.0011
+    KGSF               all 0.9700 Cat-FairCo on calibrated relevance     1    0.0100              False    False                      0.0013
+    KGSF               all 0.9700 Cat-FairCo on calibrated relevance     2    0.0100              False    False                      0.0011
+    KGSF               all 0.9700 Cat-FairCo on calibrated relevance     3    0.0100              False    False                      0.0010
+    KGSF               all 0.9700 Cat-FairCo on calibrated relevance     4    0.0100              False    False                      0.0011
+    KGSF               all 0.9700             Gradient + budget + KG     0    0.0079              False    False                      0.0077
+    KGSF               all 0.9700             Gradient + budget + KG     1    0.0079              False    False                      0.0077
+    KGSF               all 0.9700             Gradient + budget + KG     2    0.0124              False    False                      0.0119
+    KGSF               all 0.9700             Gradient + budget + KG     3    0.0156              False    False                      0.0149
+    KGSF               all 0.9700             Gradient + budget + KG     4    0.0063              False    False                      0.0060
+    KGSF               all 0.9700          Calibrated relevance + KG     0    0.0000              False    False                      0.0000
+    KGSF               all 0.9700          Calibrated relevance + KG     1    0.0000              False    False                      0.0000
+    KGSF               all 0.9700          Calibrated relevance + KG     2    0.0000              False    False                      0.0000
+    KGSF               all 0.9700          Calibrated relevance + KG     3    0.0000              False    False                      0.0000
+    KGSF               all 0.9700          Calibrated relevance + KG     4    0.0000              False    False                      0.0000
+    KBRD               all 0.9700                 Relative shortfall     0    0.5000              False    False                         NaN
+    KBRD               all 0.9700                 Relative shortfall     1    0.5000              False    False                         NaN
+    KBRD               all 0.9700                 Relative shortfall     2    1.0000              False    False                         NaN
+    KBRD               all 0.9700                 Relative shortfall     3    1.0000              False    False                         NaN
+    KBRD               all 0.9700                 Relative shortfall     4    0.5000              False    False                         NaN
+    KBRD               all 0.9700                         Cat-FairCo     0    2.0000              False    False                         NaN
+    KBRD               all 0.9700                         Cat-FairCo     1    2.0000              False    False                         NaN
+    KBRD               all 0.9700                         Cat-FairCo     2    4.0000              False    False                         NaN
+    KBRD               all 0.9700                         Cat-FairCo     3    4.0000              False    False                         NaN
+    KBRD               all 0.9700                         Cat-FairCo     4    2.0000              False    False                         NaN
+    KBRD               all 0.9700                  Gradient + budget     0    0.0309              False    False                      0.0294
+    KBRD               all 0.9700                  Gradient + budget     1    0.0124              False    False                      0.0119
+    KBRD               all 0.9700                  Gradient + budget     2    0.0196              False    False                      0.0186
+    KBRD               all 0.9700                  Gradient + budget     3    0.0156              False    False                      0.0152
+    KBRD               all 0.9700                  Gradient + budget     4    0.0124              False    False                      0.0118
+    KBRD               all 0.9700              Gradient, fixed price     0    0.0040              False    False                      0.0177
+    KBRD               all 0.9700              Gradient, fixed price     1    0.0040              False    False                      0.0208
+    KBRD               all 0.9700              Gradient, fixed price     2    0.0040              False    False                      0.0202
+    KBRD               all 0.9700              Gradient, fixed price     3    0.0040              False    False                      0.0212
+    KBRD               all 0.9700              Gradient, fixed price     4    0.0025              False    False                      0.0119
+    KBRD               all 0.9700 Cat-FairCo on calibrated relevance     0    0.0158              False    False                      0.0176
+    KBRD               all 0.9700 Cat-FairCo on calibrated relevance     1    0.0158              False    False                      0.0190
+    KBRD               all 0.9700 Cat-FairCo on calibrated relevance     2    0.0158              False    False                      0.0223
+    KBRD               all 0.9700 Cat-FairCo on calibrated relevance     3    0.0158              False    False                      0.0226
+    KBRD               all 0.9700 Cat-FairCo on calibrated relevance     4    0.0158              False    False                      0.0185
+    KBRD               all 0.9700             Gradient + budget + KG     0    0.0388              False    False                      0.0367
+    KBRD               all 0.9700             Gradient + budget + KG     1    0.0309              False    False                      0.0291
+    KBRD               all 0.9700             Gradient + budget + KG     2    0.0309              False    False                      0.0287
+    KBRD               all 0.9700             Gradient + budget + KG     3    0.0246              False    False                      0.0235
+    KBRD               all 0.9700             Gradient + budget + KG     4    0.0196              False    False                      0.0184
+    KBRD               all 0.9700          Calibrated relevance + KG     0    0.0000              False    False                      0.0000
+    KBRD               all 0.9700          Calibrated relevance + KG     1    0.0000              False    False                      0.0000
+    KBRD               all 0.9700          Calibrated relevance + KG     2    0.0000              False    False                      0.0000
+    KBRD               all 0.9700          Calibrated relevance + KG     3    0.0000              False    False                      0.0000
+    KBRD               all 0.9700          Calibrated relevance + KG     4    0.0000              False    False                      0.0000
+    KBRD near_flat_removed 0.9700                 Relative shortfall     0    1.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                 Relative shortfall     1    1.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                 Relative shortfall     2    1.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                 Relative shortfall     3    1.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                 Relative shortfall     4    1.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                         Cat-FairCo     0    4.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                         Cat-FairCo     1    4.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                         Cat-FairCo     2    4.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                         Cat-FairCo     3    4.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                         Cat-FairCo     4    3.0000              False    False                         NaN
+    KBRD near_flat_removed 0.9700                  Gradient + budget     0    0.0196              False    False                      0.0189
+    KBRD near_flat_removed 0.9700                  Gradient + budget     1    0.0156              False    False                      0.0150
+    KBRD near_flat_removed 0.9700                  Gradient + budget     2    0.0196              False    False                      0.0184
+    KBRD near_flat_removed 0.9700                  Gradient + budget     3    0.0196              False    False                      0.0187
+    KBRD near_flat_removed 0.9700                  Gradient + budget     4    0.0079              False    False                      0.0074
+    KBRD near_flat_removed 0.9700              Gradient, fixed price     0    0.0040              False    False                      0.0172
+    KBRD near_flat_removed 0.9700              Gradient, fixed price     1    0.0040              False    False                      0.0159
+    KBRD near_flat_removed 0.9700              Gradient, fixed price     2    0.0040              False    False                      0.0193
+    KBRD near_flat_removed 0.9700              Gradient, fixed price     3    0.0025              False    False                      0.0088
+    KBRD near_flat_removed 0.9700              Gradient, fixed price     4    0.0025              False    False                      0.0068
+    KBRD near_flat_removed 0.9700 Cat-FairCo on calibrated relevance     0    0.0158              False    False                      0.0036
+    KBRD near_flat_removed 0.9700 Cat-FairCo on calibrated relevance     1    0.0158              False    False                      0.0053
+    KBRD near_flat_removed 0.9700 Cat-FairCo on calibrated relevance     2    0.0158              False    False                      0.0057
+    KBRD near_flat_removed 0.9700 Cat-FairCo on calibrated relevance     3    0.0158              False    False                      0.0078
+    KBRD near_flat_removed 0.9700 Cat-FairCo on calibrated relevance     4    0.0158              False    False                      0.0060
+    KBRD near_flat_removed 0.9700             Gradient + budget + KG     0    0.0309              False    False                      0.0294
+    KBRD near_flat_removed 0.9700             Gradient + budget + KG     1    0.0196              False    False                      0.0187
+    KBRD near_flat_removed 0.9700             Gradient + budget + KG     2    0.0156              False    False                      0.0146
+    KBRD near_flat_removed 0.9700             Gradient + budget + KG     3    0.0196              False    False                      0.0187
+    KBRD near_flat_removed 0.9700             Gradient + budget + KG     4    0.0156              False    False                      0.0148
+    KBRD near_flat_removed 0.9700          Calibrated relevance + KG     0    0.0000              False    False                      0.0000
+    KBRD near_flat_removed 0.9700          Calibrated relevance + KG     1    0.0000              False    False                      0.0000
+    KBRD near_flat_removed 0.9700          Calibrated relevance + KG     2    0.0000              False    False                      0.0000
+    KBRD near_flat_removed 0.9700          Calibrated relevance + KG     3    0.0000              False    False                      0.0000
+    KBRD near_flat_removed 0.9700          Calibrated relevance + KG     4    0.0000              False    False                      0.0000
+
+COEFFICIENTS
+ backbone             turns      r folds_left_out  with_kg  targets_used  a_score   a_kg  a_rank
+    KGSF               all 0.9700              0    False          1197   0.6322 0.0000  0.2534
+    KGSF               all 0.9700              0     True          1197   0.5820 1.8517  0.2721
+    KGSF               all 0.9700              1    False          1215   0.5997 0.0000  0.2902
+    KGSF               all 0.9700              1     True          1215   0.5488 1.8864  0.3090
+    KGSF               all 0.9700              2    False          1232   0.6034 0.0000  0.2768
+    KGSF               all 0.9700              2     True          1232   0.5558 2.0402  0.2913
+    KGSF               all 0.9700              3    False          1226   0.6036 0.0000  0.2862
+    KGSF               all 0.9700              3     True          1226   0.5569 1.8393  0.3031
+    KGSF               all 0.9700              4    False          1238   0.7142 0.0000  0.1986
+    KGSF               all 0.9700              4     True          1238   0.6686 2.0275  0.2120
+    KBRD               all 0.9700              0    False          1091   0.6480 0.0000  0.2612
+    KBRD               all 0.9700              0     True          1091   0.6169 1.3640  0.2634
+    KBRD               all 0.9700              1    False          1109   0.5689 0.0000  0.3252
+    KBRD               all 0.9700              1     True          1109   0.5397 1.3565  0.3259
+    KBRD               all 0.9700              2    False          1134   0.6229 0.0000  0.2656
+    KBRD               all 0.9700              2     True          1134   0.5903 1.4798  0.2679
+    KBRD               all 0.9700              3    False          1134   0.6421 0.0000  0.2539
+    KBRD               all 0.9700              3     True          1134   0.6127 1.3216  0.2565
+    KBRD               all 0.9700              4    False          1140   0.6465 0.0000  0.2619
+    KBRD               all 0.9700              4     True          1140   0.6147 1.4916  0.2642
+    KBRD near_flat_removed 0.9700              0    False          1004   0.7898 0.0000  0.1261
+    KBRD near_flat_removed 0.9700              0     True          1004   0.7565 1.3610  0.1302
+    KBRD near_flat_removed 0.9700              1    False          1021   0.6564 0.0000  0.2412
+    KBRD near_flat_removed 0.9700              1     True          1021   0.6263 1.3577  0.2425
+    KBRD near_flat_removed 0.9700              2    False          1046   0.7264 0.0000  0.1661
+    KBRD near_flat_removed 0.9700              2     True          1046   0.6919 1.4777  0.1702
+    KBRD near_flat_removed 0.9700              3    False          1043   0.7192 0.0000  0.1792
+    KBRD near_flat_removed 0.9700              3     True          1043   0.6879 1.3193  0.1837
+    KBRD near_flat_removed 0.9700              4    False          1050   0.7781 0.0000  0.1363
+    KBRD near_flat_removed 0.9700              4     True          1050   0.7444 1.4888  0.1403
+
+DECISION: Positive on both backbones
+runtime 390 s, output D:\Implementation\fairness-aware-kgsf-crs\results_revised_23\experiment_23_25_budgeted_correction
